@@ -7,18 +7,6 @@
   "reg": [],
   "sg": [
    {
-    "k": "money",
-    "h": "SPF warns of $63.9m in Business Email Compromise scam losses this year",
-    "w": "2 Dec, Singapore",
-    "b": [
-     "Police say at least 414 Business Email Compromise (BEC) cases have been reported since 1 Jan 2026, with losses of at least S$63.9 million.",
-     "Scammers impersonate a CEO, colleague or vendor by email to get victims to buy gift cards or redirect business payments to fraudulent accounts.",
-     "Police advise verifying any payment or bank-detail change via a separate channel, enabling DMARC/MFA, and reporting scams via ScamShield (1799)."
-    ],
-    "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261202_police_advisory_on_business_email_compromise_scams",
-    "s": "Singapore Police Force"
-   },
-   {
     "k": "gavel",
     "h": "Quantity surveyors, 35 and 39, to be charged over forged quotations on State Courts Towers project",
     "w": "2 Dec, Singapore",
@@ -28,30 +16,6 @@
      "Both face forgery charges under s465 of the Penal Code (up to 4 years' jail and/or a fine); she also faces 4 charges of using a forged document under s471."
     ],
     "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261202_two_persons_to_be_charged_for_creating_false_quotations_in_relation_to_state_courts_towers_development_project",
-    "s": "Singapore Police Force"
-   },
-   {
-    "k": "money",
-    "h": "Malaysian man, 34, to be charged after collecting valuables from scam victim, 66",
-    "w": "1 Dec, Singapore",
-    "b": [
-     "A 34-year-old Malaysian man was arrested by Cyber Command on 30 Nov after allegedly collecting jewellery and foreign currency from a 66-year-old woman duped by callers posing as YouTrip and MAS officers.",
-     "The woman was told her travel-insurance premium was overdue and her valuables needed 'verification'; she handed items over at her void deck on 25 Nov.",
-     "He is to be charged on 2 Dec under s51 of the CDSA (up to 10 years' jail, a $500,000 fine, or both); police say over 100 Malaysians have been arrested this year for collecting scam proceeds here, 22 convicted with jail and caning."
-    ],
-    "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261201_one_malaysian_man_to_be_charged_for_his_involvement_in_government_officials_impersonation_scam",
-    "s": "Singapore Police Force"
-   },
-   {
-    "k": "money",
-    "h": "119 people investigated after islandwide crackdown on unlicensed moneylending",
-    "w": "23-27 Nov, Islandwide Singapore",
-    "b": [
-     "A five-day CID and Land Division operation placed 119 people aged 20-79 under investigation: 2 loan sharks, 7 harassers, 22 'runners' and 88 who gave bank/ATM/IB credentials to moneylenders.",
-     "Offenders face up to 4 years' jail, fines of $30,000-$300,000 and up to 6 strokes of caning; harassment-for-hire carries up to 5 years, $5,000-$50,000 fines and 3-6 strokes.",
-     "Foreigners convicted of borrowing from or aiding unlicensed lenders risk having work/student passes cancelled and being deported after sentencing."
-    ],
-    "u": "https://www.police.gov.sg/media-hub/news/2026/12/119-persons-under-investigation-for-unlicensed-moneylending-activities-during-five-day-islandwide-operation",
     "s": "Singapore Police Force"
    },
    {
@@ -85,33 +49,33 @@
   "reg": "Quiet day for fresh Southeast Asia news -- today's regional developments (the Philippines NPA arrests, NBI's Interpol Silver Notice initiative and Muhyiddin Yassin's sedition acquittal) were already logged earlier today; nothing new has emerged within the recency window since."
  },
  "focus": {
-  "k": "money",
-  "h": "SPF advisory: Business Email Compromise scams cost Singapore firms at least $63.9m in 2026",
-  "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261202_police_advisory_on_business_email_compromise_scams",
+  "k": "gavel",
+  "h": "Quantity surveyors to be charged over forged quotations on State Courts Towers project",
+  "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261202_two_persons_to_be_charged_for_creating_false_quotations_in_relation_to_state_courts_towers_development_project",
   "s": "Singapore Police Force",
-  "why": "BEC fraud blends cross-border money-mule networks with routine corporate email trust, making it one of today's most consequential and fastest-growing scam types for policing.",
+  "why": "Forged-quotation fraud on a major public-sector development shows how certification loopholes on infrastructure projects get exploited -- a pattern recurring across the region's construction booms.",
   "parts": [
    [
     "Internationally",
-    "BEC fraud is one of the world's costliest cybercrime categories: syndicates compromise or spoof corporate email accounts to redirect payments, often routing proceeds through layered shell companies and crypto wallets. Western agencies and financial-intelligence units increasingly treat BEC proceeds as a major money-laundering vector rather than a one-off fraud."
+    "Construction-sector procurement fraud is a persistent global problem. Infrastructure booms attract forged certification schemes, and multilateral development banks and anti-corruption bodies increasingly scrutinise 'unscheduled item' or variation-order payment certifications as a recognised fraud vector in public works."
    ],
    [
     "Regionally",
-    "Southeast Asian scam hubs, long associated with romance and investment scams, have diversified into BEC-style attacks on businesses. Proceeds are frequently laundered through regional money-mule networks and crypto exchanges before reaching final beneficiaries, prompting closer information-sharing between neighbouring financial-intelligence units and Singapore's Suspicious Transaction Reporting Office."
+    "Comparable schemes recur across Southeast Asia's public works: this week alone, Malaysia's MACC remanded an NGO director and a civil servant over separate bribery and tender-rigging allegations. Forged documentation and insider collusion by quantity surveyors or contract administrators are a recurring failure point across the region's infrastructure booms."
    ],
    [
     "In Singapore",
-    "Singapore businesses lost at least $63.9 million to BEC scams in 414 reported cases since January 2026 alone, underscoring continued exposure for SMEs and finance teams that process overseas vendor payments and handle 'urgent' payment-detail changes."
+    "Police records show at least four forged-quotation cases tied to public development projects disclosed since 2023 (Our Tampines Hub, the Ministry of National Development, a National Parks Board project, and now State Courts Towers), suggesting quantity surveyors remain a recurring weak point in government construction contract certification."
    ],
    [
     "The local policing angle",
-    "SPF's Anti-Scam Command and the Commercial Affairs Department lead BEC investigations, often invoking the CDSA for money-mule prosecutions and coordinating with banks' fraud teams for rapid account freezes. Frontline officers are likely to keep encountering BEC-linked money-mule recruitment, and this advisory doubles as a prevention push -- DMARC, verified payment channels and MFA for email access, plus ScamShield reporting."
+    "CPIB and the Commercial Affairs Department typically lead construction-related corruption and forgery probes. Frontline investigators should watch for quantity surveyors or subcontractors colluding on 'star rate' items -- work or materials with no fixed contract rate -- as a recognisable fraud pattern, and the case underscores the value of tighter documentation audits on public construction projects."
    ]
   ],
   "think": [
-   "Losses reported reflect only what businesses disclosed to police; as with most scam types, the real figure is likely undercounted due to under-reporting.",
-   "The advisory names no specific syndicate, so it is unclear whether this reflects a new, more active actor or a general rise in opportunistic attacks exploiting routine business email trust.",
-   "Watch for whether SPF's next scam/cybercrime brief links BEC losses to particular overseas money-mule networks already under Anti-Scam Command scrutiny."
+   "The police release does not disclose the dollar value of the falsified quotations, so the financial impact on the State Courts Towers project is unclear.",
+   "It is unclear whether the man's and woman's schemes (2018 and 2020 respectively) were coordinated, since they worked for different subcontractors on different scopes of work.",
+   "Watch for whether CPIB or MND opens a wider review of quantity-surveyor certification practices across other ongoing public developments."
   ]
  },
  "work": {
