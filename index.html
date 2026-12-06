@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Police Buddy Reader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+/* VOICE everyday news reader, measured
+   IDEA a vertical card-stack news app: one story per screen, swipe to the next, progress between sections
+   PICTURE each card opens with a large flat illustration drawn for its story type
+   COLOUR slate ground, white cards, police blue lead, signal red tags, amber for Work Interest
+   TYPE Archivo + Inter
+   LAYOUT laptop: sidebar | phone-width card column | up/down buttons; phone: full-screen cards with chip bar */
+:root{color-scheme:light dark;--bg:light-dark(#d5dae2,#0c0f14);--card:light-dark(#ffffff,#161b23);--ink:light-dark(#11151c,#e8ebf0);--muted:light-dark(#5a6372,#9aa3b2);--line:light-dark(#e3e6eb,#262c36);--blue:light-dark(#0b3d91,#6f9bff);--red:light-dark(#c8102e,#ff5a6e);--amber:light-dark(#b45309,#f5a524);--side:light-dark(#ffffff,#11151c)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow:hidden}
+.app{display:grid;grid-template-columns:220px minmax(0,1fr);grid-template-rows:minmax(0,1fr);height:100%}
+.side{background:var(--side);padding:28px 24px;display:flex;flex-direction:column;gap:6px;border-right:1px solid var(--line)}
+.brand{font:800 22px/1.1 Archivo,sans-serif;color:var(--blue);margin-bottom:4px}
+.date{color:var(--muted);font-size:13px;margin-bottom:22px}
+.side h3{font:700 15px Archivo,sans-serif;margin:0 0 8px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.nav{background:none;border:0;text-align:left;font:600 15px Inter,sans-serif;color:var(--ink);padding:9px 0;cursor:pointer;display:flex;justify-content:space-between;gap:8px}
+.nav span{color:var(--muted);font-weight:500;font-size:13px}
+.nav.on{color:var(--red)}
+.stage{position:relative;display:flex;justify-content:center;height:100%;min-height:0;overflow:hidden}
+.reader{width:min(520px,100%);height:100%;overflow-y:auto;scroll-snap-type:y mandatory;scrollbar-width:none}
+.reader::-webkit-scrollbar{display:none}
+.card{height:100%;scroll-snap-align:start;scroll-snap-stop:always;background:var(--card);display:flex;flex-direction:column;border-bottom:8px solid var(--bg);overflow:hidden}
+.pic{position:relative;height:42%;min-height:190px;flex:none}
+.pic svg{position:absolute;inset:0;width:100%;height:100%}
+.pic::after{content:"";position:absolute;inset:auto 0 0 0;height:38%;background:linear-gradient(transparent,var(--card))}
+.body{padding:0 26px 18px;display:flex;flex-direction:column;flex:1;overflow-y:auto}
+.tag{font:700 14px Archivo,sans-serif;color:var(--red);margin:2px 0 6px;position:relative;z-index:1}
+.card h2{font:800 clamp(21px,3.2vh,26px)/1.18 Archivo,sans-serif;letter-spacing:-.01em;margin:0 0 6px}
+.when{color:var(--muted);font-size:13px;margin-bottom:12px}
+.card ul{margin:0 0 12px;padding-left:20px;display:grid;gap:9px}
+.card li{font-size:15.5px;line-height:1.45}
+.foot{margin-top:auto;border-top:1px solid var(--line);padding-top:12px;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--muted)}
+.foot a{color:var(--red);font-weight:700;text-decoration:none;font-size:15px}
+.prog{justify-content:center;padding:28px;background:var(--bg)}
+.prog h2{text-align:center;font-size:26px;margin-bottom:18px}
+.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+.tile{grid-column:span 2}
+.tile.wide{grid-column:span 3}
+.tile.wide:last-child:nth-child(6){grid-column:1/-1}
+.tile{background:var(--card);border:2px solid transparent;border-radius:8px;padding:14px 16px;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.tile.now{border-color:var(--ink)}
+.tile b{font:700 17px Archivo,sans-serif;display:block}
+@media(max-width:480px){.tiles .tile{grid-column:span 3!important}.tile{padding:12px}}
+.tile small{color:var(--muted);font-size:13px}
+.bar{height:5px;background:var(--line);border-radius:3px;margin-top:10px;overflow:hidden}
+.bar i{display:block;height:100%;background:#1fa34a;border-radius:3px}
+.tile.done b::after{content:" ✓";color:#1fa34a}
+.hint{text-align:center;color:var(--muted);font-size:14px;margin-top:20px}
+.deep h4{font:700 15px Archivo,sans-serif;margin:12px 0 3px}
+.deep p{margin:0;font-size:15px}
+.deep .tag{margin-top:14px}
+.chk{background:color-mix(in srgb,var(--amber) 10%,var(--card));border-left:3px solid var(--amber);padding:10px 12px;margin-top:6px;font-size:14px}
+.chk div+div{margin-top:6px}
+.arrows{position:absolute;right:max(24px,calc(50% - 360px));top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:14px}
+.arrows button{width:56px;height:56px;border-radius:50%;border:0;background:var(--ink);color:var(--card);font-size:22px;cursor:pointer}
+.arrows button:focus-visible,.tile:focus-visible,.nav:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.chips{display:none}
+.pic.short{height:28%}
+.tag.unv{color:var(--amber)}
+.tag.amber{color:var(--amber)}
+.lnk{color:var(--red)}
+.ent{border-top:1px solid var(--line);padding:12px 0}
+.ent .small{color:var(--muted);font-size:13px}
+.ent dl{margin:6px 0 0;display:grid;grid-template-columns:max-content minmax(0,1fr);gap:4px 12px;font-size:14px}
+.ent dt{color:var(--muted)}
+.ent dd{margin:0}
+.note{color:var(--muted);font-size:12px;margin-top:auto;line-height:1.4}
+@media(max-width:820px){.app{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}.side{display:none}.chips{display:flex;gap:6px;overflow-x:auto;padding:8px max(16px,env(safe-area-inset-left,0px));background:var(--side);border-bottom:1px solid var(--line);scrollbar-width:none}.chips .nav{flex:none;white-space:nowrap;padding:6px 12px;border-radius:16px;background:var(--bg);font-size:13px}.arrows{display:none}.reader{width:100%}.body{padding:0 max(18px,env(safe-area-inset-left,0px)) 14px}}
+</style>
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">Police Buddy</div>
+    <div class="date" id="dt">Loading…</div>
+    <h3>Sections</h3>
+    <div id="nav"></div>
+    <div class="note">Illustrations are drawn per story type. Tap "Full story" for the source article.</div>
+  </aside>
+  <div class="chips" id="chips"></div>
+  <main class="stage">
+    <div class="reader" id="reader" tabindex="0" aria-label="Stories"></div>
+    <div class="arrows"><button id="up" aria-label="Previous story">&#8963;</button><button id="dn" aria-label="Next story">&#8964;</button></div>
+  </main>
+</div>
+<script>
+{
+const P={
+ sky:(a,b)=>`<defs><linearGradient id="g${a.slice(1)}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="400" height="240" fill="url(#g${a.slice(1)})"/>`,
+ ship:()=>P.sky("#1d3b6e","#4f7fb8")+`<rect y="160" width="400" height="80" fill="#0e2a52"/><path d="M60 150h250l-25 35H90z" fill="#c8102e"/><path d="M90 185h195l-8 10H98z" fill="#5a0a16"/><rect x="230" y="112" width="48" height="38" fill="#eef1f6"/><rect x="238" y="96" width="14" height="16" fill="#2b2f36"/><rect x="100" y="138" width="110" height="12" fill="#2b2f36"/><g fill="#9fc0e6" opacity=".5"><rect x="20" y="200" width="70" height="3"/><rect x="260" y="212" width="90" height="3"/><rect x="140" y="222" width="60" height="3"/></g>`,
+ boat:()=>P.sky("#2a7ab0","#8cc6e6")+`<rect y="165" width="400" height="75" fill="#155a85"/><path d="M110 160h180l-20 25H130z" fill="#f2f2ee"/><g fill="#b8874f"><rect x="140" y="132" width="30" height="28"/><rect x="172" y="132" width="30" height="28"/><rect x="204" y="132" width="30" height="28"/><rect x="156" y="106" width="30" height="26"/><rect x="188" y="106" width="30" height="26"/></g><rect x="250" y="120" width="4" height="40" fill="#333"/>`,
+ gavel:()=>P.sky("#3b2f2a","#7a5d4a")+`<path d="M90 70h220l-110-40z" fill="#e8e1d6"/><g fill="#d8cfc1">${[0,1,2,3,4].map(i=>`<rect x="${105+i*42}" y="78" width="20" height="100"/>`).join("")}</g><rect x="80" y="178" width="240" height="14" fill="#e8e1d6"/><rect x="70" y="192" width="260" height="12" fill="#cbbfae"/>`,
+ lock:()=>P.sky("#0b3d91","#1f6fd6")+`<g fill="#7fb2ff" opacity=".35">${Array.from({length:40},(_,i)=>`<text x="${(i*53)%400}" y="${20+(i*37)%220}" font-size="14" font-family="monospace">${i%2?"1010":"0110"}</text>`).join("")}</g><path d="M170 105v-22a30 30 0 0160 0v22" fill="none" stroke="#f5f7fb" stroke-width="12"/><rect x="150" y="105" width="100" height="78" rx="10" fill="#f5f7fb"/><circle cx="200" cy="138" r="10" fill="#0b3d91"/><rect x="196" y="140" width="8" height="22" fill="#0b3d91"/>`,
+ house:()=>P.sky("#f4b6a0","#fde3c8")+`<circle cx="320" cy="60" r="28" fill="#fff4d6"/><path d="M120 120l80-60 80 60z" fill="#b5523b"/><rect x="135" y="120" width="130" height="80" fill="#fff8ef"/><rect x="185" y="150" width="30" height="50" fill="#b5523b"/><rect x="148" y="135" width="26" height="22" fill="#8fb8d8"/><rect x="226" y="135" width="26" height="22" fill="#8fb8d8"/><rect y="200" width="400" height="40" fill="#7aa35a"/>`,
+ tape:()=>P.sky("#2d3340","#59647a")+`<rect x="60" y="70" width="280" height="130" fill="#8792a6"/><g fill="#b9c6dc">${[0,1,2,3,4,5].map(i=>`<rect x="${78+i*44}" y="90" width="30" height="40"/>`).join("")}</g><rect x="170" y="150" width="60" height="50" fill="#3a4150"/><g transform="rotate(-8 200 175)"><rect x="-20" y="165" width="440" height="22" fill="#f5c400"/><text x="200" y="181" text-anchor="middle" font-size="13" font-weight="700" fill="#1a1a1a" font-family="Archivo,sans-serif">POLICE LINE · DO NOT CROSS · POLICE LINE</text></g>`,
+ envelope:()=>P.sky("#4a2c6e","#8b5fb8")+`<rect x="110" y="80" width="180" height="110" rx="6" fill="#f1e8d6"/><path d="M110 86l90 60 90-60" fill="none" stroke="#c9b58f" stroke-width="5"/><rect x="150" y="55" width="100" height="44" rx="3" fill="#5fa86b" transform="rotate(-10 200 77)"/><circle cx="200" cy="77" r="10" fill="#3e7a49"/>`,
+ money:()=>P.sky("#0f5132","#2f8f5b")+`<g>${[0,1,2,3].map(i=>`<rect x="${70+i*8}" y="${150-i*16}" width="150" height="58" rx="4" fill="${i%2?"#cfe9c9":"#a9d8a0"}" stroke="#0f5132" stroke-width="2"/>`).join("")}</g><circle cx="168" cy="125" r="14" fill="#0f5132" opacity=".3"/><rect x="250" y="60" width="78" height="140" rx="12" fill="#11151c"/><rect x="258" y="74" width="62" height="108" rx="4" fill="#f5f7fb"/><rect x="266" y="88" width="46" height="8" fill="#c8102e"/><rect x="266" y="104" width="34" height="6" fill="#9aa3b2"/><rect x="266" y="116" width="40" height="6" fill="#9aa3b2"/>`,
+ gate:()=>P.sky("#ffb347","#ffd89b")+`<rect y="180" width="400" height="60" fill="#5b5b5b"/><g fill="#fff">${[0,1,2,3,4].map(i=>`<rect x="${20+i*80}" y="206" width="40" height="5"/>`).join("")}</g><rect x="40" y="90" width="320" height="22" fill="#1e3a5f"/><text x="200" y="106" text-anchor="middle" fill="#fff" font-size="13" font-weight="700" font-family="Archivo,sans-serif">CHECKPOINT</text><rect x="60" y="112" width="10" height="70" fill="#1e3a5f"/><rect x="330" y="112" width="10" height="70" fill="#1e3a5f"/><path d="M150 150h110l14 30H136z" fill="#c8102e"/><rect x="150" y="135" width="80" height="20" rx="4" fill="#9fc0e6"/><g fill="#2b2f36">${[0,1,2,3,4,5].map(i=>`<rect x="${270+i*7}" y="150" width="5" height="22" rx="2"/>`).join("")}</g>`,
+ road:()=>P.sky("#1b2a4a","#41557d")+`<path d="M170 240L195 90h10l25 150z" fill="#30343c"/><path d="M0 240L195 90 0 150z" fill="#26402f"/><path d="M400 240L205 90 400 150z" fill="#26402f"/><g fill="#f5f5f5">${[0,1,2,3].map(i=>`<rect x="${198-i*0.5}" y="${100+i*35}" width="${4+i*2}" height="${10+i*6}"/>`).join("")}</g><g fill="#ff7a00">${[[140,200],[250,200],[165,160]].map(([x,y])=>`<path d="M${x} ${y}l10-30 10 30z"/>`).join("")}</g><circle cx="200" cy="40" r="6" fill="#ff3b3b"/><circle cx="216" cy="40" r="6" fill="#3b7bff"/>`,
+ silo:()=>P.sky("#6b6f76","#b7bcc4")+`<g fill="#d9dde3"><circle cx="150" cy="60" r="34"/><circle cx="185" cy="45" r="28"/><circle cx="125" cy="40" r="22"/></g><rect x="120" y="90" width="60" height="110" fill="#9aa3b2"/><ellipse cx="150" cy="90" rx="30" ry="8" fill="#c3c9d2"/><rect x="200" y="110" width="50" height="90" fill="#8792a6"/><rect x="260" y="130" width="90" height="70" fill="#7a8599"/><rect y="200" width="400" height="40" fill="#4a4f57"/>`,
+ search:()=>P.sky("#123a6b","#2f6db5")+`<circle cx="190" cy="115" r="48" fill="none" stroke="#f5f7fb" stroke-width="12"/><rect x="226" y="148" width="60" height="16" rx="8" fill="#f5f7fb" transform="rotate(40 226 148)"/><circle cx="190" cy="102" r="14" fill="#f5c400"/><path d="M166 140a24 20 0 0148 0z" fill="#f5c400"/>`,
+ badge:()=>P.sky("#0b3d91","#2a5bb8")+`<path d="M200 45l60 22v48c0 40-28 66-60 80-32-14-60-40-60-80V67z" fill="#f5c400"/><path d="M200 62l44 16v37c0 30-20 50-44 62-24-12-44-32-44-62V78z" fill="#0b3d91"/><path d="M200 92l9 18 20 3-14 14 3 20-18-9-18 9 3-20-14-14 20-3z" fill="#f5c400"/>`,
+ pills:()=>P.sky("#5b2a86","#9a5fd0")+`<g transform="rotate(-25 200 120)"><rect x="120" y="100" width="160" height="50" rx="25" fill="#f5f7fb"/><path d="M200 100h55a25 25 0 010 50h-55z" fill="#ff5a6e"/></g><g fill="#f5f7fb" opacity=".8"><circle cx="110" cy="180" r="12"/><circle cx="300" cy="70" r="10"/><circle cx="320" cy="180" r="14"/></g>`
+};
+
+const scene=k=>`<svg viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${(P[k]||P.badge)()}</svg>`;
+const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"#";
+const R=document.getElementById("reader");
+const NAMES={intl:"International",reg:"Regional",sg:"Singapore"};
+
+function build(D){
+ document.title="Police Buddy · "+(D.edition||"");
+ document.getElementById("dt").textContent=(D.date_label||D.date||"")+(D.edition?" · "+D.edition:"");
+ const order=["intl","reg","sg"];
+ for(let i=order.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
+ const S=D.sections||{};
+ const secs=order.map(id=>({id,name:NAMES[id],n:(S[id]||[]).length||1}));
+ secs.push({id:"focus",name:"Focus",n:1},{id:"work",name:"Of Work Interest",n:1});
+ if(D.checks&&D.checks.length) secs.push({id:"checks",name:"Entity Checks",n:1});
+ const KEY="pb-read-"+(D.date||"")+"-"+(D.edition||"");
+ let read=new Set();
+ try{read=new Set(JSON.parse(localStorage.getItem(KEY)||"[]"));}catch(e){}
+ const save=()=>{try{localStorage.setItem(KEY,JSON.stringify([...read]));}catch(e){}};
+ const foot=(s,u)=>`<div class="foot"><span>${esc(s)}</span>${u?`<a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">Full story ›</a>`:""}</div>`;
+ const story=(sec,st,i)=>`<article class="card" data-id="${sec}-${i}" data-sec="${sec}"><div class="pic">${scene(st.k)}</div><div class="body"><div class="tag${st.unverified?" unv":""}">${esc(NAMES[sec])}${st.unverified?" · Unverified / developing":""}</div><h2>${esc(st.h)}</h2><div class="when">${esc(st.w)}</div><ul>${(st.b||[]).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>${foot(st.s,st.u)}</div></article>`;
+ const quiet=(sec,msg)=>`<article class="card" data-id="${sec}-0" data-sec="${sec}"><div class="pic">${scene("badge")}</div><div class="body"><div class="tag">${esc(NAMES[sec])}</div><h2>${esc(msg||"No fresh developments.")}</h2></div></article>`;
+ const prog=after=>`<section class="card prog" data-prog="${after}"><h2>Your progress</h2><div class="tiles"></div><div class="hint">Choose a section or scroll down for the next story.</div></section>`;
+ const F=D.focus||{};
+ const focus=()=>`<article class="card" data-id="focus-0" data-sec="focus"><div class="pic short">${scene(F.k)}</div><div class="body deep"><div class="tag">Focus</div><h2>${esc(F.h||"No new article warrants analysis.")}</h2>${F.why?`<p><b>Why this one:</b> ${esc(F.why)}</p>`:""}${(F.parts||[]).map(([a,b])=>`<h4>${esc(a)}</h4><p>${esc(b)}</p>`).join("")}${F.think&&F.think.length?`<h4>Thinking it through</h4><ul>${F.think.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}${F.u?foot("Analysis · "+(F.s||""),F.u):""}</div></article>`;
+ const W=D.work||{};
+ const work=()=>`<article class="card" data-id="work-0" data-sec="work"><div class="pic short">${scene(W.k)}</div><div class="body deep"><div class="tag amber">Of Work Interest</div><h2>${esc(W.h||"Nothing qualifying today")}</h2>${W.u?`<div class="when">${esc(W.w)} · <a href="${esc(safeUrl(W.u))}" target="_blank" rel="noopener" class="lnk">${esc(W.s)}</a></div>`:""}${W.line?`<h4>The article</h4><p>${esc(W.line)}</p>`:""}${W.why?`<h4>Why it was highlighted</h4><p>${esc(W.why)}</p>`:""}${W.checks&&W.checks.length?`<h4>Checks done online</h4><div class="chk">${W.checks.map(x=>`<div>• ${esc(x)}</div>`).join("")}</div>`:""}${W.none?`<p>${esc(W.none)}</p>`:""}${W.screened?`<p class="note"><i>Screened by public web search.</i></p>`:""}</div></article>`;
+ const checks=()=>`<article class="card" data-id="checks-0" data-sec="checks"><div class="body deep" style="padding-top:22px"><div class="tag">Entity Checks</div><h2>Adverse media &amp; sanctions screening</h2>${D.checks_note?`<p class="note">${esc(D.checks_note)}</p>`:""}${D.checks.map(c=>`<div class="ent"><b>${esc(c.name)}</b><div class="small">${esc(c.re)}</div><dl><dt>Singapore nexus</dt><dd>${esc(c.nexus)}</dd><dt>Sanctions &amp; watchlists</dt><dd>${esc(c.sanctions)}</dd><dt>Court / regulator</dt><dd>${esc(c.court)}</dd><dt>Registration</dt><dd>${esc(c.reg)}</dd><dt>Other coverage</dt><dd>${esc(c.media)}</dd></dl></div>`).join("")}</div></article>`;
+ let html="";
+ secs.forEach(sec=>{
+  if(NAMES[sec.id]){const list=S[sec.id]||[];html+=list.length?list.map((st,i)=>story(sec.id,st,i)).join(""):quiet(sec.id,(D.quiet||{})[sec.id]);}
+  else html+=sec.id==="focus"?focus():sec.id==="work"?work():checks();
+  html+=prog(sec.id);
+ });
+ R.innerHTML=html;
+ const count=id=>[...read].filter(x=>x.startsWith(id+"-")).length;
+ const navHtml=()=>secs.map(s=>`<button class="nav" data-go="${s.id}">${esc(s.name)}<span>${count(s.id)}/${s.n}</span></button>`).join("");
+ const paint=()=>{
+  document.getElementById("nav").innerHTML=navHtml();
+  document.getElementById("chips").innerHTML=navHtml();
+  R.querySelectorAll(".prog").forEach(p=>{const after=p.dataset.prog;p.querySelector(".tiles").innerHTML=secs.map((s,i)=>{const c=count(s.id);return `<button class="tile${i<3?"":" wide"}${s.id===after?" now":""}${c>=s.n?" done":""}" data-go="${s.id}"><b>${esc(s.name)}</b><small>${s.n} ${s.n>1?"stories":"story"}</small><div class="bar"><i style="width:${Math.min(100,c/s.n*100)}%"></i></div></button>`;}).join("");});
+ };
+ paint();
+ const io=new IntersectionObserver(es=>{es.forEach(en=>{if(!en.isIntersecting)return;const id=en.target.dataset.id;if(id&&!read.has(id)){read.add(id);save();paint();}const sec=en.target.dataset.sec;document.querySelectorAll(".nav").forEach(n=>n.classList.toggle("on",n.dataset.go===sec));});},{root:R,threshold:.6});
+ R.querySelectorAll(".card[data-id]").forEach(c=>io.observe(c));
+}
+const all=()=>[...R.children];
+const cur=()=>Math.round(R.scrollTop/R.clientHeight);
+const go=n=>{const c=all();if(!c.length)return;n=Math.max(0,Math.min(c.length-1,n));c[n].scrollIntoView({behavior:"smooth"});};
+document.getElementById("up").onclick=()=>go(cur()-1);
+document.getElementById("dn").onclick=()=>go(cur()+1);
+document.addEventListener("keydown",e=>{if(e.key==="ArrowDown"){e.preventDefault();go(cur()+1);}if(e.key==="ArrowUp"){e.preventDefault();go(cur()-1);}});
+document.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(!b)return;const el=R.querySelector(`[data-sec="${b.dataset.go}"]`);if(el)el.scrollIntoView({behavior:"smooth"});});
+try{const tg=window.Telegram&&window.Telegram.WebApp;if(tg){tg.ready();tg.expand();}}catch(e){}
+fetch("today.json?v="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(build).catch(()=>{R.innerHTML=`<article class="card"><div class="pic">${scene("badge")}</div><div class="body"><h2>Today's briefing isn't available yet</h2><p>Please try again in a few minutes.</p></div></article>`;});
+
+}
+</script>
+</body>
+</html>
