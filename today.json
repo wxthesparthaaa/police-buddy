@@ -1,1 +1,108 @@
-{"date": "2026-12-07", "date_label": "Monday, 7 December 2026", "edition": "Evening update", "sections": {"intl": [{"k": "money", "h": "Sri Lanka investigates 120 foreign nationals detained in cyber-scam raid after Chinese tip-off", "w": "7 Dec, Colombo", "b": ["Sri Lankan authorities say they are investigating 120 foreigners detained in a raid on a suspected online-scam operation, Reuters reported on 7 Dec.", "Regional reports say those held are Chinese, Vietnamese and Cambodian nationals, and that the raid followed a tip-off from Chinese authorities.", "Sri Lanka has seen repeated mass arrests of foreigners this year as scam networks shift operations away from Southeast Asia."], "u": "https://www.usnews.com/news/world/articles/2026-12-07/sri-lanka-investigates-120-foreigners-over-cybercrime-official-says", "s": "Reuters (via US News)"}, {"k": "lock", "h": "Germany-led operation takes down SEVA crypto-laundering service; over EUR 270m frozen", "w": "1-2 Dec, Germany / Serbia / Czechia", "b": ["Germany's BKA, with Europol, took the SEVA laundering service offline on 1-2 Dec; it had reportedly run since 2015 and served ransomware groups including Conti, Rhysida and Trickbot.", "A linked Bitcoin cluster handled more than US$620m; over EUR 270m was frozen or seized, along with 30 phones and 150+ bank cards.", "Four arrests were reported: two suspected operators, reportedly Russian nationals aged 37, in Belgrade, and two in Czechia over a EUR 690,000 romance scam."], "u": "https://zerohour.day/story/f6459e65b91ca64eb1902ee7268c3e0977a86c11", "s": "ZeroHour (summarising The Register / Help Net Security)"}, {"k": "lock", "h": "Polish PM says NSO Group had full access to data from Pegasus spying under former government", "w": "7 Dec, Warsaw", "b": ["Prime Minister Donald Tusk said Israeli spyware maker NSO Group had full access to data the former PiS government gathered by surveilling opponents, including Tusk and his family.", "Polish prosecutors charged nine people last week, including former heads of the CBA, ABW and SKW intelligence services and the national police.", "A prosecutors' opinion from October said the data was routed through an anonymising network run by the manufacturer; NSO has long denied accessing customer data."], "u": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html", "s": "The Hacker News"}, {"k": "lock", "h": "Group-IB attributes espionage campaign against 123 organisations to India-nexus 'Patchwork' group", "w": "7 Dec, South Asia", "b": ["Security firm Group-IB attributes phishing campaigns using the BADNEWS backdoor to Patchwork, which it describes as an India-nexus espionage group.", "More than 100 of the 123 targeted organisations were in Pakistan, about three in five of them federal or provincial government bodies.", "Targets also included Chinese universities and aerospace and energy firms, and Sri Lankan armed forces personnel. The attribution is Group-IB's."], "u": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html", "s": "The Hacker News"}, {"k": "money", "h": "Greek police arrest four over EUR 583,685 car-sale fraud using AI-generated images", "w": "3 Dec, Attica / Evia", "b": ["Greece's Directorate for Combating Organised Crime arrested four Greek nationals, aged 23, 25, 36 and 43, including the alleged ringleader, in raids on 3 Dec.", "The group allegedly used AI-generated photos and videos to convince buyers that vehicles were on their way, taking EUR 583,685.", "Charges include criminal organisation, fraud, forgery and money laundering; six others are named for complicity."], "u": "https://greekcitytimes.com/2026/12/07/police-arrest-four-ai-car-sale-fraud/", "s": "Greek City Times"}], "reg": [{"k": "pills", "h": "Update: Malaysia says 26 now held in RMAF drug-smuggling case; dismissal likely for personnel", "w": "7 Dec, Subang Air Base", "b": ["Updating the RMAF air-route drug case: 26 people are now held, 9 RMAF personnel, 2 Prisons officers, 1 Customs officer and 14 civilians, and 8 have been charged.", "Three RMAF personnel face s39B Dangerous Drugs Act charges; others are held under SOSMA or remanded. Over 1,100kg of drugs (RM56.88m) and RM778,700 in assets were seized.", "Armed Forces chief Gen Malek Razak Sulaiman said dismissal from service is on the cards for those arrested."], "u": "https://www.malaymail.com/news/malaysia/2026/12/07/rmaf-drug-smuggling-case-armed-forces-chief-confirms-dismissal-on-the-cards-for-arrested-personnel/246363", "s": "Malay Mail"}, {"k": "badge", "h": "Thai police arrest British drug fugitive in Chon Buri at UK National Crime Agency's request", "w": "5 Dec, Bang Lamung, Chon Buri", "b": ["Thailand's Crime Suppression Division arrested a 40-year-old Briton identified only as 'Benjamin' at a house in Bang Lamung on 5 Dec.", "The UK National Crime Agency sought the arrest; a Thai court warrant cites conspiracy to produce and sell Class C etizolam and acquiring criminal proceeds.", "He denies the charges and has been handed to prosecutors for extradition proceedings to the UK."], "u": "https://thai.news/news/thailand/british-drug-fugitive-arrested-bang-lamung-villa-pattaya", "s": "Thai.news"}], "sg": [{"k": "money", "h": "Singaporean, 28, charged over collecting S$50,000 from elderly victim of official-impersonation scam", "w": "7 Dec, Ang Mo Kio", "b": ["A 28-year-old Singaporean man was due in court on 7 Dec for allegedly collecting S$50,000 in cash from a 69-year-old woman at her void deck on 4 Dec.", "She had been told by callers posing as OCBC and MAS officers that she was linked to money laundering. Ang Mo Kio Division and Cyber Command arrested him within nine hours of her report.", "He faces abetment by conspiracy under s51 of the CDSA: up to 10 years' jail, a fine of up to S$500,000, or both."], "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261206_singaporean_man_to_be_charged_for_his_involvement_in_government_officials_impersonation_scam", "s": "Singapore Police Force"}, {"k": "gate", "h": "Nearly 35,000 travellers fined S$8.3m for undeclared goods at checkpoints from January to October", "w": "7 Dec, Singapore", "b": ["Singapore Customs says 34,936 travellers were caught between Jan and Oct 2026 for inaccurate or incomplete declarations, with S$8.3m in composition sums.", "That compares with 23,742 travellers and S$7.1m in 2025; 147 offenders this year paid the S$5,000 maximum composition sum.", "Fraudulent evasion carries a fine of up to 20 times the duty or GST evaded and/or up to two years' jail."], "u": "https://www.asiaone.com/singapore/gst-tax-evasion-customs-2026-january-october", "s": "AsiaOne (Singapore Customs release)"}, {"k": "search", "h": "Body of man, 35, recovered from Punggol Waterway after he ignored police and went under", "w": "6 Dec, Punggol", "b": ["Police were alerted at about 4.15am on 5 Dec and found the 35-year-old man swimming in the canal; he ignored instructions to come out and submerged.", "SCDF's DART team searched with sonar for more than four hours; his body was recovered at about 8.05am on 6 Dec.", "Police say preliminary investigations show no foul play; investigations are ongoing."], "u": "https://www.asiaone.com/singapore/punggol-waterway-body-found-missing-swimmer-police-warnings", "s": "AsiaOne"}, {"k": "money", "h": "Unverified: woman reports losing S$100 on unlicensed online 4D app, refund refused", "w": "7 Dec, Singapore", "b": ["According to a Stomp report, a 55-year-old woman says she deposited S$100 on an online 4D betting app, after which her account was deleted.", "She says the platform refused a refund after she made a police report; police confirmed a report was lodged.", "The GRA notes that Singapore Pools is the only licensed remote gambling operator in Singapore."], "u": "https://www.stomp.sg/trending-now/let-police-handle-it-woman-loses-100-online-4d-app-denied-refund-after-police-report", "s": "Stomp", "unverified": true}]}, "quiet": {"intl": "No fresh international developments since this morning's briefing.", "reg": "No fresh Southeast Asian developments since this morning's briefing.", "sg": "No fresh Singapore developments since this morning's briefing."}, "focus": {"k": "money", "h": "Sri Lanka's 120-person scam raid shows syndicates relocating beyond Southeast Asia", "u": "https://www.usnews.com/news/world/articles/2026-12-07/sri-lanka-investigates-120-foreigners-over-cybercrime-official-says", "s": "Reuters (via US News)", "why": "It is a clear sign that the scam-compound model is moving out of Southeast Asia, while still drawing on regional workers and targeting the same victims.", "parts": [["Internationally", "Sri Lanka has carried out several mass arrests of foreigners this year, and this raid reportedly followed a tip-off from China. This suggests source and victim countries are now sharing intelligence with new host states, rather than only with Myanmar, Cambodia and Laos."], ["Regionally", "Those held are reported to be Chinese, Vietnamese and Cambodian nationals, the same labour pool used in Mekong-area compounds. A likely reading is that the crackdowns on Myawaddy and Cambodian sites are pushing operators to relocate staff and equipment to South Asia rather than closing down."], ["In Singapore", "Relocation does not change the victims: Singapore residents remain a target, and the money still has to move through local bank accounts, mules and cash couriers. This evening's case of a 28-year-old charged for collecting S$50,000 from a 69-year-old is the local end of the same model."], ["The local policing angle", "For the Anti-Scam Command and Cyber Command, a move to new host countries means new phone prefixes, time zones and payment routes to watch. The CDSA and the Online Criminal Harms Act still apply to the local mules and couriers who handle the money. Frontline officers should expect more cash and gold collections at victims' homes, and public advisories should keep stressing that no government agency asks people to hand over cash."]], "think": ["Reported nationalities come from regional media; Sri Lankan authorities have not published a full breakdown.", "Arrest numbers alone do not show whether the operation was run from Sri Lanka or only staffed there.", "Watch for charges, deportations or extradition requests from China in the coming weeks."]}, "work": {"h": "Nothing qualifying today", "none": "No new article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle since this morning's briefing. This morning's spotlight still stands."}, "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.", "checks": [{"name": "NSO Group Technologies (Israel)", "re": "International — Polish PM says NSO had access to Pegasus data", "nexus": "No Singapore nexus found", "sanctions": "OFAC SDN — no match; UN — no match; EU — no match; UK OFSI — no match. Note: added to the US Commerce Department Entity List in Nov 2021 for supplying spyware used to target officials, journalists and activists (an export restriction, not a sanctions designation).", "court": "Not checked in a court registry this run", "reg": "Israeli company; OpenCorporates not checked this run", "media": "Wide prior coverage of the 2021 US Entity List listing (e.g. TechCrunch, Computer Weekly)."}, {"name": "SEVA / SEVA Club (crypto-laundering service)", "re": "International — SEVA laundering service taken down", "nexus": "No Singapore nexus found", "sanctions": "OFAC SDN — no match found; UN — no match; EU — no match; UK OFSI — no match (public web search).", "court": "Not found in public court/regulatory record", "reg": "Not applicable — not a registered company", "media": "None found beyond the takedown reports."}]}
+{
+ "date": "2026-12-08",
+ "date_label": "Tuesday, 8 December 2026",
+ "edition": "Morning briefing",
+ "sections": {
+  "intl": [
+   {
+    "k": "lock",
+    "h": "FBI, CISA warn hackers now using autonomous AI agents against government, infrastructure",
+    "w": "5 Dec, Washington",
+    "b": [
+     "FBI's IC3 issued advisory PSA261205 on 5 Dec saying AI-driven hacking tools have targeted government, law-enforcement and critical-infrastructure networks since at least October, automating intrusion steps from recon to data theft while humans still direct the campaigns.",
+     "Microsoft says China state-aligned group Storm-0940 used the open-source AI pen-testing tool ARTEX in an October ConnectWise supply-chain compromise, attempting sign-ins to over 2,250 cloud tenants and reaching privileged access in under three hours in some cases.",
+     "CrowdStrike linked a separate October campaign by China-based Vapor Panda, using the same tool, to attacks on 200+ organisations including foreign ministries, with malware planted at nine; Switzerland's cyber centre confirmed five AI-agent attacks and the European Commission's own systems were breached."
+    ],
+    "u": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+    "s": "The Hacker News"
+   },
+   {
+    "k": "lock",
+    "h": "AI-assisted hacker breaches Apereo CAS login servers, steals about 9,000 MFA secrets",
+    "w": "7 Dec, undisclosed",
+    "b": [
+     "CrowdStrike reported on 7 Dec that an unidentified, AI-assisted hacker breached three organisations - a US logistics firm, a multinational insurer and a US insurer - between 4 and 9 October via a since-patched flaw in Apereo CAS single sign-on software.",
+     "About 9,000 multi-factor authentication seeds were stolen along with Kerberos keys and SAML/OAuth signing material; in one intrusion the attacker reverse-engineered a proprietary encryption class in under six minutes.",
+     "CrowdStrike judged the activity human-guided from timed pauses between actions, and said language and timing clues point to a Turkish-speaking operator working in an Asia-Pacific or US-Pacific time zone; the attacker's identity remains unconfirmed."
+    ],
+    "u": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+    "s": "The Hacker News"
+   }
+  ],
+  "reg": [],
+  "sg": [
+   {
+    "k": "money",
+    "h": "2 Singaporean men arrested at Changi over Bali-linked unlicensed moneylending syndicate",
+    "w": "6-8 Dec, Singapore/Bali",
+    "b": [
+     "Police said on 7 Dec that two Singaporean men, aged 36 and 38, were deported from Bali by Indonesian immigration authorities on 6 Dec and arrested by CID officers on arrival at Changi Airport.",
+     "They are suspected of involvement in an overseas-based unlicensed moneylending syndicate targeting people in Singapore, linked to more than 1,500 unlicensed-moneylending-related police reports; they are due to be charged in court on 8 Dec.",
+     "Under the Moneylenders Act 2008, assisting unlicensed moneylending carries up to 4 years' jail, a fine of S$30,000-S$300,000 and up to 6 strokes of the cane for first-time offenders."
+    ],
+    "u": "https://mothership.sg/2026/12/singaporean-men-deported-singapore-bali-moneylending/",
+    "s": "Mothership"
+   }
+  ]
+ },
+ "quiet": {
+  "intl": "",
+  "reg": "Quiet day for fresh regional news - nothing new within the last 3 days beyond stories already covered in earlier editions.",
+  "sg": ""
+ },
+ "focus": {
+  "k": "lock",
+  "h": "FBI/CISA warn hackers are weaponising autonomous AI against government and infrastructure",
+  "u": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+  "s": "The Hacker News",
+  "why": "It marks a confirmed shift from AI-assisted to AI-autonomous intrusion tooling, with state-linked actors already using it against government and infrastructure targets on at least three continents.",
+  "parts": [
+   [
+    "Internationally",
+    "US authorities say AI penetration-testing tools once built for defenders are now driving real intrusions, compressing attack timelines from weeks to hours. Microsoft and CrowdStrike have tied two separate China state-aligned groups to the same toolset, used against a US IT supply-chain vendor and foreign ministries on multiple continents. Western agencies - the FBI, CISA and Switzerland's national cyber centre - are now treating 'agentic' attack frameworks as an active, not theoretical, threat."
+   ],
+   [
+    "Regionally",
+    "No Southeast Asian victim has been named in this campaign so far, but the region's governments and critical-infrastructure operators use much of the same enterprise software (identity, VPN and cloud-management tools) that the attackers targeted elsewhere, so an unpatched instance here is a plausible target. Singapore's own HTX and CSA have separately flagged AI-enabled cyber risk as a reason to speed up security migration."
+   ],
+   [
+    "In Singapore",
+    "Singapore's financial institutions, ports and government e-services are high-value, highly connected targets that would attract the same kind of automated reconnaissance-to-exfiltration tooling described in the advisory. A successful supply-chain compromise of a widely used vendor here could cascade across many downstream organisations at once, as happened with the ConnectWise case described internationally."
+   ],
+   [
+    "The local policing angle",
+    "CSA and SPF's Cyber Command would likely lead on any intrusion into local systems, with the Computer Misuse Act the likely charge; a state-linked actor would also draw in CSA's national-level incident response rather than SPF alone. Frontline officers are more likely to encounter the fallout - a business reporting a breach, fraud flowing from stolen credentials - than the intrusion itself. The advisory's prevention message is unchanged: patch internet-facing software quickly and watch for unusual automated-looking account activity, since the entry points described (an unpatched SSO or helpdesk tool) are mundane even where the tooling used afterwards is new."
+   ]
+  ],
+  "think": [
+   "This assumes CrowdStrike's and Microsoft's attribution to Storm-0940 and Vapor Panda holds; both groups are named by researchers, not sanctioned or criminally charged, so the state-link claim is an attribution, not a court finding.",
+   "A limitation: no financial-loss or breach-count figures are public yet for Singapore or Southeast Asia specifically, so the real regional exposure is unknown rather than confirmed absent.",
+   "Watch for whether CISA or an ASEAN counterpart names a local or regional victim in the coming weeks - that would confirm the threat has reached this region rather than stayed Western-focused."
+  ]
+ },
+ "work": {
+  "h": "Nothing qualifying today",
+  "none": "No article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle was found in the last 14 days."
+ },
+ "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.",
+ "checks": [
+  {
+   "name": "Storm-0940 (China state-aligned hacking group)",
+   "re": "International #1 - group named by Microsoft in the FBI/CISA AI-agent attack advisory",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "OFAC SDN - no match; UN Consolidated - no match; EU Consolidated - no match; UK OFSI - no match; Interpol - not applicable (not a wanted-person notice). No designation found under this researcher-assigned name; note OFAC has sanctioned other, differently-named China state-linked hacking entities in unrelated prior actions.",
+   "court": "Not found in public court/regulatory record",
+   "reg": "Not applicable - a threat-actor designation by security researchers, not a registered business entity",
+   "media": "Additional coverage: contemporaneous Microsoft MSTIC attribution of the ConnectWise supply-chain campaign, as cited in the article already linked above. No further independent hit found."
+  },
+  {
+   "name": "Vapor Panda (China-based hacking group)",
+   "re": "International #1 - group named by CrowdStrike in the FBI/CISA AI-agent attack advisory",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "OFAC SDN - no match; UN Consolidated - no match; EU Consolidated - no match; UK OFSI - no match; Interpol - not applicable (not a wanted-person notice). No designation found under this researcher-assigned name.",
+   "court": "Not found in public court/regulatory record",
+   "reg": "Not applicable - a threat-actor designation by security researchers, not a registered business entity",
+   "media": "Additional coverage: contemporaneous CrowdStrike Counter Adversary Operations attribution of the foreign-ministry targeting campaign, as cited in the article already linked above. No further independent hit found."
+  }
+ ]
+}
