@@ -15,34 +15,21 @@
     ],
     "u": "https://home.treasury.gov/news/press-releases/sb0708/",
     "s": "U.S. Department of the Treasury"
-   }
-  ],
-  "reg": [
-   {
-    "k": "money",
-    "h": "Thai-led 'Disruption Week' nets 50 arrests, cuts links to 40 Myanmar scam compounds",
-    "w": "9 Dec, Bangkok",
-    "b": [
-     "Thailand's Anti-Cyber Scam Center ran a three-day operation with the FBI, blockchain analytics firm Chainalysis, Meta, SpaceX and 30 law enforcement agencies from 12 countries, leading to 50 arrests across 36 online-fraud cases.",
-     "Thai police severed internet and telephone links to 40 scam compounds operating from Myanmar and relaying Thai signals across the border, and expanded the Information Technology Crime Suppression Centre to coordinate nationwide.",
-     "Chainalysis said it referred US$4.5 million in potentially seizable wallet balances to law enforcement and identified hundreds of scam-linked domains using leads from Meta and other partners."
-    ],
-    "u": "https://www.chainalysis.com/blog/operation-disruption-week-myanmar-scam-centers/",
-    "s": "Chainalysis"
    },
    {
     "k": "money",
-    "h": "12 arrested in Thailand over fake online-shop scam, 100 million baht laundered",
-    "w": "9 Dec, Bangkok/Nonthaburi/Sa Kaeo",
+    "h": "Update: Thai-led 'Disruption Week' op revealed as FBI/Chainalysis/Meta/SpaceX coalition",
+    "w": "9 Dec, Bangkok",
     "b": [
-     "Thai police arrested 12 Thai and other nationals, aged 24 to 45, over a fake online-shop scam that lured a victim through a Facebook page and a Line chat group called 'Best Market Place,' taking five payments totalling about 149,021 baht (roughly US$4,400).",
-     "Investigators said the mule-account network had laundered more than 100 million baht since early 2026 through layered ATM withdrawals, cash deposits, goods purchases and conversion to digital currency, working for Chinese-led scam and illegal-gambling bosses for a 25 per cent cut.",
-     "Raids across five locations seized mobile phones, bank books and electronic cards; arrest warrants were also issued for Thai and Chinese network members still at large. No Reuters or Al Jazeera coverage of this case was found."
+     "A Thai-led operation first reported 4 Dec as cutting links to about 40 Myanmar-based scam networks with 50 arrests and 231 million baht frozen has now been detailed by blockchain analytics firm Chainalysis as 'Operation Disruption Week': a three-day effort by Thailand's Anti-Cyber Scam Center with the FBI, Meta, SpaceX and 30 law enforcement agencies from 12 countries.",
+     "Chainalysis said it separately referred US$4.5 million in potentially seizable wallet balances to law enforcement and identified hundreds of scam-linked domains, while Thai police expanded the Information Technology Crime Suppression Centre to coordinate nationwide.",
+     "The core figures (50 arrests, roughly 40 Myanmar scam compounds disconnected) match the 4 Dec report; the new detail is the coalition's full composition and the crypto-tracing contribution."
     ],
-    "u": "https://khaosodenglish.com/news/2026/12/09/12-arrested-over-fake-online-shop-scam-and-laundering-over-100-million-baht",
-    "s": "Khaosod English"
+    "u": "https://www.chainalysis.com/blog/operation-disruption-week-myanmar-scam-centers/",
+    "s": "Chainalysis"
    }
   ],
+  "reg": [],
   "sg": [
    {
     "k": "lock",
@@ -83,43 +70,43 @@
   ]
  },
  "quiet": {
-  "intl": "A dedicated sweep of OFAC, counter-terrorism, counter-espionage, foreign-interference and shadow-fleet trackers found only one fresh item clearing the 3-day bar today.",
-  "reg": "",
+  "intl": "",
+  "reg": "Quiet day for fresh Southeast Asia-specific news: the Thai scam-network items found today turned out to be updates to stories already covered on 4 and 9 December, so nothing new cleared the dedup bar for this section.",
   "sg": ""
  },
  "focus": {
   "k": "money",
-  "h": "Thai-led crackdown disrupts 40 Myanmar scam compounds, nets 50 arrests",
+  "h": "Full picture emerges of Thai-led coalition behind 40-compound Myanmar scam disruption",
   "u": "https://www.chainalysis.com/blog/operation-disruption-week-myanmar-scam-centers/",
   "s": "Chainalysis",
-  "why": "It is the clearest cross-border case today: a Thai-police-led operation with the FBI, a blockchain analytics firm and two US tech platforms, targeting scam compounds that victimise people across multiple countries including Singapore.",
+  "why": "It is the clearest cross-border case today: a previously terse 4 Dec report on a Thai-led scam crackdown has now been filled in with its full coalition and methods, including the crypto-tracing contribution relevant to Singapore's own financial-crime screening.",
   "parts": [
    [
     "Internationally",
-    "The operation reflects a broadening model of multi-agency, public-private coalitions -- the FBI, blockchain analytics firms and tech platforms acting together -- rather than single-country police actions against transnational scam syndicates. The use of crypto-tracing to flag freezable wallet balances in real time signals a shift toward following the money quickly rather than relying only on slower mutual legal assistance requests."
+    "The fuller picture confirms a broadening model of multi-agency, public-private coalitions -- the FBI, blockchain analytics firms and tech platforms acting together -- rather than single-country police actions against transnational scam syndicates. Using crypto-tracing to flag freezable wallet balances in real time signals a shift toward following the money quickly rather than relying only on slower mutual legal assistance requests."
    ],
    [
     "Regionally",
-    "Myanmar's border scam compounds have proven resilient to repeated crackdowns in Cambodia and Laos noted in recent weeks; cutting telecom and internet links targets the compounds' operating infrastructure directly rather than only arresting individuals. The mix of Thai and Chinese nationals in both this operation and the separate laundering case shows how recruitment and cash-out routes keep shifting across the region in response to enforcement."
+    "Myanmar's border scam compounds have proven resilient to repeated crackdowns in Cambodia and Laos in recent weeks; cutting telecom and internet links targets the compounds' operating infrastructure directly rather than only arresting individuals. That the same operation needed a follow-up disclosure five days later to reveal its full scope suggests regional enforcement communications are still catching up with the scale of these coalitions."
    ],
    [
     "In Singapore",
-    "Singapore residents are frequent targets of scam calls and messages routed through these same Myanmar-based compounds, and Singapore banks and e-wallets are common cash-out points for syndicate proceeds. The parallel Thai laundering case -- more than 100 million baht moved through layered ATM withdrawals, cash deposits and crypto conversion -- illustrates a typology Singapore's own banks and investigators already screen for."
+    "Singapore residents are frequent targets of scam calls and messages routed through these same Myanmar-based compounds, and Singapore banks and e-wallets are common cash-out points for syndicate proceeds. The crypto-tracing methodology Chainalysis describes mirrors the typology Singapore's own banks and investigators already screen for in local money-mule and crypto-laundering cases."
    ],
    [
     "The local policing angle",
-    "SPF's Anti-Scam Command and the Commercial Affairs Department are likely to encounter the same typologies among local victims: mule accounts, crypto cash-out and compound-run call scripts. Relevant laws include the CDSA for laundering scam proceeds and the Online Criminal Harms Act for compelling the blocking or takedown of scam-linked platforms. The prevention angle is straightforward: unsolicited investment or relationship approaches often trace back to Myanmar-based compounds, and reporting quickly to ScamShield or the police hotline gives the best chance of freezing funds before they are laundered through crypto."
+    "SPF's Anti-Scam Command and the Commercial Affairs Department are likely to encounter the same typologies among local victims: mule accounts, crypto cash-out and compound-run call scripts. Relevant laws include the CDSA for laundering scam proceeds and the Online Criminal Harms Act for compelling the blocking of scam-linked platforms. The prevention angle: unsolicited investment or relationship approaches often trace back to Myanmar-based compounds, and reporting quickly to ScamShield or the police hotline gives the best chance of freezing funds before they are laundered through crypto."
    ]
   ],
   "think": [
-   "The 50-arrests and 36-cases figures come from Chainalysis's own blog post -- a participant in the operation -- so its framing of effectiveness may be generous.",
-   "Previous crackdowns in Cambodia and Laos have had limited lasting impact according to independent analysts, so Myanmar's compounds may relocate rather than disband.",
-   "Watch whether displaced scam operations resurface elsewhere in the region within weeks, and whether the US$4.5 million in referred wallet balances is actually frozen or forfeited."
+   "The additional detail comes from Chainalysis's own blog post -- a participant in the operation -- so its framing of effectiveness may be generous.",
+   "Previous crackdowns in Cambodia and Laos have had limited lasting impact per independent analysts, so Myanmar's compounds may relocate rather than disband.",
+   "Watch whether displaced scam operations resurface elsewhere in the region, and whether the referred US$4.5 million in wallets is actually frozen or forfeited."
   ]
  },
  "work": {
   "h": "Nothing qualifying today",
-  "none": "No article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle was found in the last 14 days. A dedicated sweep (OFAC/MAS/MFA checks, charity-donation and export-control searches) turned up only an MHA terrorism-financing charge from 28 July 2026, which falls outside the 14-day window."
+  "none": "No article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle was found in the last 14 days. A dedicated sweep (OFAC/MAS/MFA checks, charity-donation and export-control searches) turned up only an MHA terrorism-financing charge dated 28 July 2026, which falls outside the 14-day window."
  },
  "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.",
  "checks": [
