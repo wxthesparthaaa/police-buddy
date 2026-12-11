@@ -1,1 +1,154 @@
-{"date": "2026-12-11", "date_label": "Friday, 11 December 2026", "edition": "Evening update", "sections": {"intl": [{"k": "search", "h": "Reuters: China institute MI5 links to state security funded 260+ papers in 20+ countries", "w": "11 Dec, London / global", "b": ["A Reuters review found China General Technology Research Institute (CGTRI) has funded more than 260 international research papers since 2016, involving academics in over 20 countries.", "Britain's MI5 said in a September espionage alert that CGTRI has 'very strong ties' to China's Ministry of State Security; over 90 projects involved US university academics.", "Singapore Management University was among non-UK universities with four or more CGTRI-linked projects; Singapore said it was aware of MI5's alert. Beijing called the allegations baseless."], "u": "https://dailywaadaa.com/world/2026/12/11/china-institute-accused-of-spy-links-funds-research-across-us-europe", "s": "Reuters via The Daily Waadaa"}, {"k": "lock", "h": "Google and Mandiant tie SharePoint zero-day, exploited two months before patch, to China-nexus group", "w": "11 Dec, global", "b": ["Google Threat Intelligence Group and Mandiant attributed exploitation of SharePoint flaw CVE-2026-56164 to a suspected China-nexus cluster, Plume Castle (formerly UNC6851).", "The flaw was used for about two months before Microsoft patched it; targets included telecommunications, aerospace and other organisations in North America and Europe.", "The group also deployed a bootkit called FLASHHILL against Citrix NetScaler appliances; Google assesses the motive as intelligence gathering, not financial crime."], "u": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html", "s": "The Hacker News"}, {"k": "lock", "h": "Passports of world leaders posted online after reported breach of Nigeria's immigration system", "w": "11 Dec, Abuja / London", "b": ["Passport images of Prince Harry, Meghan Markle, Indian PM Narendra Modi and French President Emmanuel Macron were posted online, with numbers and dates redacted, The Telegraph reported.", "Researcher Eaton Zveare claims the flaw potentially exposed about 830,000 passport applications, 404,000 visa applications and 304,000 e-visa applications.", "Downing Street confirmed authorities are looking into a potential breach; Zveare says he also found weaknesses in systems in Ethiopia, Fiji, Sri Lanka, Zambia and Ghana."], "u": "https://dailywaadaa.com/world/2026/12/11/passports-of-harry-meghan-macron-modi-leaked-online-after-nigeria-immigration-system-hacked", "s": "The Daily Waadaa (citing The Telegraph)"}], "reg": [{"k": "lock", "h": "Citizen Lab: Thai opposition leader's iPhone hacked five times with Paragon spyware", "w": "10 Dec, Bangkok", "b": ["Citizen Lab said with 'high confidence' that opposition leader Natthaphong Ruengpanyawut's iPhone was infected at least five times between February and June with Paragon spyware.", "The infections are dated 4 Feb, 9 Feb, 13 Mar, 19 May and 26 Jun; the spyware was built to survive reboots and iOS updates.", "Citizen Lab has not attributed the attacks to any Paragon customer; a Thai government spokesman had called suggestions of state involvement baseless in November."], "u": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html", "s": "The Hacker News"}, {"k": "badge", "h": "Thai immigration police arrest German fugitive, 44, wanted over child sexual abuse material", "w": "10 Dec, Pattaya", "b": ["Immigration police arrested a 44-year-old German man at a condominium on Thepprasit Road, Bang Lamung, Chon Buri, at about 1pm on 10 Dec, at the request of German federal police.", "He was wanted under German and European arrest warrants and reportedly an Interpol Red Notice, after fleeing a 16-month sentence for four counts of possessing such material.", "He faces two further distribution cases in Germany; his permission to stay is being revoked, and Thailand's TICAC task force will check for offences committed locally."], "u": "https://thethaiger.com/news/pattaya/german-fugitive-child-pornography-caught-pattaya", "s": "The Thaiger"}, {"k": "envelope", "h": "MACC arrests Myanmar labourer over alleged RM1,000 bribe offer to Kelantan policeman", "w": "9 Dec, Kelantan", "b": ["The Malaysian Anti-Corruption Commission arrested a Myanmar labourer in his 20s at about noon on 9 Dec at the Tanah Merah Immigration Depot, Kelantan.", "He allegedly offered a police officer RM1,000 on 14 June to avoid action over an invalid UNHCR card.", "Kelantan MACC director Datuk Syamsul Osman confirmed the case is being investigated under Section 17(b) of the MACC Act 2009; no charge has been reported."], "u": "https://thesun.my/news/myanmar-national-arrest-bribe-police-officer", "s": "The Sun (Malaysia)"}], "sg": [{"k": "search", "h": "Update: Sydney spy suspect named as Shen Yixin; ACRA lists a Singapore company tied to his firm", "w": "11 Dec, Singapore / Sydney", "b": ["Updating this morning's report: the man charged in Sydney with foreign interference and supporting China's MSS is Shen Yixin, 40, China-born and an Australian citizen since 2015.", "ABC reported his wealth firm WMOA claimed a Singapore office at Ocean Financial Centre, but reporters found no trace of it there; Shen is listed as director of its Singapore and Hong Kong entities.", "ACRA's Bizfile lists WMOA SG Pte Ltd at the Singapore Business Federation Centre. No Singapore authority has announced any action."], "u": "https://www.asiaone.com/singapore/alleged-china-spy-shen-yixin-raffles-place-australia", "s": "AsiaOne"}, {"k": "badge", "h": "MHA and MDDI to review rules on smart glasses amid privacy and voyeurism concerns", "w": "9 Dec, Singapore", "b": ["The Ministry of Home Affairs and the Ministry of Digital Development and Information said Singapore will review its regulatory frameworks for smart glasses.", "Existing laws already cover voyeurism, harassment and stalking under the Penal Code, POHA, the Online Safety (Relief and Accountability) Act and the PDPA; recording in public without consent is not automatically an offence.", "MOE says smart glasses and smart watches are banned in exam venues. New South Wales, Norway and the UK Parliament have moved to restrict the devices."], "u": "https://www.asiaone.com/singapore/smart-glasses-review-regulations-mddi-mha-privacy-voyeurism", "s": "AsiaOne"}, {"k": "gavel", "h": "Man, 37, jailed two weeks for threatening to send intimate videos of ex-girlfriend to her family", "w": "10 Dec, Singapore", "b": ["A divorced 37-year-old Singaporean secretly recorded intimate videos of his ex-girlfriend, 41, who is married, and in May 2026 sent them to her from a new Telegram account.", "He threatened to forward them to her husband and mother-in-law; she made a police report on 12 May.", "Charged with voyeurism and threatening to distribute intimate images, he pleaded guilty to one charge with the other taken into consideration, and was jailed two weeks."], "u": "https://mothership.sg/2026/12/man-send-intimate-videos-ex-girlfriend-husband-mother-in-law-charged/", "s": "Mothership"}, {"k": "gavel", "h": "Magistrate dismisses complaint built on 35 police reports about shirtless joggers", "w": "10 Dec, Singapore", "b": ["A condominium resident filed a Magistrate's Complaint citing 35 police reports made between 3 Jan and 4 Oct 2025 about men exercising shirtless or in thin shorts in public.", "The senior magistrate dismissed it as disclosing no offence, and called her claim of inadequate police investigation 'entirely unfounded' (2026 SGMC 128).", "Her appeal was ruled frivolous and an abuse of process; the court said she had wasted police and court resources."], "u": "https://mothership.sg/2026/12/woman-complain-singapore-shirtless/", "s": "Mothership"}]}, "quiet": {"intl": "No fresh international developments since this morning's briefing.", "reg": "No fresh Southeast Asian developments since this morning's briefing.", "sg": "No fresh Singapore developments since this morning's briefing."}, "focus": {"k": "search", "h": "China institute with alleged MSS ties funded research worldwide, including at a Singapore university", "u": "https://dailywaadaa.com/world/2026/12/11/china-institute-accused-of-spy-links-funds-research-across-us-europe", "s": "Reuters via The Daily Waadaa", "why": "It is the clearest cross-border counter-espionage story of the day, and it names a Singapore university.", "parts": [["Internationally", "MI5 has publicly linked CGTRI to China's Ministry of State Security, and Reuters now maps its funding across more than 20 countries, with over 90 projects involving US academics. Western agencies are moving from warnings about single cases to exposing networks of research funding. Beijing rejects the allegations, so the link remains an intelligence assessment, not a court finding."], ["Regionally", "Southeast Asian universities and research institutes face the same pull of foreign grants, with fewer disclosure rules than the UK or US. Paired with today's Citizen Lab report on Thailand and this week's Sydney foreign-interference charge, this suggests intelligence services are using several low-visibility tools at once in the region: funding, spyware and hired researchers."], ["In Singapore", "Singapore Management University is named among institutions with four or more CGTRI-linked projects; nothing reported suggests wrongdoing by SMU or its staff. Singapore has said only that it is aware of MI5's alert. The exposure is reputational and in research security: dual-use findings, data and contacts could flow to a foreign intelligence service through ordinary-looking collaboration."], ["The local policing angle", "Foreign interference and espionage fall to ISD, under the Foreign Interference (Countermeasures) Act and the Official Secrets Act, rather than to frontline SPF units. Frontline officers are unlikely to meet this directly, but reports from academics approached with unusual funding offers or data requests should be routed promptly to ISD. The prevention angle is research-security awareness: knowing who funds a project and what data leaves the institution."]], "think": ["Assumption: MI5's assessment of CGTRI is accurate; it has not been tested in court and China disputes it.", "Limitation: co-authoring a funded paper does not mean an academic knew of, or helped, any intelligence purpose.", "Watch: whether Singapore agencies or universities issue research-security guidance, and whether CGTRI is added to any US or UK sanctions or export-control list."]}, "work": {"h": "Nothing qualifying today", "none": "No new article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle since this morning's briefing. This morning's spotlight still stands."}, "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.", "checks": [{"name": "Shen Yixin, 40, Australian citizen (China-born)", "re": "Singapore — Update on the Sydney foreign-interference case", "nexus": "Singapore Entity (listed director of WMOA SG Pte Ltd, per AsiaOne/ABC)", "sanctions": "OFAC SDN — no match; UN — no match; EU — no match; UK OFSI — no match; MAS — no match; Interpol Red Notice — no public notice found (in Australian custody)", "court": "Charged in Sydney (Australian Federal Police case); no Singapore court record found", "reg": "Not applicable (individual)", "media": "Al Jazeera/AFP, 8 Dec (covered this morning); AsiaOne, 11 Dec, on the Singapore entity"}, {"name": "WMOA SG Pte Ltd", "re": "Singapore — Update on the Sydney foreign-interference case", "nexus": "Singapore Entity", "sanctions": "OFAC — no match; UN — no match; EU — no match; UK OFSI — no match; MAS — no match", "court": "Not found in public court/regulatory record", "reg": "Listed on ACRA Bizfile at the Singapore Business Federation Centre (per AsiaOne); UEN and status not published in the article", "media": "None found beyond AsiaOne/ABC"}, {"name": "China General Technology Research Institute (CGTRI), China", "re": "International — Reuters review of MSS-linked research funding", "nexus": "Contacted someone from Singapore before (funded projects with Singapore Management University academics, per Reuters)", "sanctions": "OFAC SDN — no match found; UN — no match; EU — no match; UK OFSI — no match; MAS — no match; subject of MI5 'Espionage Alert' (Sept 2026), which is not a sanctions listing", "court": "Not found in public court/regulatory record", "reg": "Chinese entity; not found on OpenCorporates by web search", "media": "Reuters review, 11 Dec (via The Daily Waadaa)"}]}
+{
+ "date": "2026-12-12",
+ "date_label": "Saturday, 12 December 2026",
+ "edition": "Morning briefing",
+ "sections": {
+  "intl": [
+   {
+    "k": "money",
+    "h": "US Treasury sanctions 34 tied to Mexican cartel CJNG's 'Jardinero' network",
+    "w": "9 Dec, Washington D.C. / Mexico",
+    "b": [
+     "OFAC designated 34 Mexican individuals and entities on 9 Dec linked to Cartel de Jalisco Nueva Generacion figure Audias Flores Silva ('Jardinero'), arrested by Mexican authorities 27 Apr 2026 but whose network Treasury says still operates.",
+     "Raul Morin Flores ('Fresa') was named as now running the network; Treasury said its revenue comes from fuel theft and smuggling, timeshare fraud, money laundering and bribery of Mexican officials, including a former mayor accused of using police vehicles to move narcotics.",
+     "The action, under Executive Orders 14059 and 13224, was coordinated with the FBI, DEA, Homeland Security Investigations and Mexico's financial intelligence unit; no Reuters, Straits Times, CNA or Al Jazeera coverage of this specific designation was found."
+    ],
+    "u": "https://home.treasury.gov/news/press-releases/sb0708/",
+    "s": "U.S. Department of the Treasury"
+   }
+  ],
+  "reg": [
+   {
+    "k": "money",
+    "h": "Thai-led 'Disruption Week' nets 50 arrests, cuts links to 40 Myanmar scam compounds",
+    "w": "9 Dec, Bangkok",
+    "b": [
+     "Thailand's Anti-Cyber Scam Center ran a three-day operation with the FBI, blockchain analytics firm Chainalysis, Meta, SpaceX and 30 law enforcement agencies from 12 countries, leading to 50 arrests across 36 online-fraud cases.",
+     "Thai police severed internet and telephone links to 40 scam compounds operating from Myanmar and relaying Thai signals across the border, and expanded the Information Technology Crime Suppression Centre to coordinate nationwide.",
+     "Chainalysis said it referred US$4.5 million in potentially seizable wallet balances to law enforcement and identified hundreds of scam-linked domains using leads from Meta and other partners."
+    ],
+    "u": "https://www.chainalysis.com/blog/operation-disruption-week-myanmar-scam-centers/",
+    "s": "Chainalysis"
+   },
+   {
+    "k": "money",
+    "h": "12 arrested in Thailand over fake online-shop scam, 100 million baht laundered",
+    "w": "9 Dec, Bangkok/Nonthaburi/Sa Kaeo",
+    "b": [
+     "Thai police arrested 12 Thai and other nationals, aged 24 to 45, over a fake online-shop scam that lured a victim through a Facebook page and a Line chat group called 'Best Market Place,' taking five payments totalling about 149,021 baht (roughly US$4,400).",
+     "Investigators said the mule-account network had laundered more than 100 million baht since early 2026 through layered ATM withdrawals, cash deposits, goods purchases and conversion to digital currency, working for Chinese-led scam and illegal-gambling bosses for a 25 per cent cut.",
+     "Raids across five locations seized mobile phones, bank books and electronic cards; arrest warrants were also issued for Thai and Chinese network members still at large. No Reuters or Al Jazeera coverage of this case was found."
+    ],
+    "u": "https://khaosodenglish.com/news/2026/12/09/12-arrested-over-fake-online-shop-scam-and-laundering-over-100-million-baht",
+    "s": "Khaosod English"
+   }
+  ],
+  "sg": [
+   {
+    "k": "lock",
+    "h": "Update: CAAS says no critical systems hit in Changi Airport data breach",
+    "w": "10 Dec, Singapore",
+    "b": [
+     "The Civil Aviation Authority of Singapore said on 10 Dec that flight operations continue as normal with no impact on flight safety, after unauthorised access was found in one of Changi Airport Group's cloud computing environments.",
+     "Changi Airport Group has confirmed no credit card or banking details were compromised in the breach, which exposed flight-booking data including passport information for about 1.7 million passengers.",
+     "CAAS directed all aviation stakeholders at the Singapore air hub to step up cybersecurity vigilance; the public was advised to watch for phishing attempts posing as airlines or government agencies."
+    ],
+    "u": "https://www.asiaone.com/singapore/changi-airport-passenger-data-stolen-caas",
+    "s": "AsiaOne"
+   },
+   {
+    "k": "gate",
+    "h": "52 Singaporeans temporarily barred from leaving Vietnam over unpaid taxes",
+    "w": "11 Dec, Vietnam/Singapore",
+    "b": [
+     "Vietnam's tax department notified the Singapore Embassy in Hanoi on 8 Dec that 52 Singaporeans face exit restrictions: 6 over personal tax debts and 46 as legal representatives or beneficial owners of companies owing at least VND500 million (about S$24,840) in taxes or no longer operating at their registered address.",
+     "Singapore's Consulate-General in Ho Chi Minh City had already advised Singaporeans on 10 Nov to check their Vietnamese tax status and deregister inactive companies, warning that unresolved liabilities could trigger an exit ban.",
+     "Vietnam's tax authority said the information was shared solely to help the affected individuals settle their obligations; Mothership had contacted Singapore's Ministry of Foreign Affairs for comment."
+    ],
+    "u": "https://mothership.sg/2026/12/52-singaporeans-temporarily-barred-leaving-vietnam-outstanding-taxes/",
+    "s": "Mothership"
+   },
+   {
+    "k": "money",
+    "h": "Work-permit holder jailed for swapping price tags on air fryer, blender and quilt",
+    "w": "11 Dec, Tampines",
+    "b": [
+     "Wang Ning, 26, a Chinese national on a work permit, was jailed five days after he scanned a 55-cent potato tag for a S$55.90 air fryer, a cucumber tag for a S$59 blender and a carrot tag for a S$70 quilt at a self-checkout counter at Giant Tampines North Drive 2 on 1 Dec.",
+     "A store employee noticed the mismatch between what Wang had paid for and what was in his cart and alerted police; he was arrested that evening and charged on 3 Dec with one count each of cheating and theft.",
+     "Unrepresented in court, Wang said through a translator he was unsure why he had done it, citing his mother's recent hospital discharge and his role as sole breadwinner; the items and other goods taken totalled about S$298.76."
+    ],
+    "u": "https://mothership.sg/2026/12/man-scans-potato-airfryer-jail/",
+    "s": "Mothership"
+   }
+  ]
+ },
+ "quiet": {
+  "intl": "A dedicated sweep of OFAC, counter-terrorism, counter-espionage, foreign-interference and shadow-fleet trackers found only one fresh item clearing the 3-day bar today.",
+  "reg": "",
+  "sg": ""
+ },
+ "focus": {
+  "k": "money",
+  "h": "Thai-led crackdown disrupts 40 Myanmar scam compounds, nets 50 arrests",
+  "u": "https://www.chainalysis.com/blog/operation-disruption-week-myanmar-scam-centers/",
+  "s": "Chainalysis",
+  "why": "It is the clearest cross-border case today: a Thai-police-led operation with the FBI, a blockchain analytics firm and two US tech platforms, targeting scam compounds that victimise people across multiple countries including Singapore.",
+  "parts": [
+   [
+    "Internationally",
+    "The operation reflects a broadening model of multi-agency, public-private coalitions -- the FBI, blockchain analytics firms and tech platforms acting together -- rather than single-country police actions against transnational scam syndicates. The use of crypto-tracing to flag freezable wallet balances in real time signals a shift toward following the money quickly rather than relying only on slower mutual legal assistance requests."
+   ],
+   [
+    "Regionally",
+    "Myanmar's border scam compounds have proven resilient to repeated crackdowns in Cambodia and Laos noted in recent weeks; cutting telecom and internet links targets the compounds' operating infrastructure directly rather than only arresting individuals. The mix of Thai and Chinese nationals in both this operation and the separate laundering case shows how recruitment and cash-out routes keep shifting across the region in response to enforcement."
+   ],
+   [
+    "In Singapore",
+    "Singapore residents are frequent targets of scam calls and messages routed through these same Myanmar-based compounds, and Singapore banks and e-wallets are common cash-out points for syndicate proceeds. The parallel Thai laundering case -- more than 100 million baht moved through layered ATM withdrawals, cash deposits and crypto conversion -- illustrates a typology Singapore's own banks and investigators already screen for."
+   ],
+   [
+    "The local policing angle",
+    "SPF's Anti-Scam Command and the Commercial Affairs Department are likely to encounter the same typologies among local victims: mule accounts, crypto cash-out and compound-run call scripts. Relevant laws include the CDSA for laundering scam proceeds and the Online Criminal Harms Act for compelling the blocking or takedown of scam-linked platforms. The prevention angle is straightforward: unsolicited investment or relationship approaches often trace back to Myanmar-based compounds, and reporting quickly to ScamShield or the police hotline gives the best chance of freezing funds before they are laundered through crypto."
+   ]
+  ],
+  "think": [
+   "The 50-arrests and 36-cases figures come from Chainalysis's own blog post -- a participant in the operation -- so its framing of effectiveness may be generous.",
+   "Previous crackdowns in Cambodia and Laos have had limited lasting impact according to independent analysts, so Myanmar's compounds may relocate rather than disband.",
+   "Watch whether displaced scam operations resurface elsewhere in the region within weeks, and whether the US$4.5 million in referred wallet balances is actually frozen or forfeited."
+  ]
+ },
+ "work": {
+  "h": "Nothing qualifying today",
+  "none": "No article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle was found in the last 14 days. A dedicated sweep (OFAC/MAS/MFA checks, charity-donation and export-control searches) turned up only an MHA terrorism-financing charge from 28 July 2026, which falls outside the 14-day window."
+ },
+ "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.",
+ "checks": [
+  {
+   "name": "Audias Flores Silva (\"Jardinero\")",
+   "re": "International #1 -- OFAC sanctions 34 tied to CJNG's Jardinero network",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "OFAC: Match -- SDGT, EO 14059/13224, originally designated 18 Jun 2025, named again in the 9 Dec 2026 Jardinero-network action for CJNG leadership, fuel theft/timeshare fraud/money laundering. UN Consolidated: No match. EU Consolidated: No independent EU designation found (one Spanish-language headline referencing this action appears to describe the US listing, not a separate EU one). UK OFSI: No match. Interpol: No Red Notice found in public search (arrested by Mexican authorities 27 Apr 2026).",
+   "court": "Arrested by Mexican authorities 27 Apr 2026; not found in CourtListener, MACC, the Ombudsman/Sandiganbayan, or the Singapore Judiciary portal (foreign domestic matter, no public docket located).",
+   "reg": "Not applicable -- individual, not a Singapore-registered entity.",
+   "media": "https://globalsanctions.com/2026/12/us-adds-34-people-and-entities-linked-to-jalisco-cartel-network-to-terrorism-and-narcotics-sanctions-lists/ -- summary of the 9 Dec OFAC action"
+  },
+  {
+   "name": "Raul Morin Flores (\"Fresa\")",
+   "re": "International #1 -- OFAC sanctions 34 tied to CJNG's Jardinero network",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "OFAC: Match -- SDGT, EO 14059, designated 9 Dec 2026, named as now directing the Jardinero network's operations. UN Consolidated: No match. EU Consolidated: No independent match found. UK OFSI: No match. Interpol: Not applicable / no Red Notice found in public search.",
+   "court": "Not found in public court/regulatory record.",
+   "reg": "Not applicable -- individual, not a Singapore-registered entity.",
+   "media": "https://globalsanctions.com/2026/12/us-adds-34-people-and-entities-linked-to-jalisco-cartel-network-to-terrorism-and-narcotics-sanctions-lists/ -- summary of the 9 Dec OFAC action"
+  },
+  {
+   "name": "Wang Ning, 26 (Chinese national, work-permit holder)",
+   "re": "Singapore #3 -- self-checkout price-tag swap at Giant Tampines",
+   "nexus": "Singapore Individual (resident in Singapore on a work permit; offence and prosecution in Singapore)",
+   "sanctions": "OFAC: No match. UN Consolidated: No match. EU Consolidated: No match. UK OFSI: No match. MAS (TSOFA/UN list): No match.",
+   "court": "Charged 3 Dec 2026 in the State Courts of Singapore (one count each of cheating and theft); case not yet independently located on the Judiciary portal.",
+   "reg": "Not applicable -- not a registered entity.",
+   "media": "None found"
+  }
+ ]
+}
