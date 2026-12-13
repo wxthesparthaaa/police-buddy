@@ -1,1 +1,191 @@
-{"date": "2026-12-13", "date_label": "Sunday, 13 December 2026", "edition": "Morning briefing", "sections": {"intl": [{"k": "badge", "h": "Update: Congress calls Nvidia-China chip saga a 'counterintelligence catastrophe'", "w": "11 Dec, Washington", "b": ["At a closed House Intelligence Committee hearing on 11 December, top Democrat Rep. Jim Himes called the Jensen Huang-Alice Huang episode a 'counterintelligence catastrophe', saying the government never gave Huang a defensive security briefing despite his clearance.", "The case connects to Singapore: Huang's associate Alice Huang (Huang Le) was barred re-entry here, and a separate SDNY indictment this month added executive Shuwei Shao over Megaspeed's alleged diversion of Nvidia AI chips to China.", "Rep. Pat Fallon (R-TX) said Huang should not remain Nvidia CEO; Nvidia says it is tightening controls, including keeping ownership of systems sold to partners to curb diversion."], "u": "https://www.jpost.com/international/article-917901", "s": "The Jerusalem Post (via CNN)"}, {"k": "tape", "h": "Israeli police question woman over online threats to stab people, target new government", "w": "11-12 Dec, Israel", "b": ["Lahav 433's cyber unit detained a woman on 11 December after she allegedly posted 'I will carry out terrorist attacks' and threatened to stab members of PM Gadi Eisenkot's new government.", "Police say she confessed to the posts during questioning and was released to house arrest until Monday; no charges have been reported yet.", "Her name and age have not been released; the case surfaced amid heightened tension ahead of a planned Tel Aviv protest against the government."], "u": "https://www.jpost.com/israel-news/crime-in-israel/article-917896", "s": "The Jerusalem Post"}], "reg": [{"k": "money", "h": "Scammers allegedly firebomb Malaysian family's home over Singapore-linked job-scam debt", "w": "8-12 Dec, Selangor, Malaysia", "b": ["A Malaysian woman who travelled to Singapore for work lost S$2,000 to a Facebook 'headhunting' job scam, then could not repay a related loan; scammers began harassing her family in Malaysia from September, including with fake obituary photos.", "On 8 December, two people loitering outside the family home allegedly tried to throw a petrol bomb before a neighbour intervened and they fled; the family has lodged four police reports.", "Malaysian police initially declined to open a case before accepting the report; Singapore authorities said they could not intervene because the harassment took place in Malaysia."], "u": "https://mothership.sg/2026/12/msian-single-mum-comes-to-spore-to-work-loses-s2000-in-facebook-job-scam-family-in-msia-harassed-with-obituary-photos/", "s": "Mothership"}], "sg": [{"k": "tape", "h": "Vietnamese man jailed for molesting three women in one night at Marina Bay Sands casino", "w": "Sentenced; reported 12 Dec, Singapore", "b": ["Le Thanh Hai, 37, a Vietnamese national who has worked in Singapore for about nine years, was convicted of molesting three women, all Chinese nationals, at the MBS casino after drinking several beers.", "CCTV showed him touching the women's waists and groin area between about 12:36am and 1am; casino staff reported him, and he was arrested with a blood-alcohol reading of 75mg per 100ml.", "He faced four molestation charges, with three proceeded on and one taken into consideration; he was sentenced to four months and two weeks' jail. A gag order protects the victims' identities."], "u": "https://mothership.sg/2026/12/vietnam-man-molest-woman-sands-casino/", "s": "Mothership"}, {"k": "house", "h": "Stranger walks into Tampines flat mid-renovation, says he was 'just here to take a look'", "w": "Incident 30 Nov; reported 12 Dec, Tampines", "b": ["A stranger walked into a Block 476 Tampines Street 11 flat undergoing Home Improvement Programme works on 30 November; when the homeowner asked if he was project staff, he said he was 'just here to take a look' and left.", "The homeowner, Wang, spotted the man on CCTV footage and made a police report; police say the case is under investigation, with no arrest or identification confirmed.", "The family is urging other HIP households to watch for unfamiliar visitors, since renovation work often leaves unit doors propped open."], "u": "https://mothership.sg/2026/12/stranger-enters-tampines-flat-here-to-look/", "s": "Mothership"}]}, "quiet": {"intl": "Quiet day for fresh international news beyond the items above - nothing else new within the last 3 days.", "reg": "Quiet day for fresh Southeast Asia news beyond the item above - nothing else new within the last 3 days.", "sg": "Quiet day for fresh Singapore-specific news beyond the items above - nothing else new within the last 3 days."}, "focus": {"k": "badge", "h": "Congress calls Nvidia-China chip saga a 'counterintelligence catastrophe'", "u": "https://www.jpost.com/international/article-917901", "s": "The Jerusalem Post (via CNN)", "why": "It is the clearest active case tying an export-control and espionage failure to a standing Singapore disclosure trail.", "parts": [["Internationally", "At a closed House Intelligence Committee hearing on 11 December, lawmakers said the US government itself failed Nvidia CEO Jensen Huang by never giving him a defensive security briefing despite his clearance, after his association with Alice Huang (Huang Le), described by officials as a suspected Chinese intelligence contact. The episode sits alongside a widening SDNY indictment that this month added executive Shuwei Shao for allegedly diverting Nvidia AI chips to China through the Megaspeed network."], ["Regionally", "Southeast Asia sits inside the global AI chip supply chain the diversion scheme allegedly exploited, and tighter US export controls or chip-tracking rules would affect manufacturing, distribution and resale hubs across the region, not only China. Regional governments will be watching whether Nvidia's proposed fix, retaining ownership of systems sold to partners, creates new compliance obligations for local resellers and logistics firms."], ["In Singapore", "Singapore has its own thread in this case: Alice Huang was barred re-entry after Singapore authorities said they needed more information from the US side, and PM Lawrence Wong confirmed in late November that the Megaspeed probe here continues. A congressional finding of 'willful blindness' raises the stakes for how closely any Singapore-based intermediaries in a chip-resale chain are scrutinised."], ["The local policing angle", "Singapore's enforcement touchpoints run through the Ministry of Trade and Industry's Strategic Goods Control, Singapore Customs and ICA at the border, with CAD and ISD the natural leads on any money trail or intelligence angle respectively. The broader lesson for frontline agencies is that corporate security-clearance and briefing gaps, not just technical export controls, are now a recognised failure mode in chip-diversion cases, as seen earlier with the Singapore-registered Equus Mare Shipping designation in a separate Iran oil case."]], "think": ["Congress's language ('counterintelligence catastrophe', 'willful blindness') is political framing from a hearing, not a court finding - Jensen Huang has not been charged, and Alice Huang denies any intelligence role.", "It is not yet confirmed whether the congressional hearing and the Shuwei Shao/Megaspeed indictment are the same chip-diversion scheme or two linked-but-separate tracks of the broader China-chip-security story; reporting treats them as connected, but the hearing itself did not name Megaspeed.", "Watch for Singapore's own MHA/CAD findings on the Megaspeed probe, which PM Wong said needs more information from the US side - any update would clarify how deep the Singapore nexus runs."]}, "work": {"h": "Nothing qualifying today", "none": "No article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle was found in the last 14 days beyond stories already spotlighted (Equus Mare Shipping, 9 Dec; Megaspeed/Alice Huang, 11 Dec)."}, "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.", "checks": [{"name": "Alice Huang (Huang Le), Hong Kong", "re": "International #1 - Nvidia-China chip saga congressional hearing", "nexus": "Visited Singapore before", "sanctions": "Last verified 26 Nov 2026 across OFAC SDN, UN Consolidated, EU Consolidated, UK OFSI, Interpol Red Notice public DB - no match; unchanged since prior check (public web search screen).", "court": "Not found in public court/regulatory record; no personal indictment reported.", "reg": "Not applicable - individual", "media": "None found beyond prior coverage already logged (WSJ/Mothership, 26 Nov 2026)."}, {"name": "Le Thanh Hai, 37, Vietnamese", "re": "Singapore #1 - Marina Bay Sands casino molestation case", "nexus": "Singapore Individual", "sanctions": "OFAC SDN - no match; UN - no match; EU - no match; UK OFSI - no match; MAS TSOFA/UN list - no match (public web search; common name, no verified identifiers).", "court": "Case reported via State Courts (Mothership/Shin Min Daily News); docket reference not found via Singapore Judiciary portal search.", "reg": "Not applicable - individual", "media": "None found beyond Mothership/Shin Min Daily News report."}]}
+{
+ "date": "2026-12-13",
+ "date_label": "Sunday, 13 December 2026",
+ "edition": "Evening update",
+ "sections": {
+  "intl": [
+   {
+    "k": "lock",
+    "h": "China-linked hackers use Nepal-Tibet flood lures to target over 200 organisations",
+    "w": "13 Dec, Nepal/Tibet",
+    "b": [
+     "Security firm Volexity attributes a spear-phishing campaign to the China-nexus espionage group it tracks as StormBamboo.",
+     "Flood-themed emails, some sent from a compromised Bagmati Provincial Government account in Nepal, reached more than 200 mainly Tibetan and Nepalese targets.",
+     "The lures, tied to the 26 August 2026 Nepal-Tibet floods, delivered the Sliver implant; the attribution is Volexity's, not a government finding."
+    ],
+    "u": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+    "s": "The Hacker News"
+   }
+  ],
+  "reg": [
+   {
+    "k": "money",
+    "h": "Johor farmer loses RM698,000 to scammers posing as bank officers and police",
+    "w": "13 Dec, Tangkak, Johor",
+    "b": [
+     "A 57-year-old farmer in Tangkak was told he was linked to a fraud and money-laundering case and asked to pay for a supposed Bank Negara Malaysia audit.",
+     "He left RM600,000 in cash at a tree near a school in Kundang Ulu, Grisek, on 19 Nov, 24 Nov and 10 Dec, and transferred RM98,000 to a suspected mule account on 17 Nov.",
+     "Tangkak OCPD Supt Roslan Mohd Talib said the case, reported on 12 Dec, is being probed under Section 420 of the Penal Code. No arrests were reported."
+    ],
+    "u": "https://www.thestar.com.my/news/nation/2026/12/13/scammers-dupe-farmer-of-rm698000-in-new-tactic",
+    "s": "The Star"
+   },
+   {
+    "k": "pills",
+    "h": "Update: 27 now held in Malaysian air force drug case; two alleged masterminds have fled",
+    "w": "13 Dec, Tapah, Perak",
+    "b": [
+     "Home Minister Saifuddin Nasution Ismail said police are using Sosma because its 28-day detention suits the complex probe into drug trafficking using TUDM assets.",
+     "Those arrested include nine officers and TUDM members, two prison officers, one customs officer and 15 civilians, among them alleged mastermind Devid Udin.",
+     "Two more alleged masterminds, Nadzrib Faisal and his wife Nurulaida Jalaludin, have left the country; no Interpol Red Notice has been requested yet."
+    ],
+    "u": "https://www.thestar.com.my/news/nation/2026/12/13/drug-trafficking-using-tudm-assets-sosma-needed-for-complex-probe-says-home-minister",
+    "s": "The Star"
+   },
+   {
+    "k": "gavel",
+    "h": "Update: remand extended for seven Filipinos seized with weapons off Lahad Datu",
+    "w": "13 Dec, Lahad Datu, Sabah",
+    "b": [
+     "The Lahad Datu Magistrate's Court extended the remand of the seven Filipino men by four days, to Wednesday, under Section 8(a) of the Arms Act 1960.",
+     "The men were detained by the army on 8 Dec in a speedboat near Tanjung Batu with an M16, a Galil rifle, a grenade launcher, three pistols and body armour.",
+     "Home Minister Saifuddin Nasution Ismail said they are also being investigated under the Immigration Act 1959/63."
+    ],
+    "u": "https://www.thestar.com.my/news/nation/2026/12/13/remand-extended-for-seven-filipinos-detained-with-weapons",
+    "s": "The Star"
+   },
+   {
+    "k": "gate",
+    "h": "Thai forces arrest 55 Cambodians crossing the border illegally to work",
+    "w": "10-13 Dec, Sa Kaeo, Thailand",
+    "b": [
+     "Patrols near Ban Thap Phrik, Aranyaprathet district, intercepted 38 Cambodian workers (20 men, 18 women) and 17 dependants on Thursday evening.",
+     "Most said they had paid 2,500 baht each for transport to cut sugar cane for 350 baht a day; two had paid 7,000 baht each for construction work in Chonburi.",
+     "The group was handed to Khlong Nam Sai police; the Burapha Task Force said it will investigate the routes and people behind the crossings."
+    ],
+    "u": "https://www.khaosodenglish.com/news/2026/12/13/55-cambodians-caught-in-illegal-border-crossing-to-work-in-thailand/",
+    "s": "Khaosod English"
+   },
+   {
+    "k": "road",
+    "h": "Johor police impound 87 motorcycles in Iskandar Puteri illegal racing crackdown",
+    "w": "12 Dec, Iskandar Puteri, Johor",
+    "b": [
+     "Police issued 147 summonses and impounded 87 motorcycles at Medini and Puteri Harbour in an operation against illegal racing and street nuisance.",
+     "Officers inspected 79 men and 18 women aged 15 to 30; offences included riding without a licence, modified exhausts and fancy number plates.",
+     "Iskandar Puteri OCPD Asst Comm Radin Ramlan Radin Taha said the operations will continue."
+    ],
+    "u": "https://www.thestar.com.my/news/nation/2026/12/13/police-impound-87-motorcycles-issue-147-summonses-in-iskandar-puteri-crackdown",
+    "s": "The Star"
+   }
+  ],
+  "sg": [
+   {
+    "k": "money",
+    "h": "Police: government official impersonation scams have cost victims at least S$80m this year",
+    "w": "10-12 Dec, Singapore",
+    "b": [
+     "SPF Superintendent Tay Yuanqi said there were more than 1,100 government official impersonation scam cases from January to October 2026.",
+     "At least 920 of those cases involved money mules, with at least S$72m involved; most victims were over 50.",
+     "Police reminded the public that government officials never ask for money transfers, or for cash, gold or valuables, over the phone."
+    ],
+    "u": "https://www.asiaone.com/singapore/victims-lose-80-million-government-impersonation-scam-police",
+    "s": "AsiaOne"
+   },
+   {
+    "k": "road",
+    "h": "Cyclist, 72, dies after being run over by reversing rubbish truck in Woodlands",
+    "w": "12 Dec, Woodlands",
+    "b": [
+     "A 72-year-old woman on a bicycle was pronounced dead at the scene near a rubbish chute at Block 573C Woodlands Drive 16, at about 10.05am on 12 Dec.",
+     "The 52-year-old male driver of the refuse truck was taken to hospital conscious and is assisting police.",
+     "Police investigations are ongoing; no charges have been reported."
+    ],
+    "u": "https://www.stomp.sg/trending-now/cyclist-72-dies-after-getting-run-over-reversing-rubbish-truck-woodlands",
+    "s": "Stomp"
+   },
+   {
+    "k": "lock",
+    "h": "Reported: hijacked WhatsApp account used to scam victim's sister via Malaysian QR code",
+    "w": "12-13 Dec, Singapore",
+    "b": [
+     "According to a Stomp report of a 12 Dec Instagram post, a scammer who took over a man's WhatsApp account asked his sister to pay for a \"Christmas Surprise\".",
+     "She reportedly sent RM963 (about S$297) via a DuitNow QR code linked to a Malaysia-registered account before her bank blocked further attempts.",
+     "Single-source, unverified account; she had not yet made a police report as she was overseas, Stomp said."
+    ],
+    "u": "https://www.stomp.sg/trending-now/scammer-allegedly-hacks-mans-whatsapp-and-impersonates-him-uses-his-sisters-sons-sticker-scam-her",
+    "s": "Stomp",
+    "unverified": true
+   }
+  ]
+ },
+ "quiet": {
+  "intl": "No further fresh international developments since this morning's briefing.",
+  "reg": "No fresh Southeast Asian developments since this morning's briefing.",
+  "sg": "No fresh Singapore-specific developments since this morning's briefing."
+ },
+ "focus": {
+  "k": "money",
+  "h": "Johor farmer's RM698,000 loss shows the official-impersonation scam playbook crossing the Causeway",
+  "u": "https://www.thestar.com.my/news/nation/2026/12/13/scammers-dupe-farmer-of-rm698000-in-new-tactic",
+  "s": "The Star",
+  "why": "It shows the same official-impersonation method that has cost Singapore victims at least S$80m this year, now draining a rural Johor victim through cash drops.",
+  "parts": [
+   [
+    "Internationally",
+    "Impersonation of police, regulators and bank officers is a common opening script for scams worldwide. The 'you are linked to money laundering' line uses fear of investigation, and many jurisdictions now report it among their costliest scam types per victim."
+   ],
+   [
+    "Regionally",
+    "The Tangkak case used both a mule account and three physical cash drops over about three weeks. Cash collection at a fixed spot suggests a local collector working for a remote caller, a pattern also seen in Singapore's cash-and-gold pickups. Malaysian police are investigating under Section 420; no arrests have been reported."
+   ],
+   [
+    "In Singapore",
+    "SPF figures put government official impersonation losses at at least S$80m from January to October, with more than 920 cases involving money mules and most victims over 50. Johor's proximity, cross-border commuters and shared language make the same scripts, and collectors, easy to move between the two sides."
+   ],
+   [
+    "The local policing angle",
+    "The Anti-Scam Command and the Commercial Affairs Department lead on these cases, with the CDSA and the Penal Code's money-mule provisions covering local collectors and account holders. Frontline officers are most likely to meet the collector: a person picking up cash or gold from an older resident on behalf of an 'officer' on the phone. Prevention messaging can stress that no officer will ask for cash, gold or an 'audit' payment, and that families should check in on elderly relatives who receive such calls."
+   ]
+  ],
+  "think": [
+   "The Star report does not say whether the Tangkak callers were based in Malaysia or abroad, so any link to Singapore-targeting groups is an inference.",
+   "Cash-drop scams leave fewer digital traces than transfers, so the S$80m Singapore figure may undercount losses that never pass through a bank.",
+   "Watch for arrests of collectors in Johor and for any Singapore advisory on cash or gold pickups ahead of the year-end period."
+  ]
+ },
+ "work": {
+  "h": "Nothing qualifying today",
+  "none": "No new article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle since this morning's briefing. This morning's spotlight still stands."
+ },
+ "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.",
+ "checks": [
+  {
+   "name": "Nadzrib Faisal (Malaysia)",
+   "re": "Regional — TUDM drug case: alleged mastermind reported to have fled",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "OFAC — no match; UN — no match; EU — no match; UK OFSI — no match; Interpol public Red Notices — none reported (minister said none requested yet)",
+   "court": "Not found in public court/regulatory record",
+   "reg": "Not applicable — not registered",
+   "media": "None found beyond The Star coverage"
+  },
+  {
+   "name": "Nurulaida Jalaludin (Malaysia)",
+   "re": "Regional — TUDM drug case: alleged mastermind reported to have fled",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "OFAC — no match; UN — no match; EU — no match; UK OFSI — no match; Interpol public Red Notices — none reported (minister said none requested yet)",
+   "court": "Not found in public court/regulatory record",
+   "reg": "Not applicable — not registered",
+   "media": "None found beyond The Star coverage"
+  },
+  {
+   "name": "Devid Udin (Malaysia)",
+   "re": "Regional — TUDM drug case: alleged mastermind in custody",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "Last verified 10 Dec 2026 across OFAC/UN/EU/UK OFSI — no match; unchanged since prior check (no new charge reported)",
+   "court": "Not found in public court/regulatory record",
+   "reg": "Not applicable — not registered",
+   "media": "Arrest in Tarakan, Indonesia, covered on 10 Dec (logged)"
+  }
+ ]
+}
