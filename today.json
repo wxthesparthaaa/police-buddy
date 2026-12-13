@@ -1,191 +1,87 @@
 {
- "date": "2026-12-13",
- "date_label": "Sunday, 13 December 2026",
- "edition": "Evening update",
+ "date": "2026-12-14",
+ "date_label": "Monday, 14 December 2026",
+ "edition": "Morning briefing",
  "sections": {
   "intl": [
    {
-    "k": "lock",
-    "h": "China-linked hackers use Nepal-Tibet flood lures to target over 200 organisations",
-    "w": "13 Dec, Nepal/Tibet",
+    "k": "badge",
+    "h": "AI chatbot flags synagogue massacre threat, leading to Texas arrest",
+    "w": "13 Dec, San Antonio, USA",
     "b": [
-     "Security firm Volexity attributes a spear-phishing campaign to the China-nexus espionage group it tracks as StormBamboo.",
-     "Flood-themed emails, some sent from a compromised Bagmati Provincial Government account in Nepal, reached more than 200 mainly Tibetan and Nepalese targets.",
-     "The lures, tied to the 26 August 2026 Nepal-Tibet floods, delivered the Sliver implant; the attribution is Volexity's, not a government finding."
+     "Anthony Daniel Salinas, 25, was arrested and charged after allegedly threatening in a conversation with Anthropic's Claude chatbot to carry out an antisemitic massacre at a San Antonio synagogue.",
+     "Anthropic reported the messages to the FBI, which passed them to Texas law enforcement; investigators identified Salinas through his email and IP address, per a police affidavit.",
+     "He was charged with making a terroristic threat and released under house arrest with electronic monitoring and a weapons ban; his next court hearing is set for May 2027."
     ],
-    "u": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-    "s": "The Hacker News"
+    "u": "https://www.jpost.com/diaspora/antisemitism/article-917981",
+    "s": "The Jerusalem Post"
    }
   ],
-  "reg": [
-   {
-    "k": "money",
-    "h": "Johor farmer loses RM698,000 to scammers posing as bank officers and police",
-    "w": "13 Dec, Tangkak, Johor",
-    "b": [
-     "A 57-year-old farmer in Tangkak was told he was linked to a fraud and money-laundering case and asked to pay for a supposed Bank Negara Malaysia audit.",
-     "He left RM600,000 in cash at a tree near a school in Kundang Ulu, Grisek, on 19 Nov, 24 Nov and 10 Dec, and transferred RM98,000 to a suspected mule account on 17 Nov.",
-     "Tangkak OCPD Supt Roslan Mohd Talib said the case, reported on 12 Dec, is being probed under Section 420 of the Penal Code. No arrests were reported."
-    ],
-    "u": "https://www.thestar.com.my/news/nation/2026/12/13/scammers-dupe-farmer-of-rm698000-in-new-tactic",
-    "s": "The Star"
-   },
-   {
-    "k": "pills",
-    "h": "Update: 27 now held in Malaysian air force drug case; two alleged masterminds have fled",
-    "w": "13 Dec, Tapah, Perak",
-    "b": [
-     "Home Minister Saifuddin Nasution Ismail said police are using Sosma because its 28-day detention suits the complex probe into drug trafficking using TUDM assets.",
-     "Those arrested include nine officers and TUDM members, two prison officers, one customs officer and 15 civilians, among them alleged mastermind Devid Udin.",
-     "Two more alleged masterminds, Nadzrib Faisal and his wife Nurulaida Jalaludin, have left the country; no Interpol Red Notice has been requested yet."
-    ],
-    "u": "https://www.thestar.com.my/news/nation/2026/12/13/drug-trafficking-using-tudm-assets-sosma-needed-for-complex-probe-says-home-minister",
-    "s": "The Star"
-   },
-   {
-    "k": "gavel",
-    "h": "Update: remand extended for seven Filipinos seized with weapons off Lahad Datu",
-    "w": "13 Dec, Lahad Datu, Sabah",
-    "b": [
-     "The Lahad Datu Magistrate's Court extended the remand of the seven Filipino men by four days, to Wednesday, under Section 8(a) of the Arms Act 1960.",
-     "The men were detained by the army on 8 Dec in a speedboat near Tanjung Batu with an M16, a Galil rifle, a grenade launcher, three pistols and body armour.",
-     "Home Minister Saifuddin Nasution Ismail said they are also being investigated under the Immigration Act 1959/63."
-    ],
-    "u": "https://www.thestar.com.my/news/nation/2026/12/13/remand-extended-for-seven-filipinos-detained-with-weapons",
-    "s": "The Star"
-   },
-   {
-    "k": "gate",
-    "h": "Thai forces arrest 55 Cambodians crossing the border illegally to work",
-    "w": "10-13 Dec, Sa Kaeo, Thailand",
-    "b": [
-     "Patrols near Ban Thap Phrik, Aranyaprathet district, intercepted 38 Cambodian workers (20 men, 18 women) and 17 dependants on Thursday evening.",
-     "Most said they had paid 2,500 baht each for transport to cut sugar cane for 350 baht a day; two had paid 7,000 baht each for construction work in Chonburi.",
-     "The group was handed to Khlong Nam Sai police; the Burapha Task Force said it will investigate the routes and people behind the crossings."
-    ],
-    "u": "https://www.khaosodenglish.com/news/2026/12/13/55-cambodians-caught-in-illegal-border-crossing-to-work-in-thailand/",
-    "s": "Khaosod English"
-   },
-   {
-    "k": "road",
-    "h": "Johor police impound 87 motorcycles in Iskandar Puteri illegal racing crackdown",
-    "w": "12 Dec, Iskandar Puteri, Johor",
-    "b": [
-     "Police issued 147 summonses and impounded 87 motorcycles at Medini and Puteri Harbour in an operation against illegal racing and street nuisance.",
-     "Officers inspected 79 men and 18 women aged 15 to 30; offences included riding without a licence, modified exhausts and fancy number plates.",
-     "Iskandar Puteri OCPD Asst Comm Radin Ramlan Radin Taha said the operations will continue."
-    ],
-    "u": "https://www.thestar.com.my/news/nation/2026/12/13/police-impound-87-motorcycles-issue-147-summonses-in-iskandar-puteri-crackdown",
-    "s": "The Star"
-   }
-  ],
+  "reg": [],
   "sg": [
    {
     "k": "money",
-    "h": "Police: government official impersonation scams have cost victims at least S$80m this year",
-    "w": "10-12 Dec, Singapore",
+    "h": "Woman loses S$250,000 to Hinge dating-app investment scam",
+    "w": "13 Dec, Singapore",
     "b": [
-     "SPF Superintendent Tay Yuanqi said there were more than 1,100 government official impersonation scam cases from January to October 2026.",
-     "At least 920 of those cases involved money mules, with at least S$72m involved; most victims were over 50.",
-     "Police reminded the public that government officials never ask for money transfers, or for cash, gold or valuables, over the phone."
+     "A Singaporean woman was introduced via a match on dating app Hinge to a purported 'investment project' and lost S$250,000 feeding funds into it.",
+     "S$150,000 of the loss came from bank loans she took out to keep making payments into the scheme, per Mothership's report.",
+     "The case fits the established romance-investment ('pig-butchering') pattern: trust built on a dating app before victims are steered onto a fake trading platform."
     ],
-    "u": "https://www.asiaone.com/singapore/victims-lose-80-million-government-impersonation-scam-police",
-    "s": "AsiaOne"
-   },
-   {
-    "k": "road",
-    "h": "Cyclist, 72, dies after being run over by reversing rubbish truck in Woodlands",
-    "w": "12 Dec, Woodlands",
-    "b": [
-     "A 72-year-old woman on a bicycle was pronounced dead at the scene near a rubbish chute at Block 573C Woodlands Drive 16, at about 10.05am on 12 Dec.",
-     "The 52-year-old male driver of the refuse truck was taken to hospital conscious and is assisting police.",
-     "Police investigations are ongoing; no charges have been reported."
-    ],
-    "u": "https://www.stomp.sg/trending-now/cyclist-72-dies-after-getting-run-over-reversing-rubbish-truck-woodlands",
-    "s": "Stomp"
-   },
-   {
-    "k": "lock",
-    "h": "Reported: hijacked WhatsApp account used to scam victim's sister via Malaysian QR code",
-    "w": "12-13 Dec, Singapore",
-    "b": [
-     "According to a Stomp report of a 12 Dec Instagram post, a scammer who took over a man's WhatsApp account asked his sister to pay for a \"Christmas Surprise\".",
-     "She reportedly sent RM963 (about S$297) via a DuitNow QR code linked to a Malaysia-registered account before her bank blocked further attempts.",
-     "Single-source, unverified account; she had not yet made a police report as she was overseas, Stomp said."
-    ],
-    "u": "https://www.stomp.sg/trending-now/scammer-allegedly-hacks-mans-whatsapp-and-impersonates-him-uses-his-sisters-sons-sticker-scam-her",
-    "s": "Stomp",
-    "unverified": true
+    "u": "https://mothership.sg/2026/12/singapore-hinge-scam/",
+    "s": "Mothership"
    }
   ]
  },
  "quiet": {
-  "intl": "No further fresh international developments since this morning's briefing.",
-  "reg": "No fresh Southeast Asian developments since this morning's briefing.",
-  "sg": "No fresh Singapore-specific developments since this morning's briefing."
+  "intl": "",
+  "reg": "Quiet day for fresh Southeast Asia news - nothing new within the last three days beyond what has already been reported in earlier editions.",
+  "sg": ""
  },
  "focus": {
-  "k": "money",
-  "h": "Johor farmer's RM698,000 loss shows the official-impersonation scam playbook crossing the Causeway",
-  "u": "https://www.thestar.com.my/news/nation/2026/12/13/scammers-dupe-farmer-of-rm698000-in-new-tactic",
-  "s": "The Star",
-  "why": "It shows the same official-impersonation method that has cost Singapore victims at least S$80m this year, now draining a rural Johor victim through cash drops.",
+  "k": "badge",
+  "h": "AI chatbot flags synagogue massacre threat, leading to Texas arrest",
+  "u": "https://www.jpost.com/diaspora/antisemitism/article-917981",
+  "s": "The Jerusalem Post",
+  "why": "A fast, cross-border test of what happens when an AI company proactively reports a user's threats to police - a question every jurisdiction with AI platforms, Singapore included, will have to answer.",
   "parts": [
    [
     "Internationally",
-    "Impersonation of police, regulators and bank officers is a common opening script for scams worldwide. The 'you are linked to money laundering' line uses fear of investigation, and many jurisdictions now report it among their costliest scam types per victim."
+    "The case puts a concrete shape on a question AI companies worldwide are now facing: when does a provider have a duty to report a user's threats to law enforcement? The article notes this is Anthropic's second such report leading to a San Antonio arrest this year, and contrasts it with a lawsuit against OpenAI over a Canada shooting where an account was suspended but authorities were not alerted. Expect regulators and courts in multiple countries to start setting clearer expectations for AI providers on this point."
    ],
    [
     "Regionally",
-    "The Tangkak case used both a mule account and three physical cash drops over about three weeks. Cash collection at a fixed spot suggests a local collector working for a remote caller, a pattern also seen in Singapore's cash-and-gold pickups. Malaysian police are investigating under Section 420; no arrests have been reported."
+    "Southeast Asian governments have been expanding their own appetite for AI-assisted security tools, from predictive analytics to monitoring software, often with far less public debate about thresholds and oversight than is now happening in the US. The same tension - between catching genuine threats early and over-flagging ordinary distress or political speech - applies with extra force where safeguards and independent courts are weaker."
    ],
    [
     "In Singapore",
-    "SPF figures put government official impersonation losses at at least S$80m from January to October, with more than 920 cases involving money mules and most victims over 50. Johor's proximity, cross-border commuters and shared language make the same scripts, and collectors, easy to move between the two sides."
+    "Singapore has its own live version of this debate: MHA and MDDI are reviewing smart-glasses rules over privacy and voyeurism concerns, and ISD has placed several self-radicalised youths under ISA Orders this year after online radicalisation. An AI platform used by someone in Singapore could just as easily generate a threat report, and it is not yet public how such a report would be expected to reach ISD or SPF."
    ],
    [
     "The local policing angle",
-    "The Anti-Scam Command and the Commercial Affairs Department lead on these cases, with the CDSA and the Penal Code's money-mule provisions covering local collectors and account holders. Frontline officers are most likely to meet the collector: a person picking up cash or gold from an older resident on behalf of an 'officer' on the phone. Prevention messaging can stress that no officer will ask for cash, gold or an 'audit' payment, and that families should check in on elderly relatives who receive such calls."
+    "ISD's counter-terrorism casework and the Internal Security Act are the natural Singapore analogue to this case, alongside SPF's Cyber Command for any technical escalation path from a platform to police. Frontline officers are more likely to encounter the downstream version - a tip passed from a platform or the public - than a chatbot transcript itself. The prevention angle is the same one SGSecure already pushes: report online radicalisation signs early, through SGSecure or the Religious Rehabilitation Group, rather than waiting for a platform to catch it first."
    ]
   ],
   "think": [
-   "The Star report does not say whether the Tangkak callers were based in Malaysia or abroad, so any link to Singapore-targeting groups is an inference.",
-   "Cash-drop scams leave fewer digital traces than transfers, so the S$80m Singapore figure may undercount losses that never pass through a bank.",
-   "Watch for arrests of collectors in Johor and for any Singapore advisory on cash or gold pickups ahead of the year-end period."
+   "The article does not say whether Anthropic's detection was automated or a human reviewer's call - that affects how replicable or scalable this kind of reporting really is.",
+   "Fast reporting cuts both ways: it can also sweep up someone in a mental-health crisis with no real intent to act, raising its own privacy and false-positive concerns.",
+   "Watch whether other AI providers follow with similar proactive-reporting policies, and whether Singapore authorities issue any formal guidance for AI platforms serving local users."
   ]
  },
  "work": {
   "h": "Nothing qualifying today",
-  "none": "No new article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle since this morning's briefing. This morning's spotlight still stands."
+  "none": "No article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle was found in the last 14 days."
  },
  "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.",
  "checks": [
   {
-   "name": "Nadzrib Faisal (Malaysia)",
-   "re": "Regional — TUDM drug case: alleged mastermind reported to have fled",
+   "name": "Anthony Daniel Salinas, 25, US national, San Antonio, Texas",
+   "re": "International #1 - Texas synagogue threat arrest",
    "nexus": "No Singapore nexus found",
-   "sanctions": "OFAC — no match; UN — no match; EU — no match; UK OFSI — no match; Interpol public Red Notices — none reported (minister said none requested yet)",
-   "court": "Not found in public court/regulatory record",
-   "reg": "Not applicable — not registered",
-   "media": "None found beyond The Star coverage"
-  },
-  {
-   "name": "Nurulaida Jalaludin (Malaysia)",
-   "re": "Regional — TUDM drug case: alleged mastermind reported to have fled",
-   "nexus": "No Singapore nexus found",
-   "sanctions": "OFAC — no match; UN — no match; EU — no match; UK OFSI — no match; Interpol public Red Notices — none reported (minister said none requested yet)",
-   "court": "Not found in public court/regulatory record",
-   "reg": "Not applicable — not registered",
-   "media": "None found beyond The Star coverage"
-  },
-  {
-   "name": "Devid Udin (Malaysia)",
-   "re": "Regional — TUDM drug case: alleged mastermind in custody",
-   "nexus": "No Singapore nexus found",
-   "sanctions": "Last verified 10 Dec 2026 across OFAC/UN/EU/UK OFSI — no match; unchanged since prior check (no new charge reported)",
-   "court": "Not found in public court/regulatory record",
-   "reg": "Not applicable — not registered",
-   "media": "Arrest in Tarakan, Indonesia, covered on 10 Dec (logged)"
+   "sanctions": "OFAC SDN - no match; UN Consolidated List - no match; EU Consolidated List - no match; UK OFSI - no match; Interpol - not applicable (arrested, not a fugitive); MAS - not applicable, no Singapore nexus",
+   "court": "Not found in public court/regulatory record (Texas state charge; not in CourtListener/RECAP, which covers federal cases)",
+   "reg": "Not applicable - individual, not a registered entity",
+   "media": "None found beyond the Jerusalem Post report already cited"
   }
  ]
 }
