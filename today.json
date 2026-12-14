@@ -41,20 +41,7 @@
     "s": "The Jerusalem Post"
    }
   ],
-  "reg": [
-   {
-    "k": "house",
-    "h": "Thai woman arrested for alleged child sex trafficking at Bangkok pool villa",
-    "w": "12 Dec, Bangkok",
-    "b": [
-     "Thai Immigration Bureau police, acting on a tip, arrested a woman identified only as “Dujduan” at a pool villa in Lat Phrao, alleging she arranged sexual services involving a minor for foreign clients and supplied drugs.",
-     "She arrived with a 17-year-old Thai girl — identified by police as a trafficking victim and placed under the Ministry of Social Development and Human Security — and three adult women aged 18, 20 and 25, the last a Lao national.",
-     "Police seized ecstasy, cocaine and ketamine from her bag; she faces child sex trafficking, procuring a minor for prostitution and drug-distribution charges, while the other women face prostitution-related charges."
-    ],
-    "u": "https://www.khaosodenglish.com/news/2026/12/12/thai-woman-arrested-over-alleged-sex-trafficking-at-bangkok-pool-villa/",
-    "s": "Khaosod English"
-   }
-  ],
+  "reg": [],
   "sg": [
    {
     "k": "house",
@@ -84,7 +71,7 @@
  },
  "quiet": {
   "intl": "",
-  "reg": "A quieter regional day after heavy coverage of Indonesian, Malaysian and Cambodian cases through 14 December — only one fresh item cleared the 3-day window.",
+  "reg": "The one fresh-looking regional candidate today — a Bangkok trafficking arrest — turned out to be the same case already covered in the 12 December edition, with no new development since, so it has not been repeated here. Nothing else cleared the 3-day recency window.",
   "sg": ""
  },
  "focus": {
@@ -130,15 +117,6 @@
    "court": "Not found in public court/regulatory record",
    "reg": "Not independently confirmed via OpenCorporates within the time available; reported in coverage as a US-based firm",
    "media": "Coverage traced to an Amnesty International/Lighthouse Reports investigation, reported by The Hacker News; no prior adverse-media hits found"
-  },
-  {
-   "name": "“Dujduan” (pseudonym used by Thai police/media; trafficking suspect)",
-   "re": "Regional #1 — Bangkok child sex trafficking arrest",
-   "nexus": "No Singapore nexus found",
-   "sanctions": "Not screened — only a pseudonym was published; no full legal name is available to check against any list",
-   "court": "Not found in public court/regulatory record",
-   "reg": "Not applicable — individual, not a registered entity",
-   "media": "No additional coverage found beyond the cited report. Note: the two Singapore suspects in today's edition (the Greenmead housebreaking and insurance-forgery cases) were likewise not named by SPF, per standard pre-charge practice, so no sanctions or registry screening could be run for them."
   }
  ],
  "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment."
