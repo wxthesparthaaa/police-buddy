@@ -1,123 +1,331 @@
 {
  "date": "2026-12-15",
  "date_label": "Tuesday, 15 December 2026",
- "edition": "Morning briefing",
+ "edition": "Evening update",
  "sections": {
   "intl": [
    {
-    "k": "lock",
-    "h": "Police seize 300+ servers, €3m in international Akira ransomware takedown",
-    "w": "9-14 Dec, Romania",
+    "k": "ship",
+    "h": "EU ministers approve 22nd Russia sanctions package, adding 74 shadow-fleet vessels",
+    "w": "14 Dec, Brussels",
     "b": [
-     "A multi-country law enforcement action codenamed Operation Dystopia took down infrastructure behind the Akira ransomware operation on 9 December, seizing more than 300 servers and domains and roughly €3 million in assets.",
-     "A 25-year-old Ukrainian national was arrested in Romania in connection with the takedown, according to reporting on the operation.",
-     "Akira has been one of the most active ransomware-as-a-service operations worldwide, extorting victims across sectors; the takedown disrupts its hosting and payment infrastructure."
+     "EU foreign ministers gave political approval on 14 December to a package listing more than 160 people and entities, over 100 of them linked to Russia's military-industrial complex.",
+     "The 74 added vessels take the shadow-fleet list to 735. About 60 more Russian banks face a transaction ban, and crypto dealings with Kyrgyz platforms will be prohibited.",
+     "Nearly 20 firms in Russia, Turkey, Serbia, the UAE, India and Thailand join export-control lists. The measures take legal effect once published, expected on 17 December."
     ],
-    "u": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-    "s": "The Hacker News"
+    "u": "https://www.marinelink.com/news/eu-agrees-nd-package-russian-sanctions-545050",
+    "s": "Reuters via MarineLink"
    },
    {
     "k": "lock",
-    "h": "US firm identified as zero-day supplier behind Predator spyware",
-    "w": "14 Dec, international",
+    "h": "Self-spreading worm hits Microsoft web servers; one attack campaign run from a server in Singapore",
+    "w": "15 Dec, international",
     "b": [
-     "Researchers at Amnesty International and Lighthouse Reports identified US-based Kryptos Logic as a supplier of zero-day exploits used in Intellexa's Predator spyware between 2021 and 2024.",
-     "The supply reportedly stopped after the US Treasury sanctioned Intellexa and associated individuals in March 2024 over the spyware's use against journalists, officials and dissidents.",
-     "Predator has been used to target activists and government critics in multiple countries; the findings renew scrutiny of Western firms supplying surveillance-enabling tools."
+     "Security firm ESET reports a worm exploiting a critical flaw, CVE-2026-142748, in Microsoft IIS web servers. ESET says it appears to have been written by a Chinese-speaking author.",
+     "In a separate campaign, an AI-assisted attacker operating from a server in Singapore planted malware loaders on 532 servers in 56 countries. No Singapore-based suspect has been reported.",
+     "SOCRadar says nearly 78 US government agencies were targeted. Researchers advise installing the December IIS updates and checking for web shells. No arrests are reported."
     ],
-    "u": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
+    "u": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
     "s": "The Hacker News"
-   },
-   {
-    "k": "badge",
-    "h": "Israeli forces raise alert, make preventive arrests of Hamas operatives",
-    "w": "14 Dec, Israel/West Bank",
-    "b": [
-     "Israel's military said it raised its alert level and carried out preventive arrests of Hamas operatives ahead of a Hamas-linked anniversary, citing intelligence of a possible attack.",
-     "The arrests are part of ongoing counter-terrorism operations in the West Bank; the report does not name those detained.",
-     "Israeli officials cited Hamas's declining domestic standing as a factor in their threat assessment ahead of the date."
-    ],
-    "u": "https://www.jpost.com/israel-news/defense-news/article-918103",
-    "s": "The Jerusalem Post"
    }
   ],
-  "reg": [],
-  "sg": [
+  "reg": [
    {
-    "k": "house",
-    "h": "Update: Chinese national, 34, to be charged over Bukit Timah housebreaking",
-    "w": "12-14 Dec, Singapore",
+    "k": "pills",
+    "h": "Three Malaysians arrested in Bangkok with 148kg of crystal meth under a kitchen counter",
+    "w": "13 Dec, Bangkok",
     "b": [
-     "Police say the 34-year-old Chinese national arrested over a housebreaking at a Greenmead Avenue home on 12 December, within 1.5 hours of the report, will be charged in court on 14 December under Section 451 of the Penal Code.",
-     "Officers recovered over S$900 cash and about S$700 in foreign currency from the suspect, and a screwdriver, jewellery, S$600 cash and S$600 in foreign currency from a nearby wooded area.",
-     "He faces up to 10 years' jail and a fine; a member of the public whose witness account helped the arrest received a certificate of appreciation from Tanglin Police Division."
+     "Police arrested Pakiyanadan, 38, Kumara Nayagan, 25, and Kalithas, 45, at a rented house in Don Mueang on 13 December after a hotline tip and surveillance.",
+     "Officers seized 148kg of crystal meth, two vehicles and five phones, worth about 19 million baht in total. The three had entered Thailand on tourist visas in early December.",
+     "They face charges of possessing Category 1 narcotics with intent to sell, and police say they confessed. Kalithas has 22 prior cases and an arrest warrant in Kuala Lumpur, according to police."
     ],
-    "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261213_man_arrested_for_housebreaking_and_theft_within_one_and_a_half_hours",
-    "s": "Singapore Police Force"
+    "u": "https://thethaiger.com/news/bangkok/malaysians-arrested-148kg-crystal-meth-bangkok",
+    "s": "The Thaiger"
+   },
+   {
+    "k": "pills",
+    "h": "Update: RMAF-linked drug suspect Devid Udin due back in Malaysia on 16 December",
+    "w": "15 Dec, Malaysia/Indonesia",
+    "b": [
+     "Malaysia's home minister said Devid Udin, 47, arrested in Tarakan, Indonesia, is expected back on Wednesday, when police will seek a remand order. A press conference is planned at KLIA.",
+     "He is the main suspect in a smuggling case allegedly using air force assets. Police have detained 27 people, including nine RMAF personnel, two prison staff and a customs officer.",
+     "Seizures stand at about 1,136kg of drugs worth RM56.88 million, plus assets of RM778,700. A married couple, both 34, remain wanted."
+    ],
+    "u": "https://www.malaymail.com/news/malaysia/2026/12/15/devid-udin-had-been-on-police-radar-long-before-arrest-says-saifuddin/247290",
+    "s": "Malay Mail"
    },
    {
     "k": "money",
-    "h": "Woman, 39, to be charged over 15 forged medical insurance claims",
-    "w": "13 Dec, Singapore",
+    "h": "Update: 11 more held in Malaysia's Sri Semantan gold scheme probe, including an influencer",
+    "w": "15 Dec, Kuala Lumpur",
     "b": [
-     "Police say a 39-year-old woman submitted 15 fraudulent medical insurance claims from five medical providers between March 2019 and February 2026, using forged invoices and receipts.",
-     "She claimed a total of S$19,226.57 and wrongfully obtained S$6,567.55 in reimbursements before the case was reported on 8 June 2026.",
-     "She is to be charged in court on 14 December with forgery for the purpose of cheating, an offence carrying up to 10 years' jail and a fine."
+     "Eleven more suspects, seven of them women, were brought to the federal police anti-money-laundering office on Tuesday as police sought their remand. One is an unnamed social media influencer.",
+     "That brings the number detained to 27, aged in their 30s to 50s. Several are believed to be part of the gold shop's management, and police say more arrests may follow.",
+     "Police have received 31 reports this year over Kedai Emas Sri Semantan Sdn Bhd, with losses of RM755,369, and opened nine investigation papers. No charges are reported yet."
     ],
-    "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261213_woman_to_be_charged_for_forgery_for_the_purpose_of_cheating_an_insurance_company",
+    "u": "https://www.thestar.com.my/news/nation/2026/12/15/influencer-among-11-more-detained-in-sri-semantan-gold-investment-scheme-probe",
+    "s": "The Star"
+   },
+   {
+    "k": "lock",
+    "h": "Moroccan hacking suspect on Interpol Red Notice arrested in Chon Buri",
+    "w": "14 Dec, Si Racha, Thailand",
+    "b": [
+     "Immigration police arrested Anas Lousari, 26, at a Si Racha condominium. The arrest was announced on 14 December.",
+     "The Red Notice alleges he illegally accessed a data system on 29 April 2024, then created app accounts using a Moroccan telecom firm's phone numbers and sold them.",
+     "Thailand will revoke his permission to stay and arrange his return to Morocco or a transfer through legal channels. No illegal items were found in his room."
+    ],
+    "u": "https://thethaiger.com/hot-news/crime/moroccan-hacker-interpol-arrested-chon-buri",
+    "s": "The Thaiger"
+   },
+   {
+    "k": "envelope",
+    "h": "Malaysian NGO chairman held over alleged RM100,000 misappropriation",
+    "w": "14 Dec, Selangor",
+    "b": [
+     "The Selangor branch of the Malaysian Anti-Corruption Commission detained the chairman, a housewife in her 50s, at 11.45am on Monday when she went to give a statement.",
+     "She is suspected of withdrawing about RM100,000 of the group's money by cheque between 2019 and 2023, without committee approval, for personal use.",
+     "The case is being investigated for abuse of power under Section 23 of the MACC Act 2009. She has not been named and no charges are reported."
+    ],
+    "u": "https://www.thestar.com.my/news/nation/2026/12/15/selangor-macc-detains-ngo-chairman-over-fund-misappropriation",
+    "s": "The Star / Bernama"
+   }
+  ],
+  "sg": [
+   {
+    "k": "envelope",
+    "h": "Former SATS vice-president among five charged over S$2m in alleged bribes and frozen food sales",
+    "w": "15 Dec, Singapore",
+    "b": [
+     "Ang Chin Loong, 47, faces 18 charges. CPIB alleges he took at least S$2 million in cash bribes and hid a 50% profit interest in EMS Global (HK), which bought at least S$11 million of food from a SATS unit.",
+     "Soh Gim Hoe, 48, faces 19 charges; Neo Di Hao Augustine, 40, 12; Sebastian Tan Wai Tong, 33, 20; and Koh Wai Tong, 56, one. EMS Global (HK) faces three charges under anti-money-laundering law.",
+     "EMS allegedly resold the food for at least S$26 million. Tan was brought back to Singapore and first charged on 24 November. The cases were adjourned to January for pre-trial conferences."
+    ],
+    "u": "https://www.asiaone.com/singapore/sats-vp-charged-2m-bribes-frozen-food-sales",
+    "s": "AsiaOne"
+   },
+   {
+    "k": "lock",
+    "h": "Update: Singapore police seized Akira ransomware infrastructure hosted here",
+    "w": "9 Dec, announced 15 Dec, Singapore",
+    "b": [
+     "Updating this morning's report, police said on Tuesday that Cyber Command officers took part in the 9 December international operation and seized Singapore-hosted infrastructure believed to support Akira.",
+     "Singapore has recorded at least 37 Akira cases since 2023, with losses of at least S$1.83 million. Europol puts the worldwide toll at more than 12,000 organisations and over €355 million.",
+     "One suspect was arrested in Romania. More than 300 servers and domains were seized or disrupted, along with over €3 million in cryptocurrency and conventional currency."
+    ],
+    "u": "https://www.malaymail.com/news/singapore/2026/12/15/singapore-joins-global-operation-against-akira-ransomware-that-hit-12000-organisations-servers-seized/247283",
+    "s": "Malay Mail"
+   },
+   {
+    "k": "gavel",
+    "h": "Police officer, 24, jailed 11 months for trying to drug a woman at a Clarke Quay bar",
+    "w": "15 Dec, Singapore",
+    "b": [
+     "Mohammad Umar Sulaiman, a sergeant with the Special Operations Command, pleaded guilty to attempting to cause hurt with poison and to an act that could obstruct justice.",
+     "The court heard he slipped an alprazolam pill into the drink of a 27-year-old server on 11 February 2025. She saw the pill, her manager called police, and three similar pills were found on him.",
+     "He had bought the pills from a Telegram seller. Police say he was redeployed to administrative duties and will face internal action."
+    ],
+    "u": "https://mustsharenews.com/officer-jailed-spiking-womans-drink/",
+    "s": "MustShareNews"
+   },
+   {
+    "k": "gate",
+    "h": "Malaysian, 21, arrested at Woodlands with 150 cartons of cigarettes and over 800 vapes",
+    "w": "27 Nov, announced 15 Dec, Woodlands Checkpoint",
+    "b": [
+     "ICA said officers found 150 cartons of duty-unpaid cigarettes in the boot of a Malaysia-registered car.",
+     "More than 800 vaporisers and 600 related components were hidden in the spare tyre compartment.",
+     "The man and the items were referred to Singapore Customs and the Health Sciences Authority. Duty evasion can bring a fine of up to 40 times the duty, up to six years' jail, or both."
+    ],
+    "u": "https://www.malaymail.com/news/singapore/2026/12/15/singapores-ica-malaysian-arrested-at-woodlands-checkpoint-for-attempting-to-smuggle-over-1500-duty-unpaid-cigarettes-vapes-in-car/247257",
+    "s": "Malay Mail / AsiaOne"
+   },
+   {
+    "k": "lock",
+    "h": "47,820 Parking.sg session records accessed without authorisation",
+    "w": "12 Dec, disclosed 14 Dec, Singapore",
+    "b": [
+     "Open Government Products said the records were accessed between 7.47pm and 8pm on 12 December through an internal portal used by agency officers. Access was blocked at 8.53pm.",
+     "Vehicle plate numbers, parking locations, times and amounts paid were exposed. No names, phone numbers, NRIC numbers or card details were accessed, it said.",
+     "The team blamed an error in setting up a third-party login service, which it says is fixed. Affected users will see a yellow banner in the app."
+    ],
+    "u": "https://www.asiaone.com/singapore/parking-sg-data-leak-government-officers",
+    "s": "AsiaOne"
+   },
+   {
+    "k": "lock",
+    "h": "Update: Changi data breach limited to flights completed before 1 August 2026",
+    "w": "15 Dec, Singapore",
+    "b": [
+     "Changi Airport Group said the passport information of about 1.7 million passengers relates to flights completed before 1 August 2026. Later flights are not affected.",
+     "No image files were stolen, it said. The intrusion, detected on 6 December, involved one cloud environment hosting support systems.",
+     "A police report has been made, and the group is working with the Cyber Security Agency and the privacy regulator. Passengers should watch for phishing and identity fraud."
+    ],
+    "u": "https://www.malaymail.com/news/singapore/2026/12/15/singapore-changi-airport-data-leak-affected-17-million-passengers-on-flights-before-aug-1/247237",
+    "s": "Malay Mail"
+   },
+   {
+    "k": "badge",
+    "h": "Man, 37, to be charged after woman allegedly molested at Canberra Drive block",
+    "w": "13 Dec, Sembawang",
+    "b": [
+     "Police received a call for help at Block 376C Canberra Drive at about 8.30pm on 13 December.",
+     "Woodlands Police Division and the Police Operations Command Centre identified the man through follow-up enquiries and police camera images, and arrested him the same day.",
+     "He was due to be charged on 15 December with outrage of modesty, which carries up to three years' jail, a fine, caning, or a combination."
+    ],
+    "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261214_man_to_be_charged_with_outrage_of_modesty",
     "s": "Singapore Police Force"
+   },
+   {
+    "k": "gavel",
+    "h": "Food stall co-owner jailed 10 days for doxxing a teenager over a negative review",
+    "w": "14 Dec, Singapore",
+    "b": [
+     "Abdul Khalil Abdul Mohsen, 39, co-owner of Ministry of Spud, pleaded guilty to two of seven charges, which included offences under the Protection from Harassment Act and criminal intimidation.",
+     "In November 2025 he livestreamed photos of a 16-year-old customer and offered up to S$1,000 for the boy's address, school and parents' phone numbers.",
+     "He was also ordered to pay the victim S$1,000 in compensation, which he has paid. A gag order protects the teenager's identity."
+    ],
+    "u": "https://www.stomp.sg/trending-now/ministry-spud-co-owner-doxxes-teen-and-offers-1000-reward-his-details-after-negative-review-jailed",
+    "s": "Stomp"
+   },
+   {
+    "k": "tape",
+    "h": "Fight between two women reported at Lucky Plaza",
+    "w": "13 Dec, Orchard Road",
+    "b": [
+     "According to a Stomp post, two women fought outside a shop at Lucky Plaza and one was pushed into a sandal display rack before passers-by separated them.",
+     "Police were reportedly alerted at about 3.30pm. A 41-year-old woman had minor injuries and declined to go to hospital.",
+     "The cause has not been established and investigations are reported to be ongoing."
+    ],
+    "u": "https://www.stomp.sg/trending-now/brawl-breaks-out-between-2-women-lucky-plaza-knocks-sandals-display-rack",
+    "s": "Stomp",
+    "unverified": true
    }
   ]
  },
  "quiet": {
   "intl": "",
-  "reg": "The one fresh-looking regional candidate today — a Bangkok trafficking arrest — turned out to be the same case already covered in the 12 December edition, with no new development since, so it has not been repeated here. Nothing else cleared the 3-day recency window.",
+  "reg": "",
   "sg": ""
  },
  "focus": {
-  "k": "lock",
-  "h": "Police seize 300+ servers, €3m in international Akira ransomware takedown",
-  "u": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-  "s": "The Hacker News",
-  "why": "It is a rare case of international police actually dismantling ransomware infrastructure rather than merely attributing it, with direct bearing on how Singapore's own cyber-enforcement units plan and cooperate abroad.",
+  "k": "envelope",
+  "h": "The SATS bribery case: insider access, hidden interests and laundering charges",
+  "u": "https://www.asiaone.com/singapore/sats-vp-charged-2m-bribes-frozen-food-sales",
+  "s": "AsiaOne",
+  "why": "It links alleged bribery, cheating and money laundering across Singapore and a Hong Kong company, and shows how one trusted insider can expose a major food supply chain.",
   "parts": [
    [
     "Internationally",
-    "Ransomware-as-a-service groups like Akira have operated with relative impunity by distributing roles — developers, affiliates, money launderers — across jurisdictions. Operation Dystopia shows enforcement agencies increasingly targeting the shared infrastructure (hosting, domains, payment rails) rather than chasing individual affiliates, following the model of earlier actions against LockBit and Hive."
+    "Commercial bribery often depends on a company in another jurisdiction to hold or move the profits. Here the buyer was a Hong Kong company, and prosecutors have charged the company itself as well as individuals. This suggests a focus on recovering and tracing proceeds, as well as on the bribes."
    ],
    [
     "Regionally",
-    "Southeast Asian businesses, including in Singapore's neighbourhood, have been frequent ransomware targets, often paying quietly rather than reporting. Regional CERTs and police cybercrime units rely on exactly this kind of international infrastructure takedown to get indicators of compromise and victim notifications they could not obtain unilaterally."
+    "Food and logistics firms in Southeast Asia trade through many intermediaries, so a hidden interest in a distributor can be hard to spot. One accused was arrested and brought back to Singapore, though the reports do not say from where. That shows how far such cases rely on cooperation with foreign agencies."
    ],
    [
     "In Singapore",
-    "Singapore-based companies and public agencies remain exposed to ransomware-as-a-service affiliates operating through the same criminal marketplaces Akira used; recent incidents here (including the Sgcarmart data-access case logged this week) show the same initial-access-to-extortion pipeline this takedown targeted."
+    "The alleged victim, Country Foods, is a SATS subsidiary, and some charges relate to a government contract that CPIB has not named. The reported figures are large: S$11 million in sales, resold for S$26 million. Firms that depend on a few managers to choose buyers and storage vendors face a similar risk."
    ],
    [
     "The local policing angle",
-    "The Singapore Police Force's Cybercrime Command and CSA's incident-response teams are the natural counterparts to this kind of takedown, sharing indicators and pursuing any local affiliates or money mules under the Computer Misuse Act and the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act (CDSA) for laundered ransom proceeds. Frontline officers are more likely to encounter the laundering end — mule accounts cashing out ransom payments — than the intrusion itself. The public-advisory angle remains basic cyber hygiene and prompt reporting, since early reporting is what let this operation map Akira's infrastructure in the first place."
+    "CPIB leads this case under the Prevention of Corruption Act, with cheating charges under the Penal Code and laundering charges under the CDSA. The Commercial Affairs Department would be the natural partner where proceeds pass through company accounts. Officers may first see such cases as a contract dispute, an unexplained cash deposit or a whistle-blower's complaint. The allegation that laptops and a phone were passed to someone else is a reminder to secure devices early."
    ]
   ],
   "think": [
-   "This assumes the seized infrastructure was Akira's primary hosting; ransomware groups often maintain backup infrastructure and can rebrand quickly, so disruption may be temporary.",
-   "The arrested Ukrainian national's role in the operation (developer, affiliate, or money launderer) isn't yet specified in reporting, which limits how much can be inferred about the group's command structure.",
-   "Watch whether Akira-branded attacks continue or a rebranded successor group appears in the coming weeks, which would indicate the takedown hit infrastructure rather than the core team."
+   "These are allegations. Pleas have not been reported, and the sums come from CPIB's charges, not from court findings.",
+   "The case may reflect one group of people and not a wider industry problem. Country Foods says they acted outside their authority and that it has tightened its controls.",
+   "Watch the January pre-trial conferences, any move to confiscate proceeds, and whether CPIB names the government contract."
   ]
  },
  "work": {
-  "h": "Nothing qualifying today",
-  "none": "No article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle was found in the last 14 days. The last qualifying spotlight (the Megaspeed Nvidia-chip diversion case) was covered on 11 December with no material new Singapore-specific development since."
+  "k": "lock",
+  "h": "Singapore police seize infrastructure linked to Akira, a ransomware group paid in cryptocurrency",
+  "w": "9 Dec, announced 15 Dec, Singapore",
+  "u": "https://www.malaymail.com/news/singapore/2026/12/15/singapore-joins-global-operation-against-akira-ransomware-that-hit-12000-organisations-servers-seized/247283",
+  "s": "Malay Mail",
+  "line": "Cyber Command officers seized Singapore-hosted infrastructure believed to support the Akira ransomware group, as part of a Europol-coordinated operation on 9 December.",
+  "why": "Singapore-hosted infrastructure and 37 local cases (crypto laundering): TRM Labs reported in March that Akira moves ransoms through crypto bridges and, for some funds, Tornado Cash. No terrorism-financing link is reported.",
+  "checks": [
+   "Akira ransomware group: OFAC — not sanctioned as of TRM Labs' March 2026 profile, and no later listing surfaced; UN — no match surfaced; EU — no match surfaced; UK OFSI — no match surfaced; MAS — no match surfaced; ACRA — not applicable",
+   "Suspect arrested in Romania: not named in the reports, so no screening could be run",
+   "Shook Lin & Bok (Singapore law firm, reported as a 2024 victim): not screened, as it is named only as a victim"
+  ],
+  "screened": true
  },
+ "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.",
  "checks": [
   {
-   "name": "Kryptos Logic (US cybersecurity firm)",
-   "re": "International #2 — identified as Predator spyware zero-day supplier",
+   "name": "Ang Chin Loong, 47; Soh Gim Hoe, 48; Neo Di Hao Augustine, 40; Koh Wai Tong, 56; Sebastian Tan Wai Tong, 33",
+   "re": "Singapore — charged in the SATS frozen food case",
+   "nexus": "Singapore Individual",
+   "sanctions": "Screened by combined web name search across OFAC, UN, EU, UK OFSI and MAS: no match surfaced on any list.",
+   "court": "Charged in Singapore; adjourned to January for pre-trial conferences. No case number found.",
+   "reg": "Not applicable (individuals)",
+   "media": "Also reported by Mothership and CNA. No earlier adverse reports surfaced."
+  },
+  {
+   "name": "EMS Global (HK) Ltd",
+   "re": "Singapore — charged with three CDSA offences in the SATS case",
+   "nexus": "Passed through Singapore",
+   "sanctions": "Screened by combined web name search across OFAC, UN, EU, UK OFSI and MAS: no match surfaced on any list.",
+   "court": "Charged in Singapore; adjourned to January. No case number found.",
+   "reg": "Registration not confirmed",
+   "media": "Coverage of the same case only"
+  },
+  {
+   "name": "SLK Logistics Pte Ltd, SLK 900 Holdings Pte Ltd and Emerge Food Trading Pte Ltd",
+   "re": "Singapore — firms linked to two of the accused; not reported as charged",
+   "nexus": "Singapore Entity",
+   "sanctions": "Screened by combined web name search across OFAC, UN, EU, UK OFSI and MAS: no match surfaced on any list.",
+   "court": "Not reported as charged",
+   "reg": "UEN and status not confirmed by web search",
+   "media": "Mothership names them in connection with the accused; no other reports surfaced"
+  },
+  {
+   "name": "Mohammad Umar Sulaiman, 24",
+   "re": "Singapore — police officer jailed 11 months",
+   "nexus": "Singapore Individual",
+   "sanctions": "Screened by combined web name search across OFAC, UN, EU, UK OFSI and MAS: no match surfaced on any list.",
+   "court": "Sentenced on 15 December by District Judge Andrew Tan",
+   "reg": "Not applicable",
+   "media": "Also reported by Stomp"
+  },
+  {
+   "name": "Anas Lousari, 26, Moroccan",
+   "re": "Regional — arrested in Chon Buri on a Red Notice",
    "nexus": "No Singapore nexus found",
-   "sanctions": "OFAC SDN — no match; UN Consolidated List — no match; EU Consolidated List — no match; UK OFSI List — no match; MAS designated persons/entities list — no match (screened via public web search; direct list downloads not accessible from this environment)",
-   "court": "Not found in public court/regulatory record",
-   "reg": "Not independently confirmed via OpenCorporates within the time available; reported in coverage as a US-based firm",
-   "media": "Coverage traced to an Amnesty International/Lighthouse Reports investigation, reported by The Hacker News; no prior adverse-media hits found"
+   "sanctions": "OFAC, UN, EU, UK OFSI: no match surfaced by combined web name search. Interpol: Thai police say he is the subject of a Red Notice; the notice itself was not located.",
+   "court": "Not found in public court records",
+   "reg": "Not applicable",
+   "media": "No earlier coverage surfaced"
+  },
+  {
+   "name": "Pakiyanadan, 38; Kumara Nayagan, 25; Kalithas, 45, Malaysians",
+   "re": "Regional — 148kg crystal meth seizure in Bangkok",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "Full names were not published. A web search on the first two names surfaced no match; Kalithas was not screened because a single name is not enough for a reliable check.",
+   "court": "Kalithas is wanted on a Kuala Lumpur warrant, according to Thai police",
+   "reg": "Not applicable",
+   "media": "Also reported by Khaosod English"
+  },
+  {
+   "name": "Devid Udin, 47, Malaysian",
+   "re": "Regional — RMAF-linked drug case",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "Last verified 13 December: no match. Unchanged since the prior check.",
+   "court": "Remand to be sought on his return",
+   "reg": "Not applicable",
+   "media": "See earlier editions"
+  },
+  {
+   "name": "Kedai Emas Sri Semantan Sdn Bhd",
+   "re": "Regional — gold investment scheme",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "Last verified 10 December across OFAC, UN, EU and UK OFSI: no match. Unchanged since the prior check.",
+   "court": "No charges reported",
+   "reg": "Malaysian company as reported; not checked on OpenCorporates",
+   "media": "See the 10 December edition"
   }
- ],
- "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment."
+ ]
 }
