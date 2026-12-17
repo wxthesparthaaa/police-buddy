@@ -6,12 +6,12 @@
   "intl": [
    {
     "k": "gate",
-    "h": "Commerce Secretary says indictment of ex-Megaspeed CEO 'very soon'",
+    "h": "Update: Commerce Secretary says Megaspeed indictment of Alice Huang 'very soon'",
     "w": "17 Dec, Washington",
     "b": [
      "US Commerce Secretary Howard Lutnick told the Senate Banking Committee on 17 Dec he expects Alice Huang, former CEO of Singapore-based Megaspeed, and an associate to be indicted 'very soon' over diverting Nvidia AI chips to China; Deputy AG Todd Blanche said he had no knowledge of specific charges.",
-     "Singapore Police seized Huang's passport in June 2025, investigated suspected false declarations over server purchases, and returned the passport by Feb 2026 without charging her, barring her from re-entering Singapore.",
-     "Megaspeed and six related entities in Singapore, Malaysia and Thailand were added to the US Commerce Department's Entity List on 23 Nov over a 'significant risk' of chip diversion to unauthorised end-users; Megaspeed denies wrongdoing."
+     "This marks a shift from Singapore's own probe, which closed without charging Huang by Feb 2026 for lack of evidence, and from US officials' Nov 2026 statement that there was 'no definite proof' she was a Chinese spy; Singapore has barred her from re-entering the country.",
+     "Megaspeed and six related entities in Singapore, Malaysia and Thailand remain on the US Commerce Department's Entity List since 23 Nov over a 'significant risk' of chip diversion to unauthorised end-users; Megaspeed denies wrongdoing."
     ],
     "u": "https://www.cbsnews.com/news/howard-lutnick-alice-huang-indictment-todd-blanche/",
     "s": "CBS News"
@@ -19,30 +19,6 @@
   ],
   "reg": [],
   "sg": [
-   {
-    "k": "lock",
-    "h": "SPF Cyber Command backs global Akira ransomware takedown",
-    "w": "15 Dec, Singapore",
-    "b": [
-     "Singapore Police's Cyber Command seized ransomware infrastructure hosted here as part of a Europol- and Eurojust-coordinated operation spanning Finland, France, Germany, Italy, Japan, the Netherlands, Poland, Romania, Sweden, Switzerland, the UK and the US.",
-     "SPF said at least 37 Akira ransomware cases have been reported in Singapore since 2023, with losses of at least S$1.83 million.",
-     "The coordinated action on 9 Dec seized over 300 servers/domains and more than EUR3 million in cryptocurrency; one affiliate, alleged to have supplied 'bulletproof' hosting from Romania, was arrested."
-    ],
-    "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261215_police_support_international_law_enforcement_operation_targeting_akira_ransomware_group",
-    "s": "Singapore Police Force"
-   },
-   {
-    "k": "money",
-    "h": "Man, 37, to be charged for laundering scam proceeds in gold bars",
-    "w": "15 Dec, Singapore",
-    "b": [
-     "Police were alerted to a 'suspicious guest' at a Joo Chiat Road hotel on 14 Dec and found he had collected S$31,640 worth of gold bars from an investment-scam victim and passed them to unknown syndicate members.",
-     "He faces a charge under Section 51(1)(a) of the Corruption, Drug Trafficking and Other Serious Crimes Act, which carries up to 10 years' jail, a fine of up to S$500,000, or both.",
-     "He was due to be charged in court on 16 Dec; police reiterated that scam mules can face caning and restrictions on bank accounts and mobile lines under the Facility Restriction Framework."
-    ],
-    "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261215_man_to_be_charged_for_money_laundering_and_scam_related_offences",
-    "s": "Singapore Police Force"
-   },
    {
     "k": "gavel",
     "h": "NSF jailed over desertion and fighting for Ukraine against Russia",
@@ -73,43 +49,43 @@
   "reg": "Quiet cycle for fresh Southeast Asia-specific news — nothing new within the last 3 days beyond stories already covered in this morning's earlier edition (Lahad Datu, Johor, and the Malaysia military-linked drug case)."
  },
  "focus": {
-  "k": "lock",
-  "h": "SPF Cyber Command backs global Akira ransomware takedown",
-  "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261215_police_support_international_law_enforcement_operation_targeting_akira_ransomware_group",
-  "s": "Singapore Police Force",
-  "why": "Ransomware-as-a-service groups operate across borders by design, and dismantling them took exactly this kind of multi-agency, multi-country coordination — with Singapore as both a contributor and a victim jurisdiction.",
+  "k": "gavel",
+  "h": "NSF jailed over desertion and fighting for Ukraine against Russia",
+  "u": "https://mothership.sg/2026/12/singaporean-participated-russia-ukraine-war-jailed/",
+  "s": "Mothership",
+  "why": "Foreign fighters returning from active war zones raise security-vetting questions far beyond one court case, and this one directly engages Singapore's national-service and national-security apparatus.",
   "parts": [
    [
     "Internationally",
-    "This Europol- and Eurojust-coordinated action spanned 12 countries across Europe and Asia, seizing over 300 servers/domains and more than EUR3 million in cryptocurrency extorted from victims. It reflects a growing pattern of going after ransomware-as-a-service hosting and financial infrastructure rather than only chasing operators who are often beyond reach."
+    "Thousands of foreign volunteers have joined the Russia-Ukraine war on both sides since 2022, and states have taken very different legal approaches to citizens who do so; Singapore's use of Penal Code s125 (waging or abetting war against a power at peace with Singapore) is one of relatively few Asian statutes applied this way."
    ],
    [
     "Regionally",
-    "Southeast Asia is both a target and, increasingly, a transit point for the 'bulletproof' server infrastructure ransomware affiliates rent. The Romania-based affiliate arrested here allegedly provided exactly that kind of hosting — a role regional cybercrime units, Singapore's included, are watching for closer to home as the region's data-centre capacity grows."
+    "Southeast Asian states have mostly watched for returning foreign fighters from Middle East conflict zones; this case signals that the net is widening to include citizens who joined a European-theatre war, a pattern regional security agencies have had less occasion to track."
    ],
    [
     "In Singapore",
-    "SPF's Cyber Command said at least 37 Akira-linked cases have hit Singapore since 2023, with losses of at least S$1.83 million, and it seized ransomware infrastructure physically hosted here as part of the coordinated action — direct exposure both as a victim jurisdiction and, unwittingly, a hosting location."
+    "A national serviceman who deserted and later fought in a foreign war sits at the intersection of military discipline and national security — MINDEF and MHA's joint statement that returnees 'may pose a national security threat' signals this is being handled as a policy matter, not only a desertion case."
    ],
    [
     "The local policing angle",
-    "This is Cyber Command territory, working alongside the Computer Misuse Act and, where ransom payments move through mule networks, the Corruption, Drug Trafficking and Other Serious Crimes Act. Frontline officers are more likely to meet the victim side — an encrypted business pressured to pay — which keeps the public-advisory message (report to ScamShield, don't pay, preserve logs) central."
+    "SAF Military Police Command made the arrest jointly with Airport Police; the case proceeded through the General Court Martial route available for national servicemen rather than the ordinary civilian courts. MINDEF and MHA's statement doubles as a warning to any other Singaporeans currently serving in foreign conflicts that they will be 'dealt with sternly.'"
    ]
   ],
   "think": [
-   "This assumes the Romania-based affiliate was a meaningful operator rather than a replaceable contractor — ransomware-as-a-service structures are built to survive the loss of any one affiliate.",
-   "A real limitation: nothing in the reporting suggests the core Akira developers, likely outside this coalition's reach, were touched.",
-   "Watch whether Akira's infrastructure or branding resurfaces under a new name in the coming weeks — a common pattern after past ransomware takedowns."
+   "This assumes his account — that he 'had no more intentions of running' and voluntarily contacted MFA in Jan 2025 — was accepted as genuine; the relatively moderate 3.5-year term, well under the maximum available for s125, may reflect that cooperation.",
+   "A real limitation: there is no public indication of how many other Singaporeans may currently be serving in foreign conflicts; MINDEF and MHA's joint statement suggests the authorities believe there are more than one.",
+   "Watch whether further prosecutions or closer monitoring follow for Singaporeans linked to the Russia-Ukraine war specifically, rather than the more familiar Middle East foreign-fighter cases."
   ]
  },
  "work": {
   "k": "gate",
-  "h": "Commerce Secretary says indictment of ex-Megaspeed CEO 'very soon'",
+  "h": "Update: Commerce Secretary says Megaspeed indictment of Alice Huang 'very soon'",
   "w": "17 Dec, Washington/Singapore",
   "u": "https://www.cbsnews.com/news/howard-lutnick-alice-huang-indictment-todd-blanche/",
   "s": "CBS News",
-  "line": "US Commerce Secretary Howard Lutnick told senators on 17 Dec he expects Alice Huang, former CEO of Singapore-based Megaspeed, to be indicted 'very soon' over alleged Nvidia AI-chip diversion to China.",
-  "why": "Megaspeed is Singapore-registered and Huang's passport was held by Singapore Police for eight months — a clear Singapore nexus — over an alleged export-control/proliferation concern.",
+  "line": "US Commerce Secretary Howard Lutnick told senators on 17 Dec he expects Alice Huang, former CEO of Singapore-based Megaspeed, to be indicted 'very soon' over alleged Nvidia AI-chip diversion to China — the first time a cabinet official has given an indictment timeline for Huang personally.",
+  "why": "Megaspeed is Singapore-registered and Huang's passport was held by Singapore Police for eight months — a continuing Singapore nexus — and this update materially shifts the story: from Singapore's own probe closing without charges, to a US cabinet official now expecting an indictment.",
   "checks": [
    "Alice Huang: OFAC — no match; UN — no match; EU — no match; UK OFSI — no match; MAS — no match; Interpol — no Red Notice found",
    "Megaspeed International Pte Ltd (and affiliates Apex Enterprise Solutions, Speedmatrix): OFAC SDN — no match (this is a separate US Commerce/BIS Entity List export-control designation, not an OFAC sanctions listing, effective 23 Nov 2026); UN — no match; EU — no match; UK OFSI — no match; MAS — no match; ACRA — not independently verified from this sandbox"
@@ -120,7 +96,7 @@
  "checks": [
   {
    "name": "Liaw Wei Heng Donovan, 24, Singaporean",
-   "re": "Singapore #3 — NSF jailed for desertion and fighting for Ukraine against Russia",
+   "re": "Singapore #1 — NSF jailed for desertion and fighting for Ukraine against Russia",
    "nexus": "Singapore Individual",
    "sanctions": "OFAC — no match; UN — no match; EU — no match; UK OFSI — no match; MAS — not applicable (not a financial-crime case); Interpol — no match",
    "court": "Convicted and sentenced by Singapore's Subordinate Military Courts; no separate civilian court record found",
@@ -129,7 +105,7 @@
   },
   {
    "name": "Bernard Quek Chin Heng (33), Muhammad Zulqiffli Bin Mohamed Hassan (36), Muhammad Jamadil Bin Samsi (43), Daniel Saravanan (35) — all Singaporean",
-   "re": "Singapore #4 — Four men charged over false statements in visa applications",
+   "re": "Singapore #2 — Four men charged over false statements in visa applications",
    "nexus": "Singapore Individuals",
    "sanctions": "OFAC — no match (all four); UN — no match; EU — no match; UK OFSI — no match; MAS — not applicable; Interpol — no match",
    "court": "Charged 17 Dec 2026; case pending, no SG Judiciary portal record yet published",
@@ -147,7 +123,7 @@
   },
   {
    "name": "Megaspeed International Pte Ltd (Singapore), Apex Enterprise Solutions, Speedmatrix (Malaysia) — six related entities in all per reporting",
-   "re": "International #1 / Of Work Interest — Megaspeed export-control designation",
+   "re": "International #1 / Of Work Interest — Megaspeed export-control designation (background)",
    "nexus": "Singapore Entity",
    "sanctions": "OFAC SDN — no match (separate US Commerce/BIS Entity List export-control designation, not an OFAC financial-sanctions listing); UN — no match; EU — no match; UK OFSI — no match; MAS — no match; added to the US BIS Entity List effective 23 Nov 2026 over 'significant risk' of diverting advanced-computing hardware to unauthorised end-users",
    "court": "No Singapore court record found; US Commerce Department rule published in the Federal Register (public inspection document 2026-23999)",
