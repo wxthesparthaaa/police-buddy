@@ -1,1 +1,120 @@
-x
+{
+ "date": "2026-12-19",
+ "date_label": "Saturday, 19 December 2026",
+ "edition": "Morning briefing",
+ "sections": {
+  "intl": [
+   {
+    "k": "money",
+    "h": "US Treasury hits Cuban bank network, Iran oil trade; designates Maniac Murder Cult",
+    "w": "18 Dec, Washington D.C.",
+    "b": [
+     "OFAC added Cuba's Havin Bank network to its Cuba sanctions list, naming four individuals (Yuri Corona Chavez, Iltaph Khaliq, Roy Luis Recio Carbajal, Gustavo Renan Roca Sanchez) linked to the bank's alleged role easing Iranian funds into Cuba.",
+     "Separately, Treasury designated roughly 23 firms plus the tanker Gas Concept under its Iran sanctions programme, targeting a petroleum/petrochemical trading network spanning Turkey, the UAE, India, Pakistan, China and Oman.",
+     "The State Department designated the Russia/Ukraine-based online network 'Maniac Murder Cult' (active since 2018) as a Transnational Terrorist Group and Specially Designated Global Terrorist, citing violent online incitement."
+    ],
+    "u": "https://ofac.treasury.gov/recent-actions/20261218",
+    "s": "US Treasury/OFAC"
+   },
+   {
+    "k": "lock",
+    "h": "Suspected Iran-linked hackers spoof Atlantic Council, CBS News sites to plant backdoors",
+    "w": "18 Dec report, ongoing since Jul 2026",
+    "b": [
+     "Security researchers reported suspected Iranian-linked hackers built a lookalike 'Atlantic Council' meeting portal and a fake CBS News domain, using a ClickFix-style lure to trick Mac and Windows visitors into running commands that installed backdoor malware.",
+     "The fake CBS News site delivered the backdoor as early as July 2026, with the fake Atlantic Council booking page following in August; targets were described as think-tank fellows, former officials and outside experts tracking the Iran conflict calendar.",
+     "The Mac and Windows backdoors share no code but the same capabilities (fetching tasks, running shell commands, uploading/downloading files); researchers say the Iran link rests on infrastructure-registration timing rather than confirmed attribution."
+    ],
+    "u": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+    "s": "The Hacker News"
+   }
+  ],
+  "reg": [],
+  "sg": [
+   {
+    "k": "money",
+    "h": "SPF investigates 239 scammers, money mules after two-week island-wide operation",
+    "w": "17 Dec, Singapore",
+    "b": [
+     "Cyber Command and all seven police land divisions investigated 151 men and 88 women, aged 16 to 79, over involvement in scams as scammers or money mules.",
+     "The two-week operation (3-16 Dec) covered more than 649 scam cases, mainly e-commerce, phishing, job, government-impersonation and investment scams; victims lost about S$3.3 million.",
+     "Those investigated face charges including cheating, money laundering and providing payment services without a licence; foreigners involved may have their passes reviewed and revoked."
+    ],
+    "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261217_police_investigate_239_scammers_and_money_mules_in_islandwide_enforcement_operation",
+    "s": "Singapore Police Force"
+   },
+   {
+    "k": "boat",
+    "h": "Man fined S$3,500 for repeatedly sailing yacht into Southern Islands live-firing zone",
+    "w": "18 Dec, Singapore",
+    "b": [
+     "A 47-year-old Singaporean man was fined S$3,500 after sailing his yacht into the Southern Islands Live Firing Area more than once to fish, despite the zone being marked off for military exercises.",
+     "The court reportedly noted he came close to a jail term given the repeated breaches of the restricted military zone.",
+     "The case underscores continuing enforcement of maritime exclusion zones used for live-fire training around Singapore's southern waters."
+    ],
+    "u": "https://mothership.sg/2026/12/sail-live-firing-area-fined/",
+    "s": "Mothership"
+   }
+  ]
+ },
+ "quiet": {
+  "intl": "",
+  "reg": "No fresh Southeast Asia regional stories cleared the three-day window today — this week's active threads (the Lahad Datu firearms case, the Malaysia military-linked drug syndicate probe, and Singapore-Cambodia anti-scam cooperation) were already covered in the previous edition.",
+  "sg": ""
+ },
+ "focus": {
+  "k": "money",
+  "h": "US designates online extremist network 'Maniac Murder Cult' amid Cuba/Iran sanctions sweep",
+  "u": "https://ofac.treasury.gov/recent-actions/20261218",
+  "s": "US Treasury/OFAC",
+  "why": "It marks a notable widening of US terrorism designations beyond jihadist groups to accelerationist, internet-native violent extremist networks — directly relevant to how Singapore's own self-radicalisation caseload has evolved.",
+  "parts": [
+   [
+    "Internationally",
+    "The Maniac Murder Cult designation extends a pattern seen since 2022, when the US and allies began formally designating 'Com'-style violent online networks that groom and direct followers toward real-world violence, alongside groups like the Terrorgram Collective. Canada listed the same network as a terrorist entity in 2025. The parallel Cuba and Iran sanctions show Washington continuing to squeeze the financial infrastructure — banks, trading firms, shipping — that sanctioned states and designated groups rely on to move money."
+   ],
+   [
+    "Regionally",
+    "Southeast Asia has so far seen less accelerationist online radicalisation than jihadist recruitment, but the region's own experience with self-radicalised youths shows the underlying mechanic — unsupervised exposure to extremist material online — is not ideology-specific. Regional financial intelligence units also watch for the shell-company and trade-finance patterns used in the Cuba/Iran action, since similar structures surface in Southeast Asian trade-based money-laundering cases."
+   ],
+   [
+    "In Singapore",
+    "Singapore banks and payment firms with correspondent ties to sanctioned jurisdictions would need to screen against the newly updated Havin Bank-linked names, a routine but important compliance step for MAS-regulated institutions. More directly, ISD's own threat assessments have flagged that Singaporean youths can be self-radicalised by non-jihadist extremist material online — the same vulnerability this US designation targets."
+   ],
+   [
+    "The local policing angle",
+    "ISD and the Internal Security Act framework are the primary tools for a Singapore-based case of this kind, alongside MHA's powers under the Online Criminal Harms Act for content takedowns. CAD and MAS would lead on any sanctions-screening or trade-finance angle, checking counterparties against the updated OFAC list. Frontline officers are more likely to encounter the recruitment side than the financing side — a young person drawn into extremist chat communities — making SGSecure's public-reporting channels and schools' counter-radicalisation outreach the first line of prevention."
+   ]
+  ],
+  "think": [
+   "A designation alone does not disrupt an online network's recruitment infrastructure, which typically lives on encrypted chat apps rather than bank accounts.",
+   "It is not publicly established that Maniac Murder Cult has any Southeast Asian following; the regional read here is about the method, not a confirmed local threat.",
+   "Watch whether Singapore's next ISD Threat Assessment Report specifically addresses non-jihadist, accelerationist online radicalisation trends."
+  ]
+ },
+ "work": {
+  "h": "Nothing qualifying today",
+  "none": "No article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle was found in the last 14 days."
+ },
+ "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.",
+ "checks": [
+  {
+   "name": "Havin Bank Limited (aka Havana International Bank) + Yuri Corona Chavez, Iltaph Khaliq, Roy Luis Recio Carbajal, Gustavo Renan Roca Sanchez",
+   "re": "International #1 — OFAC Cuba/Iran/Maniac Murder Cult sanctions action",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "OFAC: Match — Cuba sanctions programme (CUBA-EO14404), updated/designated 18 Dec 2026 over the bank's alleged role easing Iranian funds into Cuba's financial system. UN: no match surfaced via search. EU: no match surfaced via search. UK OFSI: no match surfaced via search.",
+   "court": "Not found in public court/regulatory record.",
+   "reg": "Havin Bank is registered in London (address updated by OFAC to SQB Building, 77 Marsh Wall); not independently verified via UK Companies House/OpenCorporates.",
+   "media": "None found beyond the Treasury/State Department releases themselves."
+  },
+  {
+   "name": "Maniac Murder Cult (aka Maniacs Murder Cult / Kult Ubiystva / Manyaki)",
+   "re": "International #1 — OFAC Cuba/Iran/Maniac Murder Cult sanctions action",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "OFAC: Match — newly designated Transnational Terrorist Group and Specially Designated Global Terrorist, 18 Dec 2026, under E.O. 13224 as amended, citing online incitement to violence. UN: no match surfaced via search. EU: no match surfaced via search. UK OFSI: not confirmed on the UK proscribed-organisations list via search.",
+   "court": "Not applicable.",
+   "reg": "Not applicable — not a registered company.",
+   "media": "Reported as already listed as a terrorist entity by Canada (Public Safety Canada list, 2025) per OpenSanctions; no further coverage found via search."
+  }
+ ]
+}
