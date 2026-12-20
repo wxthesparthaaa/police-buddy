@@ -1,98 +1,33 @@
 {
- "date": "2026-12-20",
- "date_label": "Sunday, 20 December 2026",
- "edition": "Morning briefing",
- "sections": {
-  "intl": [
-   {
-    "k": "badge",
-    "h": "Pro-IS online channel publishes new technical guidance, researchers say",
-    "w": "17-18 Dec, online",
-    "b": [
-     "Researchers at Militant Wire report that a pro-Islamic State tactical-advice channel, writing under the alias \"Professional Cook,\" published new technical guidance material for online supporters on 17 December.",
-     "Militant Wire did not disclose operational specifics; its reporting fits a broader pattern tracked through 2026 of Islamic State-aligned channels professionalising technical instruction for followers.",
-     "Singapore's Internal Security Department has separately flagged online self-radicalisation as an ongoing concern, issuing Internal Security Act orders against self-radicalised Singaporean youths earlier in 2026."
-    ],
-    "u": "https://www.militantwire.com/p/pro-islamic-state-tactical-advisor",
-    "s": "Militant Wire"
-   }
-  ],
-  "reg": [],
-  "sg": [
-   {
-    "k": "badge",
-    "h": "SPF multi-agency operations net 2,037 for investigation island-wide",
-    "w": "18 Dec, Singapore",
-    "b": [
-     "The Singapore Police Force said 2,037 persons — 1,307 men and 730 women, aged 15 to 85 — were investigated in island-wide multi-agency enforcement operations conducted between 16 November and 13 December, with 641 arrested and over 21,170 people checked.",
-     "Operations spanned gambling offences in Clementi (an 85-year-old man arrested) and Tanglin, vice and foreign-manpower offences in Central and Bedok (21 women arrested under the Employment of Foreign Manpower Act), and liquor and customs offences in Jurong and Woodlands.",
-     "A separate three-day push against errant commercial vehicle drivers ran alongside the operation, and 14 men aged 22 to 62 were arrested for drink driving."
-    ],
-    "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261218_2037_persons_investigated_in_island_wide_multi_agency_enforcement_operations",
-    "s": "Singapore Police Force"
-   },
-   {
-    "k": "house",
-    "h": "Police report lodged after parents allegedly hit boy, 13, at football match",
-    "w": "18 Dec, Singapore",
-    "b": [
-     "A boy, 13, was allegedly slapped and kicked by another player's parents after the two boys collided during a football game on 18 December, Mothership reported.",
-     "The boy's parents lodged a police report; police confirmed investigations are ongoing.",
-     "No suspects have been named and no charges have been confirmed as at this edition."
-    ],
-    "u": "https://mothership.sg/2026/12/parents-allegedly-slapped-kicked-boy-colliding-football-game/",
-    "s": "Mothership"
-   }
-  ]
- },
- "quiet": {
-  "intl": "",
-  "reg": "Quiet day for fresh regional (Southeast Asia) news — nothing new within the last 3 days beyond items already covered in recent editions.",
-  "sg": ""
- },
- "focus": {
-  "k": "badge",
-  "h": "Pro-IS channel publishes new technical guidance, researchers report",
-  "u": "https://www.militantwire.com/p/pro-islamic-state-tactical-advisor",
-  "s": "Militant Wire",
-  "why": "Of today's items, this one carries the clearest cross-border implications for counter-terrorism policing — an evolving source of online radicalisation material, not a single local incident.",
-  "parts": [
-   [
-    "Internationally",
-    "Militant Wire's reporting continues a pattern researchers have tracked through 2026: Islamic State-aligned channels increasingly professionalising their technical and tactical output for online supporters, part of a broader shift toward more specialist propaganda the group has pursued since losing territorial control. Western security services have repeatedly flagged this trend as lowering the skill threshold for self-starting attackers."
-   ],
-   [
-    "Regionally",
-    "Southeast Asia has its own history of self-radicalised individuals drawing on freely available online material rather than direct organisational contact, from Indonesia's JAD-linked cells to isolated cases elsewhere in the region. Regional security services, including Singapore's ISD, cooperate with partners such as Malaysia's Special Branch on monitoring this kind of content."
-   ],
-   [
-    "In Singapore",
-    "ISD's Singapore Terrorism Threat Assessment Report 2026 and this year's Internal Security Act orders against self-radicalised Singaporean youths show the same pattern locally — young Singaporeans radicalised primarily through online content rather than in-person recruitment. A more polished source of technical material would, in principle, raise that baseline risk, though there is no evidence any Singaporean has accessed this specific channel."
-   ],
-   [
-    "The local policing angle",
-    "ISD leads monitoring and detention under the Internal Security Act, while SPF's Cyber Command and the Online Criminal Harms Act framework govern takedown requests to platforms hosting such content. Frontline officers are more likely to encounter the downstream effect — a radicalised individual — than the propaganda itself, which is why public reporting of concerning online behaviour (via the SGSecure app or 999) remains the main practical lever. Family members and teachers remain the most common source of referrals into ISD's Religious Rehabilitation Group programme."
-   ]
-  ],
-  "think": [
-   "Assumption: the \"new guidance\" is genuinely novel rather than a repackaging of older IS material — Militant Wire's full report, behind its headline, would clarify this.",
-   "Limitation: no evidence ties this specific channel to any Singapore or Southeast Asian audience; the regional and local points above describe a general risk pattern, not a confirmed link.",
-   "Watch next: ISD's next Singapore Terrorism Threat Assessment Report (the 2026 edition was published in September) for whether it flags more technically sophisticated propaganda as a rising factor."
-  ]
- },
- "work": {
-  "k": "ship",
-  "h": "OFAC sanctions Singapore-registered shipper in Iran oil network",
-  "w": "9 Dec, Singapore / Washington",
-  "u": "https://ofac.treasury.gov/recent-actions/20261208",
-  "s": "US Treasury OFAC",
-  "line": "On 8-9 December, the US Treasury's OFAC designated Singapore-registered Equus Mare Shipping and Trading Co. Pte. Ltd. among 33 parties in an Iran oil shadow-fleet network under Executive Order 13902, as part of \"Operation Economic Outcast.\"",
-  "why": "A Singapore-registered shipping company was sanctioned over its alleged role moving Iranian oil — a direct sanctions and proliferation-adjacent nexus to Singapore, even though the designation is 11 days old and nothing fresher of this kind qualified this week.",
-  "checks": [
-   "Equus Mare Shipping and Trading Co. Pte. Ltd.: OFAC — match (SDN List, EO 13902, Iran oil shadow-fleet network, designated 8 Dec 2026 under \"Operation Economic Outcast\"); UN — no match; EU — no match; UK OFSI — no match; MAS — no match; ACRA/UEN — not confirmed via web search (direct registry lookup not accessible from this environment)"
-  ],
-  "screened": true
- },
- "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.",
- "checks": []
+"date":"2026-12-20",
+"date_label":"Sunday, 20 December 2026",
+"edition":"Evening update",
+"sections":{
+"intl":[
+{"k":"gavel","h":"Jordan executes nine people convicted of terrorism offences","w":"20 Dec, Jordan","b":["Nine people convicted of terrorism offences were hanged on Sunday at the Sawaqa Correctional and Rehabilitation Centre, Euronews reported, citing AFP.","Three of them were responsible for an October attack on a Greek Orthodox church that killed 10 people and wounded dozens.","It is described as Jordan's largest mass execution since March 2017. The EU called it a \"deeply regrettable step\" and urged Jordan to reinstate its moratorium."],"u":"https://www.euronews.com/2026/12/20/jordan-executes-nine-people-convicted-of-terrorism-offences","s":"Euronews"},
+{"k":"ship","h":"EU navy finds sanctioned tanker sailing without a flag","w":"16 Dec, Gulf of Aden; reported 18-19 Dec","b":["A team from the Spanish frigate ESPS Santa María boarded the tanker MD Miranda (IMO 9198290) on 16 December and confirmed it had no nationality.","The EU and UK sanctioned the 1999-built tanker in May 2025 over Russian oil. Maritime Executive reports it had falsely claimed Togo and Gambia flags.","The master cooperated and the ship, with 23 crew, was allowed to continue towards Shinas, Oman. It is the second flagless tanker confirmed by the operation this month."],"u":"https://maritime-executive.com/article/eu-forces-board-tanker-in-gulf-of-aden-for-flag-verification","s":"The Maritime Executive"}
+],
+"reg":[
+{"k":"house","h":"Update: Two suspected recruiters for Russia's military arrested in Zamboanga","w":"18 Dec, Zamboanga City; announced 20 Dec","b":["The Philippine Department of Migrant Workers said on Sunday that two suspected recruiters were arrested and six Filipinos were stopped from leaving for Russia.","The six were reportedly promised P200,000 to P300,000 a month, a P400,000 signing bonus and possible Russian citizenship. The alleged route ran through Malaysia.","Three Zamboanga operations have now led to five arrests and 12 rescues. The suspects were not named, and reports did not say whether they have been charged."],"u":"https://mb.com.ph/2026/12/20/muntik-na-six-pinoys-rescued-after-arrest-of-2-alleged-recruiters-for-russian-military","s":"Manila Bulletin"},
+{"k":"boat","h":"Malaysian maritime agency foils migrant-smuggling attempt in Kelantan","w":"17 Dec, Tumpat; announced 20 Dec","b":["The Malaysian Maritime Enforcement Agency detained seven Indonesians, three men and four women aged 32 to 53, and a local man, 32, believed to be the land coordinator.","Each migrant was allegedly charged RM3,000 to enter by way of Thailand, with Kuala Lumpur as the destination. The coordinator allegedly earned about RM600 a trip.","A car was seized and the boat's skipper escaped. The cases fall under the Immigration Act and Malaysia's anti-trafficking and anti-migrant-smuggling law."],"u":"https://www.freemalaysiatoday.com/category/nation/2026/12/20/mmea-foils-migrant-smuggling-bid-in-kelantan","s":"Free Malaysia Today / Bernama"},
+{"k":"badge","h":"Woman arrested in Selangor on suspicion of posing as a doctor","w":"20 Dec, Serdang","b":["Malaysian police arrested a local woman in her 30s who allegedly used another person's identity to get part-time work as a doctor at a Serdang clinic.","The clinic lodged a report after receiving information on 18 December. She has been remanded until 22 December.","The case is being investigated as cheating under Section 420 of the Penal Code. Police have not said whether she treated any patients."],"u":"https://wilayah.com.my/police-arrest-woman-suspected-of-impersonating-doctor-to-secure-part-time-employment-at-serdang-clinic/","s":"Wilayah"}
+],
+"sg":[
+{"k":"house","h":"Bukit Timah break-in suspect to face second housebreaking charge","w":"20 Dec, Singapore","b":["Lin Fuping, 34, a Chinese national, will be charged on 21 December with a second count of housebreaking and theft, over a home in Watten Estate Road, police said on Sunday.","He was charged on 14 December over a Greenmead Avenue home. Police say both break-ins took place on 12 December, the day he arrived on a social visit pass.","Police say four Bukit Timah cases since 4 December are solved. The suspect in the other two has left Singapore and is being traced with foreign authorities."],"u":"https://www.asiaone.com/singapore/bukit-timah-housebreaking-lin-fuping-additional-charges","s":"AsiaOne"},
+{"k":"road","h":"Cyclist, 30, in coma after collision with motorcycle in Jurong","w":"16 Dec, Jalan Buroh; reported 20 Dec","b":["Police were alerted at about 8.35am on Wednesday to an accident involving a motorcycle and a bicycle on Jalan Buroh towards Pioneer Road.","The cyclist was taken to hospital unconscious. His family says he has had surgery for a serious head injury and remains in intensive care.","The motorcyclist, also 30, was taken to hospital conscious and is assisting investigations. The family is appealing for witnesses and dashcam footage."],"u":"https://www.asiaone.com/singapore/cyclist-coma-motorcycle-accident-jurong","s":"AsiaOne"},
+{"k":"lock","h":"Seedly data breach exposes some users' financial information","w":"19 Dec, Singapore","b":["Personal finance platform Seedly said it found and contained a breach on 15 December. Names, email addresses and phone numbers were exposed.","Some users who had linked banks or insurers to a discontinued expense tracker also had account numbers, balances, transactions and masked card numbers exposed.","Seedly said it found no evidence that passwords were accessed. It has notified the Personal Data Protection Commission and advised users to change passwords."],"u":"https://www.asiaone.com/singapore/seedly-data-leak-cybersecurity-incident","s":"AsiaOne"},
+{"k":"gavel","h":"Man, 46, jailed after snatching tourist's handbag containing S$8,000","w":"19 Dec, Singapore","b":["A Singaporean man, 46, took a Gucci bag from a Shanghai tourist, 38, on Circular Road on 30 August, after changing about 44,000 yuan for her near People's Park Complex.","Passers-by stopped him. He later failed to appear in court on 2 October and was arrested again on 8 October.","He pleaded guilty on 18 December and was jailed for 15 weeks and 18 days, with a further 118 days for offences on bail, Mothership reported."],"u":"https://mothership.sg/2026/12/singaporean-steals-tourist-gucci-jailed/","s":"Mothership"},
+{"k":"badge","h":"Man, 22, apprehended after dispute at Yishun block","w":"20 Dec, Yishun Ring Road","b":["Police responded at about 9.30am on Sunday after a man, 22, allegedly quarrelled with a woman, 18, at Block 452 Yishun Ring Road.","He was brought to safety and apprehended under the Mental Health (Care and Treatment) Act. The woman was taken to hospital conscious.","He is also assisting with investigations into voluntarily causing hurt. Investigations are ongoing."],"u":"https://www.asiaone.com/singapore/yishun-man-apprehended-quarrel-causing-hurt","s":"AsiaOne"},
+{"k":"gate","h":"Online post claims a suspect under investigation left Singapore illegally by boat","w":"20 Dec, online","b":["According to a Stomp report, a Reddit user claiming to be a Malaysian, 28, says they left by boat in November while under investigation for suspected shoplifting.","The user claims an investigation officer held their passport, and that they have since obtained a new Malaysian passport.","Stomp said it could not verify the account, and one commenter called it a troll post. No official confirmation has been found."],"u":"https://www.stomp.sg/trending-now/i-was-desperate-msian-bail-claims-they-fled-spore-boat-see-sick-mum-asks-how-return-undetected","s":"Stomp","unverified":true}
+]
+},
+"quiet":{"intl":"","reg":"","sg":""},
+"focus":{"k":"ship","h":"EU navy finds sanctioned tanker sailing without a flag","u":"https://maritime-executive.com/article/eu-forces-board-tanker-in-gulf-of-aden-for-flag-verification","s":"The Maritime Executive","why":"It shows both the reach and the limits of sanctions enforcement at sea, an issue that matters to any major port.","parts":[["Internationally","The boarding relied on Article 110 of the UN Convention on the Law of the Sea, which lets warships check a vessel suspected of having no nationality. It follows the boarding of the Soufia 1 on 1 December, also found to be flagless. The EU has now listed 735 shadow-fleet vessels, yet the MD Miranda was allowed to sail on after its status was confirmed."],["Regionally","Southeast Asia sits on the main tanker route between the Indian Ocean and East Asia. The MD Miranda has a reported history of dark operations and illegal ship-to-ship transfers. This suggests regional maritime agencies could face similar vessels, although no report links this ship to Southeast Asian waters."],["In Singapore","No Singapore link has been reported in this case. The likely exposure is indirect: bunker suppliers, ship agents, insurers and banks could be asked to serve a vessel whose flag or ownership papers are false. EU and UK listings do not automatically apply as Singapore law, but firms with European business still face real risk."],["The local policing angle","The Maritime and Port Authority, the Police Coast Guard, ICA and Singapore Customs would be the agencies most likely to meet such a vessel. The Commercial Affairs Department and MAS would look at any related money flows, including under the CDSA. Warning signs include a recent change of name or flag, gaps in tracking data and documents that do not match the IMO number. The practical advice for businesses is to screen by IMO number, not by ship name."]],"think":["Assumption: the EU finding is accurate. The flag history comes from trade press and vessel databases, and some database records still show a Gambia or Tanzania flag.","Limitation: confirming that a ship is stateless did not lead to its seizure, so the deterrent effect may be modest.","Watch next: what Oman does when the tanker reaches Shinas, and whether more boardings follow the EU's 22nd sanctions package."]},
+"work":{"h":"Nothing qualifying today","none":"No new article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle since this morning's briefing. This morning's spotlight still stands."},
+"checks_note":"Screened by public web search; direct list downloads are not accessible from this environment.",
+"checks":[
+{"name":"MD Miranda (tanker, IMO 9198290)","re":"International — sanctioned tanker found without a flag","nexus":"No Singapore nexus found","sanctions":"EU — match, listed 20 May 2025 for carrying Russian oil using high-risk shipping practices. UK — match, listed 9 May 2025 for carrying Russian oil to third countries. OFAC — no match surfaced; UN — no match surfaced. Also listed by Switzerland, Canada, Australia, New Zealand and Ukraine, according to OpenSanctions.","court":"Not found in public court or regulatory record","reg":"Confirmed stateless by EU naval forces. OpenSanctions lists the owner as Dory Maritime Co, Marshall Islands; Maritime Executive says it was sold in 2025 to unidentified owners.","media":"gCaptain: https://gcaptain.com/eu-naval-forces-board-second-sanctioned-tanker-in-gulf-of-aden/ | OpenSanctions: https://www.opensanctions.org/entities/NK-HYAgPKhsYXTNb7iYJN2ps7"},
+{"name":"Lin Fuping, 34, Chinese national","re":"Singapore — Bukit Timah housebreaking cases","nexus":"Visited Singapore before","sanctions":"No match surfaced in a general web search; individual lists were not searched directly","court":"Charged 14 December 2026; next court date 21 December. No public case reference found.","reg":"Not applicable — not registered","media":"Mothership: https://mothership.sg/2026/12/chinese-man-housebreaking/ | The Star: https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/20/chinese-national-charged-over-singapore-house-break-in-linked-to-another-case-nearby-on-same-day"},
+{"name":"Seedly (personal finance platform)","re":"Singapore — data breach; Seedly is the affected party","nexus":"Singapore Entity","sanctions":"No match surfaced in a general web search; individual lists were not searched directly","court":"Seedly says it has notified the Personal Data Protection Commission","reg":"UEN not confirmed by web search","media":"None found"}
+]
 }
