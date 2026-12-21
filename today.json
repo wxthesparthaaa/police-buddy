@@ -5,24 +5,12 @@
  "sections": {
   "intl": [],
   "reg": [],
-  "sg": [
-   {
-    "k": "badge",
-    "h": "Man, 45, arrested after attempted housebreaking in Jurong's Binjai Park",
-    "w": "17 Dec, Jurong",
-    "b": [
-     "A 45-year-old Singaporean man was arrested after he climbed over a wall into a Binjai Park residence on 17 December at about 8:30pm; nothing was stolen, and police notified the homeowner, who was away at the time.",
-     "Police described the case as isolated and said it is not linked to recent housebreaking and theft cases in the Bukit Timah area; patrols and Police Mobile Cameras have been stepped up in the vicinity.",
-     "The man is to be charged with attempted housebreaking under Section 451 read with Section 511 of the Penal Code 1871, an offence carrying up to 10 years' imprisonment and a fine."
-    ],
-    "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261221_man_arrested_for_attempted_housebreaking",
-    "s": "Singapore Police Force"
-   }
-  ]
+  "sg": []
  },
  "quiet": {
   "intl": "Quiet cycle for fresh international news — nothing met this briefing's 3-day recency threshold beyond stories already covered in prior editions.",
-  "reg": "Quiet cycle for fresh Southeast Asia news — nothing met this briefing's 3-day recency threshold beyond stories already covered in prior editions."
+  "reg": "Quiet cycle for fresh Southeast Asia news — nothing met this briefing's 3-day recency threshold beyond stories already covered in prior editions.",
+  "sg": "Quiet cycle for fresh Singapore-specific news — nothing met this briefing's 3-day recency threshold beyond stories already covered in prior editions."
  },
  "focus": {
   "h": "No new article warrants analysis since last night's briefing."
