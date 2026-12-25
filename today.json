@@ -1,417 +1,239 @@
 {
  "date": "2026-12-25",
  "date_label": "Friday, 25 December 2026",
- "edition": "Morning briefing",
+ "edition": "Evening update",
  "sections": {
   "intl": [
    {
-    "k": "tape",
-    "h": "Poland detains four over GRU-directed arson plots in Gdansk and Riga",
-    "w": "22 Dec, Poland/Latvia",
+    "k": "money",
+    "h": "Alleged Myanmar scam-compound boss 'OK Brother' extradited from Japan to the US",
+    "w": "21-22 Dec, Washington",
     "b": [
-     "Poland's Internal Security Agency (ABW) said four Polish nationals, aged 30-42, are in three-month pre-trial detention on espionage charges tied to Russian military intelligence (GRU)-directed sabotage cells.",
-     "Two are accused of a July arson attack on a Ukrainian-refugee support centre in Riga, Latvia; the other two, including the alleged cell leader, were planning to torch a Gdansk warehouse storing tyres destined for Ukraine's military before ABW intervened.",
-     "ABW alleges the cell leader was directed by GRU via an Italian intermediary detained in Latvia on 10 November, with the group reportedly receiving or promised payment in cryptocurrency."
+     "Su Yuanmiao, 37, from Fujian, China, arrived in the US late on 21 December. A superseding indictment unsealed in Washington charges wire fraud and conspiracy to commit wire fraud and money laundering.",
+     "US prosecutors allege he ran crypto investment scams from the KK Park, Baoli Park and Shunda Park compounds, where workers were held against their will and threatened with violence.",
+     "Co-defendants Huang Xingshan, 45, and Jiang Wen Jie, 27, are under arrest in Thailand. No extradition timetable has been announced for them."
     ],
-    "u": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
-    "s": "Al Jazeera"
+    "u": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam",
+    "s": "US Department of Justice"
    },
    {
     "k": "lock",
-    "h": "Update: Dutch prosecutors say ShinyHunters suspect ordered murders-for-hire",
-    "w": "22 Dec, Netherlands",
+    "h": "Ukrainian suspected of key role in Clop ransomware group extradited to South Korea",
+    "w": "25 Dec, Seoul",
     "b": [
-     "Dutch prosecutors allege Pepijn van der Stap, 24, arrested in the ShinyHunters hacking investigation, ordered the murders of a ShinyHunters associate and a researcher who had tracked the group.",
-     "The alleged intended targets were Austin Larsen, a former Google threat analyst, and Adel Zohair El Mainy, an alleged ShinyHunters member already charged by the US alongside Rafael Lenoir over running BreachForums; no killing was carried out.",
-     "Van der Stap's lawyer, Tony Boersma, denies a murder order was given, saying any 'contract' talk was only information-gathering."
+     "South Korean police said the unnamed suspect was handed over from Georgia on Friday. He had been detained there since March.",
+     "Clop allegedly hit four South Korean universities and companies in 2019, encrypting 720 key systems and demanding 65 bitcoins, worth about US$3.2 million at current prices.",
+     "Police will investigate alleged laundering of criminal proceeds and possible accomplices. No verdict or trial date has been reported."
     ],
-    "u": "https://www.thestar.com.my/tech/tech-news/2026/12/22/dutch-prosecutors-say-shinyhunters-hacking-probe-suspect-ordered-murder-of-google-researcher",
-    "s": "The Star (Reuters)"
+    "u": "https://www.koreaherald.com/article/10980382",
+    "s": "Korea Herald (Yonhap)"
    },
    {
-    "k": "gavel",
-    "h": "Update: Former Serbian PM Vucevic's pre-trial detention extended 30 days",
-    "w": "22 Dec, Novi Sad, Serbia",
+    "k": "tape",
+    "h": "Russia's FSB says it foiled bomb plot against senior officer in Moscow, five held",
+    "w": "25 Dec, Moscow",
     "b": [
-     "A court ordered a further 30 days' pre-trial detention for former prime minister Milos Vucevic, arrested 21 December in a corruption and abuse-of-office probe linked to Novi Sad.",
-     "No new charges were announced; analysts have begun speculating about President Aleksandar Vucic's own exposure in the widening investigation.",
-     "Eight other officials were arrested alongside Vucevic in the original sweep."
+     "The FSB said it detained five Russian citizens: two alleged agents born in 1994 and 1997, and three alleged accomplices born in 2008 and 2009.",
+     "The agency blamed Ukraine's security service, the SBU, and said it seized a device holding 6kg of explosives. The case covers terrorism preparation and explosives offences.",
+     "The account comes from the FSB alone and has not been independently verified. No suspects were named."
     ],
-    "u": "https://www.aljazeera.com/news/2026/12/22/serbian-ex-pm-arrested-for-alleged-corruption-could-vucic-be-next",
-    "s": "Al Jazeera"
+    "u": "https://tass.com/society/2241133",
+    "s": "TASS (Russian state media)"
    }
   ],
   "reg": [
    {
+    "k": "house",
+    "h": "Update: Thailand expects more arrests in Krabi trafficking case, to tighten Andaman coast",
+    "w": "25 Dec, Krabi, Thailand",
+    "b": [
+     "Deputy Interior Minister Worasit Liangprasit said investigators have evidence linking more people to the network, and more arrest warrants are expected.",
+     "More than 190 of the 240 people found have been identified as Bangladeshi. The Bangladeshi ambassador has visited to help with screening.",
+     "Confirmed victims are to be returned home. Those who entered illegally or worked for the network face legal action, and coastal surveillance will be stepped up."
+    ],
+    "u": "https://www.khaosodenglish.com/politics/2026/12/25/more-arrests-expected-in-human-trafficking-case-as-thailand-moves-to-tighten-andaman-coastal-security/",
+    "s": "Khaosod English"
+   },
+   {
+    "k": "gate",
+    "h": "Malaysian police seize RM4.78m in cigarettes at suspected Selangor export hub",
+    "w": "25 Dec, Subang Jaya, Malaysia",
+    "b": [
+     "Police raided a house in Putra Heights and seized 572,400 cigarettes in 2,862 cartons, valued at RM4,785,264. The raid date was not given.",
+     "A local man, 27, believed to be a transporter, was arrested. The case is being investigated under Section 135(1)(d) of the Customs Act 1967.",
+     "Police said the house was used for about seven months to collect and sort cigarettes for overseas markets."
+    ],
+    "u": "https://www.malaymail.com/news/malaysia/2026/12/25/police-uncover-suspected-cigarette-distribution-hub-in-selangor-home-seize-rm478m-in-goods/248403",
+    "s": "Malay Mail (Bernama)"
+   },
+   {
     "k": "tape",
-    "h": "Nine coordinated attacks hit Thailand's Deep South, three security personnel hurt",
-    "w": "22 Dec, Yala/Pattani/Narathiwat, Thailand",
+    "h": "Two sought after man is beaten over queue-cutting at Johor Bahru checkpoint",
+    "w": "24 Dec, Johor Bahru, Malaysia",
     "b": [
-     "Nine attacks across Yala (5), Pattani (2) and Narathiwat (2) targeted security personnel, military and police facilities, and government premises on 22 December.",
-     "Two paramilitary rangers and one police officer were injured; no deaths were reported and no group has claimed responsibility.",
-     "The attacks coincided with a fresh round of Thailand-BRN peace talks in Malaysia (21-23 Dec); ISOC Region 4 urged continued vigilance via its hotline."
+     "A Malaysian man suffered a head injury at the Sultan Iskandar Building after confronting two men over pushing and queue-cutting while boarding a bus.",
+     "JB South deputy police chief Supt Wong Sin Jie said the victim was believed to have been struck with an object resembling a mobile phone.",
+     "The case is being investigated under Section 324 of the Penal Code. Both suspects are at large and police have appealed for information."
     ],
-    "u": "https://www.nationthailand.com/news/general/40074909",
-    "s": "Nation Thailand"
+    "u": "https://www.stomp.sg/trending-now/man-left-bleeding-head-after-confronting-alleged-queue-cutters-jb-checkpoint-2-suspects-sought",
+    "s": "Stomp"
    },
    {
-    "k": "gavel",
-    "h": "Thailand charges recruiter accused of sending citizens to fight for Russia",
-    "w": "22 Dec, Thailand",
+    "k": "gate",
+    "h": "Pistol and ammunition found in BMW at Malaysia-Thailand border, two men held",
+    "w": "18 Dec, disclosed 24 Dec, Kedah, Malaysia",
     "b": [
-     "Nithiphong, 50, was arrested on 19 December and charged on 22 December with unlicensed overseas-job recruitment for allegedly enticing Thai nationals to fight for Russia in Ukraine.",
-     "He allegedly offered about 80,000 baht a month plus 800,000-900,000 baht sign-on bonuses and had travelled to Russia four times, police said.",
-     "The case follows a complaint from the family of a recruit who died after deployment; two other recruited men have been out of contact for more than three months. Nithiphong was granted bail."
+     "Two Malaysian men, one in his 40s and one in his 50s, were detained at the Bukit Kayu Hitam checkpoint complex on returning from Thailand.",
+     "Police found a CZ 2075 RAMI pistol and four 9mm rounds behind the driver's seat. Neither man admitted owning the weapon.",
+     "The case is being investigated under the Firearms (Increased Penalties) Act 1971 and the Arms Act 1960."
     ],
-    "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/thailand-charges-man-over-recruiting-fighters-for-russia",
-    "s": "The Star (AFP)"
-   },
-   {
-    "k": "envelope",
-    "h": "Three jailed in Indonesia's Hajj-quota corruption case",
-    "w": "22 Dec, Jakarta, Indonesia",
-    "b": [
-     "The Jakarta Corruption Court sentenced Ishfah Abidal Azis ('Gus Alex'), former special staff to ex-Religious Affairs Minister Yaqut Cholil Qoumas, to six years' jail plus restitution of about US$71,000.",
-     "Co-defendants Ismail Adham, an operations director at travel firm Maktour, and Asrul Azis Taba, chairman of travel association Kesthuri, received three and two years respectively.",
-     "Indonesia's state auditor put losses from 2023-24 Hajj-quota irregularities at roughly 622 billion rupiah (about US$39 million)."
-    ],
-    "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/22/indonesian-ex-minister-jailed-six-years-in-haj-corruption-case",
-    "s": "The Star"
-   },
-   {
-    "k": "badge",
-    "h": "MACC hands Chinese fugitive wanted by Beijing's anti-graft body to embassy",
-    "w": "21-22 Dec, Kuala Lumpur, Malaysia",
-    "b": [
-     "A Chinese woman in her 40s, self-employed and not named in reporting, was detained at a Kuala Lumpur residence around 20 December as a fugitive on China's National Commission of Supervision wanted list; her passport had been revoked by Beijing.",
-     "The Malaysian Anti-Corruption Commission handed her to the Chinese Embassy at KLIA around 21 December.",
-     "MACC chief commissioner Datuk Seri Abd Halim Aman confirmed the handover, part of ongoing Malaysia-China cooperation on fugitive economic offenders."
-    ],
-    "u": "https://www.malaymail.com/news/malaysia/2026/12/22/macc-nabs-chinese-woman-wanted-in-china-hands-her-over-to-beijing/248154",
+    "u": "https://www.malaymail.com/news/malaysia/2026/12/24/two-men-held-after-pistol-and-ammunition-found-in-bmw-x5-crossing-into-malaysia-from-thailand/248343",
     "s": "Malay Mail"
    },
    {
-    "k": "badge",
-    "h": "South Korea repatriates 146 crime suspects from seven countries, nine from Malaysia",
-    "w": "22 Dec, Seoul/regional",
+    "k": "pills",
+    "h": "Malaysian among two arrested over cannabis sales at Koh Phangan hostel",
+    "w": "24 Dec, Koh Phangan, Thailand",
     "b": [
-     "An operation running from 23 November to 21 December returned 146 suspects: 46 from Cambodia, 29 from China, 25 from Vietnam, 18 from the Philippines, 10 from Laos, and nine each from Thailand and Malaysia.",
-     "Among them, a 65-year-old identified as a key figure in a Southeast Asian methamphetamine supply network, already serving 22 years in Cambodia, is suspected of continuing to direct supply from prison.",
-     "A separate syndicate member is accused of defrauding 433 victims of 59.1 billion won (roughly US$40 million) via government-impersonation scams; sexual exploitation of women was also alleged."
+     "Thai immigration police seized 223 pre-rolled cannabis joints and a 20kg nitrous oxide cylinder at a hostel with about 100 foreign guests.",
+     "A Malaysian man, 37, is accused of working without a permit. The Thai manager is accused of selling cannabis and nitrous oxide without licences.",
+     "The operating company and its two directors face complaints over an unlicensed hotel. Police are also checking for nominee shareholders."
     ],
-    "u": "https://www.koreatimes.co.kr/foreignaffairs/20261222/s-korea-repatriates-146-transnational-crime-suspects-from-7-countries",
-    "s": "Korea Times"
-   },
-   {
-    "k": "envelope",
-    "h": "Indonesia's KPK reports 23 sting operations and Rp642bn recovered in 2026",
-    "w": "22 Dec, Jakarta, Indonesia",
-    "b": [
-     "KPK chairman Setyo Budiyanto said the anti-graft agency ran 115 investigations and 23 sting operations in 2026, catching 15 regional heads and eight other officials.",
-     "About 642 billion rupiah in assets was recovered in 2026 alone; cumulative recovery since 2014 now stands at 6.77 trillion rupiah.",
-     "Cases highlighted included misuse of disaster emergency funds, education-sector graft, Hajj-quota management, and mining-permit and safety-certification corruption."
-    ],
-    "u": "https://www.cnnindonesia.com/nasional/20261222165822-12-1441946/kpk-lakukan-23-ott-dan-pulihkan-aset-rp642-m-sepanjang-2026",
-    "s": "CNN Indonesia"
+    "u": "https://www.nationthailand.com/news/general/40075031",
+    "s": "The Nation Thailand"
    },
    {
     "k": "badge",
-    "h": "Philippine police and military on alert ahead of Communist Party anniversary",
-    "w": "22 Dec, Philippines",
+    "h": "Quezon City police arrest man, 40, over gun threat on Christmas morning",
+    "w": "25 Dec, Quezon City, Philippines",
     "b": [
-     "PNP chief Gen. Jose Melencio Nartatez Jr ordered stepped-up intelligence nationwide ahead of the Communist Party of the Philippines' 26 December anniversary, historically marked by New People's Army attacks.",
-     "The CPP declared unilateral ceasefires for 25-26 December and 31 December-1 January, but the armed forces say operations continue regardless; Defence Secretary Gilberto Teodoro had already rejected the truce as 'useless'.",
-     "Two suspected NPA rebels were killed in an encounter in Lacub, Abra on 20 December."
+     "Officers responded shortly after midnight to a call that someone was pointing a gun at another person in Barangay Greater Fairview.",
+     "The suspect, identified only by the alias 'Ren', came out of his home holding a firearm and could not show a valid licence, police said.",
+     "He faces complaints of grave threats and illegal possession of a firearm."
     ],
-    "u": "https://mb.com.ph/2026/12/22/cops-on-alert-for-possible-npa-attacks-ahead-of-cpp-anniversary",
-    "s": "Manila Bulletin"
+    "u": "https://newsinfo.inquirer.net/2363413/man-nabbed-in-qc-for-alleged-grave-threats-on-christmas-day",
+    "s": "Inquirer.net"
    }
   ],
   "sg": [
    {
-    "k": "tape",
-    "h": "Update: Police detail two-hour chase before shooting bus driver dead",
-    "w": "24 Dec, Singapore",
+    "k": "badge",
+    "h": "Man, 25, arrested for carrying cleaver in public near Pioneer MRT station",
+    "w": "24 Dec, Jurong West",
     "b": [
-     "Driver, 40, an Indian national believed to have a history of mental illness, allegedly said he wanted to 'drive to see aliens'; shot dead on the BKE near Mandai after a two-hour pursuit from the PIE.",
-     "21 people were hospitalised and 45 vehicles damaged in collisions on the CTE, SLE and BKE on 23 Dec; Home Affairs Minister K Shanmugam said police 'did what was necessary' and the shooting will be fully examined.",
-     "Bus operator YYX Transport posted a printed apology outside its Serangoon North Ave 4 office; police say there is no evidence of terrorism."
+     "Police were called to Block 651 Jurong West Street 61 at about 5.45pm on Christmas Eve and arrested the man.",
+     "The alleged offence is carrying an offensive weapon in a public place, under the Corrosive and Explosive Substances and Offensive Weapons Act.",
+     "The cleaver was seized as a case exhibit. No injuries were reported and investigations are ongoing."
     ],
-    "u": "https://www.asiaone.com/singapore/yyx-transport-apologises-police-bus-chase-expressways",
+    "u": "https://www.asiaone.com/singapore/man-cleaver-police-arrest-pioneer-jurong-west",
     "s": "AsiaOne"
    },
    {
-    "k": "lock",
-    "h": "NHG Health breach exposes NRIC and contact data of 1.1 million people",
-    "w": "24 Dec, Singapore",
+    "k": "road",
+    "h": "Motorcyclist, 44, dies after accident with tipper truck in Tampines",
+    "w": "23 Dec, Tampines Avenue 10",
     "b": [
-     "National Healthcare Group says an internet-facing feedback-survey app linked to its CRM was breached between roughly August and September 2026, exposing names, NRIC numbers, ages and chronic-disease administrative codes for about 1.1 million people.",
-     "No detailed health records, medication or financial data were accessed, NHG Health said; Health Minister Ong Ye Kung apologised and pointed to AI-enabled attacks shifting the 'balance of power' for defenders.",
-     "MOH says it is adding system redundancies and patching more frequently; this is at least the 34th Singapore company breach disclosed in three months."
+     "The accident happened at about 4pm on Tampines Avenue 10, towards Bartley Road East. The rider was pronounced dead at the scene.",
+     "SCDF put out a fire involving the motorcycle. Police investigations are ongoing.",
+     "Police data show deaths of motorcyclists and pillion riders fell from 43 to 28 in the first half of 2026."
     ],
-    "u": "https://www.asiaone.com/singapore/nhg-health-data-leak-ong-ye-kung-apologises",
-    "s": "AsiaOne"
-   },
-   {
-    "k": "money",
-    "h": "MAS fines six payment firms S$1.32m over anti-money-laundering lapses",
-    "w": "23 Dec, Singapore",
-    "b": [
-     "MAS imposed composition penalties totalling S$1.32 million on six Major Payment Institutions providing cross-border remittance: Fast and Safe Remittance (S$430,000), Bez Impex/JC Global (S$350,000), Atlantic Partners Asia SG (S$190,000), ATT Remit (S$140,000), OFX Singapore (S$120,000) and Payoutt Frontier (S$90,000).",
-     "Breaches dating back to 2020 included failing to screen customers and beneficial owners against money-laundering and terrorism-financing watchlists, skipping source-of-wealth checks on politically exposed persons, and omitting originator information from wire transfers.",
-     "MAS said all six firms have since remediated the gaps; the action is part of ongoing scrutiny of Singapore's remittance sector for financial-crime exposure."
-    ],
-    "u": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
-    "s": "MAS"
-   },
-   {
-    "k": "gavel",
-    "h": "Film producer Daniel Yun, 68, charged over red-light crash that hurt pedestrian, 79",
-    "w": "24 Dec, Singapore",
-    "b": [
-     "Daniel Yun, who founded MediaCorp's Raintree Pictures and produced films including I Not Stupid and The Eye, has been charged with causing hurt by driving dangerously.",
-     "He allegedly ran a red light at the junction of Ang Mo Kio Avenue 3 and Hougang Avenue 2, striking a 79-year-old pedestrian who had a green 'walk' signal.",
-     "The case has been fixed for a further mention in January 2027."
-    ],
-    "u": "https://www.asiaone.com/entertainment/daniel-yun-charged-causing-hurt-elderly-pedestrian-beating-red-light",
+    "u": "https://www.asiaone.com/singapore/motorcyclist-44-dies-accident-tipper-truck-tampines",
     "s": "AsiaOne"
    },
    {
     "k": "gate",
-    "h": "Malaysian man, 25, charged after 2,264 etomidate vape pods found at Woodlands Checkpoint",
-    "w": "17 Dec charged, Singapore",
+    "h": "ICA reports heavy Christmas morning traffic leaving through Woodlands Checkpoint",
+    "w": "25 Dec, Woodlands Checkpoint",
     "b": [
-     "Muhamad Hafiz Bin Jamil, 25, a Malaysian, was stopped on 15 December when ICA officers found 24 zip-lock bags containing 2,264 etomidate-laced vaporiser pods hidden in a boot panel of his Malaysia-registered car.",
-     "He was charged on 17 December under the Tobacco and Vaporisers Control Act, which carries up to 20 years' jail and five to 15 strokes of the cane; his car is liable to forfeiture.",
-     "The case returns to court on 4 February 2027."
+     "ICA issued an advisory at 7.20am on Christmas Day, citing a tailback from Malaysia.",
+     "Heavy traffic is expected at the Woodlands and Tuas checkpoints from 24 December to 4 January.",
+     "More than 3.8 million travellers crossed the land checkpoints from 20 to 26 November, with a one-day peak of over 574,000."
     ],
-    "u": "https://www.asiaone.com/singapore/woodlands-checkpoint-malaysian-man-etomidate-pod-smuggling-charged",
+    "u": "https://www.asiaone.com/singapore/woodlands-checkpoint-heavy-departure-traffic-christmas",
     "s": "AsiaOne"
    },
    {
-    "k": "gavel",
-    "h": "Man jailed over 'protection fee' threats against Jalan Besar salon",
-    "w": "22 Dec, Singapore",
+    "k": "road",
+    "h": "Motorcyclists reportedly filmed fighting in queue to enter Singapore",
+    "w": "Date unclear, Johor Bahru",
     "b": [
-     "David Vijaysurya Vincent Mohindas, 49, a Singaporean, was sentenced to nine months and four weeks' jail after pleading guilty to criminal intimidation, harassment and voluntarily causing hurt.",
-     "He demanded S$100 a week in 'protection' money from a Jalan Besar beauty salon, then returned with a hammer in a plastic bag after the owner refused to keep paying.",
-     "A separate charge covered punching a cleaner at The Catholic Centre; four further charges were taken into consideration."
+     "According to a Stomp report, a video shows two motorcyclists fighting while queuing to enter Singapore.",
+     "The date and cause of the reported fight are unclear.",
+     "This is separate from the Johor Bahru checkpoint assault that Malaysian police have confirmed they are investigating."
     ],
-    "u": "https://www.asiaone.com/singapore/man-collects-protection-fee-jalan-besar-salon-hammer",
-    "s": "AsiaOne"
-   },
-   {
-    "k": "house",
-    "h": "Police investigating alleged abuse of special-needs boy, 2, by domestic helper",
-    "w": "23 Dec, Singapore",
-    "b": [
-     "A police report has been lodged after the mother of a two-year-old boy with special needs reviewed CCTV footage from 28 October that she says shows a domestic helper pushing him over and pressing him against a wall.",
-     "The boy was hospitalised for about three days with multiple injuries; the family says earlier incidents between April and October included pinching and isolating the child.",
-     "Police confirmed a report has been lodged and investigations are ongoing; no charges have been reported."
-    ],
-    "u": "https://mothership.sg/2026/12/domestic-helper-allegedly-abuse-boy/",
-    "s": "Mothership"
+    "u": "https://www.stomp.sg/trending-now/man-left-bleeding-head-after-confronting-alleged-queue-cutters-jb-checkpoint-2-suspects-sought",
+    "s": "Stomp",
+    "unverified": true
    }
   ]
  },
  "quiet": {
-  "intl": "Quiet day for fresh international news - nothing new within the last 3 days.",
-  "reg": "Quiet day for fresh regional news - nothing new within the last 3 days.",
-  "sg": "Quiet day for fresh Singapore-specific news - nothing new within the last 3 days."
+  "intl": "No fresh international developments since this morning's briefing.",
+  "reg": "No fresh regional developments since this morning's briefing.",
+  "sg": "No fresh Singapore developments since this morning's briefing."
  },
  "focus": {
-  "k": "tape",
-  "h": "Poland detains GRU-directed arson cell paid in cryptocurrency",
-  "u": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots",
-  "s": "Al Jazeera",
-  "why": "It shows a European security service actively disrupting a Russian-directed sabotage cell that recruited local nationals and was paid via cryptocurrency — a template that could travel well beyond Europe.",
+  "k": "money",
+  "h": "Alleged scam-compound boss 'OK Brother' extradited from Japan to the US",
+  "u": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam",
+  "s": "US Department of Justice",
+  "why": "The case reaches an alleged organiser rather than a runner or mule, and it took police in Japan, Thailand and the US to get there.",
   "parts": [
    [
     "Internationally",
-    "Poland's arrests fit a wider pattern of Russian hybrid-warfare sabotage against states supporting Ukraine, following similar GRU-linked plots elsewhere in Europe this year. Directing a cell leader through an intermediary, and paying in cryptocurrency, suggests Russian intelligence is building layers of deniability and financial anonymity into these operations."
+    "Su was detained in Tokyo in October and flown to the US on 21 December. US prosecutors say his operation moved between three compounds in Myanmar. The case suggests alleged organisers living far from the compounds are now within reach of extradition requests."
    ],
    [
     "Regionally",
-    "No GRU sabotage cells have been reported in Southeast Asia, but the playbook overlaps with how regional scam syndicates and people-smuggling networks already operate: recruiting ordinary people through financial inducements and paying through crypto channels to avoid banking scrutiny. That overlap is one reason regional financial-intelligence units watch crypto flows regardless of the underlying motive."
+    "Shunda Park was seized by an ethnic armed group in November 2025, yet prosecutors say the group tried to return to Myanmar in early 2026 with Su's funding. Thai police stopped two co-defendants on the way from Cambodia. This suggests closing one site moves the business rather than ending it."
    ],
    [
     "In Singapore",
-    "Singapore's role as a financial and crypto hub makes it a plausible transit point for payments tied to foreign state-directed operations elsewhere, even with no direct incident reported here. It also underscores the stakes behind Singapore's own Foreign Interference Countermeasures Act framework, built partly around this kind of proxy-recruitment risk."
+    "None of the reports names a Singapore victim, company or account. A likely risk is indirect: residents are targeted by the same type of crypto investment scam, and local accounts and payment firms can be used to move the proceeds."
    ],
    [
     "The local policing angle",
-    "ISD's foreign-interference and counter-espionage pillars are the natural analogue to what Poland's ABW did here; FICA lets Singapore designate proxies and compel disclosure of foreign-linked influence activity. Frontline officers are more likely to encounter the financial trail than the sabotage itself — CAD and MAS already require payment institutions to screen for exactly the kind of anonymised, high-risk transfers seen in this case, as this week's S$1.32m MAS fine on six remittance firms shows. The prevention angle is public vigilance: being cautious of unsolicited job or 'investment' offers from unknown foreign contacts remains relevant well beyond scam syndicates."
+    "The Anti-Scam Command, Commercial Affairs Department and Cyber Command are the most relevant units, with the CDSA covering criminal proceeds and the Online Criminal Harms Act covering scam sites and accounts. Frontline officers are most likely to meet the victim, the mule or a returning job-scam worker. Some workers may be trafficking victims, so early questions about recruitment and travel matter. For the public, the advice is to distrust investment platforms introduced by online contacts and overseas jobs with unusually high pay."
    ]
   ],
   "think": [
-   "Assumes ABW's attribution to GRU is accurate; Poland has published an official statement rather than a court verdict, so the attribution is not yet tested in court.",
-   "No crypto wallet addresses or transaction amounts have been disclosed, so the financial trail described is inferred from reporting, not confirmed by prosecutors.",
-   "Watch for whether the Gdansk and Riga cases go to trial, and whether other European services report similar GRU-directed cells in the weeks ahead."
+   "The charges are allegations. Su has not been convicted, and OCCRP could not reach him or his lawyers for comment.",
+   "No loss figure has been published for this case, so its scale compared with other syndicates is unknown.",
+   "Watch for his next US court date and a decision on extraditing the two co-defendants held in Thailand."
   ]
  },
  "work": {
-  "k": "money",
-  "h": "MAS fines six payment firms S$1.32m for AML/CFT screening gaps",
-  "w": "23 Dec, Singapore",
-  "u": "https://www.mas.gov.sg/regulation/enforcement/enforcement-actions/2026/mas-imposes-composition-penalties-against-six-major-payment-institutions",
-  "s": "MAS",
-  "line": "MAS fined six Singapore-registered cross-border remittance firms a total of S$1.32 million on 23 December for failing to screen customers against money-laundering and terrorism-financing watchlists and for missing wire-transfer originator information.",
-  "why": "A direct MAS enforcement action citing money-laundering and terrorism-financing screening failures at Singapore-licensed remittance firms — both a Singapore nexus and an AML/CFT concern.",
-  "checks": [
-   "Fast and Safe Remittance Pte Ltd (fined S$430,000): OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS TFA list - no match; ACRA/UEN - confirmed licensed MPI, exact UEN not independently verified",
-   "Bez Impex Pte Ltd, trading as JC Global (fined S$350,000): OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS TFA list - no match; ACRA/UEN - active SG entity reported, UEN not independently verified",
-   "Atlantic Partners Asia (SG) Pte Ltd (fined S$190,000): OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS TFA list - no match; ACRA/UEN - several similarly-named SG entities found, exact UEN for this one not confirmed",
-   "ATT Remit Pte Ltd (fined S$140,000): OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS TFA list - no match; ACRA/UEN - UEN 200610168R reported, not independently verified against a primary ACRA extract",
-   "OFX Singapore Pte Ltd (fined S$120,000): OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS TFA list - no match; ACRA/UEN - confirmed operating SG entity, UEN not independently verified",
-   "Payoutt Frontier Pte Ltd (fined S$90,000): OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS TFA list - no match; ACRA/UEN - UEN 199602554W reported, not independently verified against a primary ACRA extract"
-  ],
-  "screened": true
+  "h": "Nothing qualifying today",
+  "none": "No new article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle since this morning's briefing. This morning's spotlight still stands."
  },
  "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.",
  "checks": [
   {
-   "name": "YYX Transport (bus operator)",
-   "re": "Singapore #1 - Police shoot bus driver dead after expressway chase",
-   "nexus": "Singapore Entity",
-   "sanctions": "Last verified 24 Dec 2026 across OFAC/UN/EU/UK-OFSI - not screened (no sanctions or financial allegation); unchanged since prior check",
-   "court": "Not applicable",
-   "reg": "UEN 201833657D per directory; ACRA not independently verified",
-   "media": "None found beyond original coverage"
-  },
-  {
-   "name": "NHG Health (National Healthcare Group)",
-   "re": "Singapore #2 - NHG Health breach exposes 1.1 million residents' data",
-   "nexus": "Singapore Entity",
-   "sanctions": "OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS - no match (web search)",
-   "court": "Not found in public court/regulatory record for this disclosure",
-   "reg": "Active SG entity per directory; UEN not independently verified",
-   "media": "Related but distinct Singapore healthcare-sector breaches (Fullerton Health, Agency for Integrated Care) found in Nov 2026 - different incidents, not conflated"
-  },
-  {
-   "name": "Fast and Safe Remittance Pte Ltd",
-   "re": "Singapore #3 - MAS fines six payment firms S$1.32m for AML/CFT lapses",
-   "nexus": "Singapore Entity",
-   "sanctions": "OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS TFA list - no match (web search)",
-   "court": "MAS composition penalty S$430,000 (23 Dec 2026)",
-   "reg": "Confirmed licensed MPI; UEN not independently verified",
-   "media": "None found beyond the MAS release"
-  },
-  {
-   "name": "Bez Impex Pte Ltd (JC Global)",
-   "re": "Singapore #3 - MAS fines six payment firms S$1.32m for AML/CFT lapses",
-   "nexus": "Singapore Entity",
-   "sanctions": "OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS TFA list - no match (web search)",
-   "court": "MAS composition penalty S$350,000 (23 Dec 2026)",
-   "reg": "Active SG entity reported; UEN not independently verified",
-   "media": "None found beyond the MAS release"
-  },
-  {
-   "name": "Atlantic Partners Asia (SG) Pte Ltd",
-   "re": "Singapore #3 - MAS fines six payment firms S$1.32m for AML/CFT lapses",
-   "nexus": "Singapore Entity",
-   "sanctions": "OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS TFA list - no match (web search)",
-   "court": "MAS composition penalty S$190,000 (23 Dec 2026)",
-   "reg": "Several similarly-named SG entities found; exact UEN not confirmed",
-   "media": "None found beyond the MAS release"
-  },
-  {
-   "name": "ATT Remit Pte Ltd",
-   "re": "Singapore #3 - MAS fines six payment firms S$1.32m for AML/CFT lapses",
-   "nexus": "Singapore Entity",
-   "sanctions": "OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS TFA list - no match (web search)",
-   "court": "MAS composition penalty S$140,000 (23 Dec 2026)",
-   "reg": "UEN 200610168R reported; not independently verified vs primary ACRA",
-   "media": "None found beyond the MAS release"
-  },
-  {
-   "name": "OFX Singapore Pte Ltd",
-   "re": "Singapore #3 - MAS fines six payment firms S$1.32m for AML/CFT lapses",
-   "nexus": "Singapore Entity",
-   "sanctions": "OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS TFA list - no match (web search)",
-   "court": "MAS composition penalty S$120,000 (23 Dec 2026)",
-   "reg": "Confirmed operating SG entity; UEN not independently verified",
-   "media": "Distinct from a separate 2025 MAS enforcement action against five other MPIs"
-  },
-  {
-   "name": "Payoutt Frontier Pte Ltd",
-   "re": "Singapore #3 - MAS fines six payment firms S$1.32m for AML/CFT lapses",
-   "nexus": "Singapore Entity",
-   "sanctions": "OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS TFA list - no match (web search)",
-   "court": "MAS composition penalty S$90,000 (23 Dec 2026), sole breach: missing wire-transfer originator information",
-   "reg": "UEN 199602554W reported; not independently verified vs primary ACRA",
-   "media": "None found beyond the MAS release"
-  },
-  {
-   "name": "Daniel Yun",
-   "re": "Singapore #4 - Film producer charged over red-light crash",
-   "nexus": "Singapore Individual",
-   "sanctions": "OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS - no match",
-   "court": "Charged with causing hurt by dangerous driving; hearing Jan 2027",
-   "reg": "Not applicable (individual)",
-   "media": "None found beyond original report"
-  },
-  {
-   "name": "Muhamad Hafiz Bin Jamil",
-   "re": "Singapore #5 - Malaysian man charged over etomidate vape pods at Woodlands",
-   "nexus": "Passed through Singapore (Woodlands Checkpoint)",
-   "sanctions": "OFAC - no match; UN - no match; EU - no match; UK OFSI - no match",
-   "court": "Charged 17 Dec 2026; hearing 4 Feb 2027",
-   "reg": "Not applicable (individual)",
-   "media": "A separate, unrelated 5 Dec Woodlands Checkpoint case found - distinct, not conflated"
-  },
-  {
-   "name": "David Vijaysurya Vincent Mohindas",
-   "re": "Singapore #6 - Man jailed over Jalan Besar salon 'protection fee' threats",
-   "nexus": "Singapore Individual",
-   "sanctions": "OFAC - no match; UN - no match; EU - no match; UK OFSI - no match; MAS - no match",
-   "court": "Jailed 9 months 4 weeks, 22 Dec 2026",
-   "reg": "Not applicable (individual)",
-   "media": "None found beyond original report"
-  },
-  {
-   "name": "Nithiphong (surname not published)",
-   "re": "Regional #2 - Thailand charges recruiter sending Thais to fight for Russia",
+   "name": "Su Yuanmiao (also Su Yuanfeng, 'OK Brother')",
+   "re": "International — Alleged scam-compound boss extradited to the US",
    "nexus": "No Singapore nexus found",
-   "sanctions": "OFAC - no match; UN - no match; EU - no match; UK OFSI - no match",
-   "court": "Charged 22 Dec 2026, Thailand",
+   "sanctions": "OFAC, UN, EU, UK OFSI - no listing surfaced (combined name search); MAS - not applicable; Interpol - not checked",
+   "court": "US District Court, District of Columbia; superseding indictment unsealed 22 Dec 2026 (release reference 26cr291)",
    "reg": "Not applicable (individual)",
-   "media": "Broader Thai Department of Employment crackdown coverage found on the same wave of recruitment cases"
+   "media": "OCCRP (23 Dec): detained in Tokyo on 6 Oct; Japanese police say he holds Turkish and Vanuatu citizenship. The Irrawaddy (23 Dec) also covered the case"
   },
   {
-   "name": "Ishfah Abidal Azis ('Gus Alex'), Ismail Adham, Asrul Azis Taba",
-   "re": "Regional #3 - Three jailed in Indonesia's Hajj-quota corruption case",
+   "name": "Huang Xingshan (also Huang Xing Saan, 'Ah Zhe')",
+   "re": "International — Alleged scam-compound boss extradited to the US",
    "nexus": "No Singapore nexus found",
-   "sanctions": "OFAC - no match; UN - no match; EU - no match; UK OFSI - no match (all three)",
-   "court": "Sentenced 22 Dec 2026, Jakarta Corruption Court (6/3/2 years respectively)",
-   "reg": "Maktour and PT Raudah Eksati Utama named; not independently verified via OpenCorporates",
-   "media": "Extensive Indonesian media confirmation (CNN Indonesia, Antara, IDN Times and others)"
+   "sanctions": "OFAC, UN, EU, UK OFSI - no listing surfaced (combined name search); MAS - not applicable; Interpol - not checked",
+   "court": "Charged by US complaint, January 2026; under arrest in Thailand",
+   "reg": "Not applicable (individual)",
+   "media": "The Nation Thailand (25 Dec): held on immigration charges"
   },
   {
-   "name": "Pepijn van der Stap",
-   "re": "International #2 - Dutch prosecutors say ShinyHunters suspect ordered murders-for-hire",
+   "name": "Jiang Wen Jie (also Jiang Nan)",
+   "re": "International — Alleged scam-compound boss extradited to the US",
    "nexus": "No Singapore nexus found",
-   "sanctions": "OFAC - no match (checked directly via OFAC sanctions-search); UN - no match; EU - no match; UK OFSI - no match",
-   "court": "Dutch proceeding; arrested ~28 Sep 2026, murder-for-hire allegation reported 22 Dec 2026",
+   "sanctions": "OFAC, UN, EU, UK OFSI - no listing surfaced (combined name search); MAS - not applicable; Interpol - not checked",
+   "court": "Charged by US complaint, January 2026; under arrest in Thailand",
    "reg": "Not applicable (individual)",
-   "media": "Broad international tech-press corroboration (The Hacker News, BleepingComputer, NOS, Krebs on Security)"
-  },
-  {
-   "name": "Adel Zohair El Mainy",
-   "re": "International #2 - named as an alleged intended target in the van der Stap murder-for-hire allegation",
-   "nexus": "No Singapore nexus found",
-   "sanctions": "Last verified 22 Dec 2026 across OFAC/UN/EU/UK-OFSI/Interpol - no match; unchanged since prior check",
-   "court": "In French custody since June 2025; to be tried in France over BreachForums/ShinyHunters",
-   "reg": "Not applicable (individual)",
-   "media": "Now also named as an alleged intended murder target - see item above"
-  },
-  {
-   "name": "Milos Vucevic",
-   "re": "International #3 - Former Serbian PM's detention extended",
-   "nexus": "No Singapore nexus found",
-   "sanctions": "Last verified 21 Dec 2026 across OFAC/UN/EU/UK-OFSI - no match surfaced (web search); unchanged since prior check",
-   "court": "30-day pre-trial detention extension ordered 22 Dec 2026, Novi Sad corruption probe",
-   "reg": "Not applicable (individual)",
-   "media": "Al Jazeera analysis on wider implications (22 Dec)"
+   "media": "The Nation Thailand (25 Dec): held on immigration charges"
   }
  ]
 }
