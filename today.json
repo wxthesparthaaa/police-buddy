@@ -1,239 +1,112 @@
 {
- "date": "2026-12-25",
- "date_label": "Friday, 25 December 2026",
- "edition": "Evening update",
+ "date": "2026-12-26",
+ "date_label": "Saturday, 26 December 2026",
+ "edition": "Morning briefing",
  "sections": {
   "intl": [
    {
-    "k": "money",
-    "h": "Alleged Myanmar scam-compound boss 'OK Brother' extradited from Japan to the US",
-    "w": "21-22 Dec, Washington",
-    "b": [
-     "Su Yuanmiao, 37, from Fujian, China, arrived in the US late on 21 December. A superseding indictment unsealed in Washington charges wire fraud and conspiracy to commit wire fraud and money laundering.",
-     "US prosecutors allege he ran crypto investment scams from the KK Park, Baoli Park and Shunda Park compounds, where workers were held against their will and threatened with violence.",
-     "Co-defendants Huang Xingshan, 45, and Jiang Wen Jie, 27, are under arrest in Thailand. No extradition timetable has been announced for them."
-    ],
-    "u": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam",
-    "s": "US Department of Justice"
-   },
-   {
     "k": "lock",
-    "h": "Ukrainian suspected of key role in Clop ransomware group extradited to South Korea",
-    "w": "25 Dec, Seoul",
+    "h": "Bangladesh's central bank probes bank-wide cyberattacks; says funds stayed in system",
+    "w": "22-23 Dec, Dhaka",
     "b": [
-     "South Korean police said the unnamed suspect was handed over from Georgia on Friday. He had been detained there since March.",
-     "Clop allegedly hit four South Korean universities and companies in 2019, encrypting 720 key systems and demanding 65 bitcoins, worth about US$3.2 million at current prices.",
-     "Police will investigate alleged laundering of criminal proceeds and possible accomplices. No verdict or trial date has been reported."
+     "Bangladesh Bank opened a probe after cyberattacks hit roughly a dozen banks, one NBFI and mobile financial service Nagad between 20 and 22 December 2026.",
+     "The central bank said funds moved in the attacks remained within the banking system and were not lost to outside accounts, and sent inspection teams to affected banks.",
+     "Sonali Bank and Islami Bank among others briefly curtailed online and card services as a precaution; no arrests or suspects have been announced."
     ],
-    "u": "https://www.koreaherald.com/article/10980382",
-    "s": "Korea Herald (Yonhap)"
-   },
-   {
-    "k": "tape",
-    "h": "Russia's FSB says it foiled bomb plot against senior officer in Moscow, five held",
-    "w": "25 Dec, Moscow",
-    "b": [
-     "The FSB said it detained five Russian citizens: two alleged agents born in 1994 and 1997, and three alleged accomplices born in 2008 and 2009.",
-     "The agency blamed Ukraine's security service, the SBU, and said it seized a device holding 6kg of explosives. The case covers terrorism preparation and explosives offences.",
-     "The account comes from the FSB alone and has not been independently verified. No suspects were named."
-    ],
-    "u": "https://tass.com/society/2241133",
-    "s": "TASS (Russian state media)"
-   }
-  ],
-  "reg": [
-   {
-    "k": "house",
-    "h": "Update: Thailand expects more arrests in Krabi trafficking case, to tighten Andaman coast",
-    "w": "25 Dec, Krabi, Thailand",
-    "b": [
-     "Deputy Interior Minister Worasit Liangprasit said investigators have evidence linking more people to the network, and more arrest warrants are expected.",
-     "More than 190 of the 240 people found have been identified as Bangladeshi. The Bangladeshi ambassador has visited to help with screening.",
-     "Confirmed victims are to be returned home. Those who entered illegally or worked for the network face legal action, and coastal surveillance will be stepped up."
-    ],
-    "u": "https://www.khaosodenglish.com/politics/2026/12/25/more-arrests-expected-in-human-trafficking-case-as-thailand-moves-to-tighten-andaman-coastal-security/",
-    "s": "Khaosod English"
-   },
-   {
-    "k": "gate",
-    "h": "Malaysian police seize RM4.78m in cigarettes at suspected Selangor export hub",
-    "w": "25 Dec, Subang Jaya, Malaysia",
-    "b": [
-     "Police raided a house in Putra Heights and seized 572,400 cigarettes in 2,862 cartons, valued at RM4,785,264. The raid date was not given.",
-     "A local man, 27, believed to be a transporter, was arrested. The case is being investigated under Section 135(1)(d) of the Customs Act 1967.",
-     "Police said the house was used for about seven months to collect and sort cigarettes for overseas markets."
-    ],
-    "u": "https://www.malaymail.com/news/malaysia/2026/12/25/police-uncover-suspected-cigarette-distribution-hub-in-selangor-home-seize-rm478m-in-goods/248403",
-    "s": "Malay Mail (Bernama)"
-   },
-   {
-    "k": "tape",
-    "h": "Two sought after man is beaten over queue-cutting at Johor Bahru checkpoint",
-    "w": "24 Dec, Johor Bahru, Malaysia",
-    "b": [
-     "A Malaysian man suffered a head injury at the Sultan Iskandar Building after confronting two men over pushing and queue-cutting while boarding a bus.",
-     "JB South deputy police chief Supt Wong Sin Jie said the victim was believed to have been struck with an object resembling a mobile phone.",
-     "The case is being investigated under Section 324 of the Penal Code. Both suspects are at large and police have appealed for information."
-    ],
-    "u": "https://www.stomp.sg/trending-now/man-left-bleeding-head-after-confronting-alleged-queue-cutters-jb-checkpoint-2-suspects-sought",
-    "s": "Stomp"
-   },
-   {
-    "k": "gate",
-    "h": "Pistol and ammunition found in BMW at Malaysia-Thailand border, two men held",
-    "w": "18 Dec, disclosed 24 Dec, Kedah, Malaysia",
-    "b": [
-     "Two Malaysian men, one in his 40s and one in his 50s, were detained at the Bukit Kayu Hitam checkpoint complex on returning from Thailand.",
-     "Police found a CZ 2075 RAMI pistol and four 9mm rounds behind the driver's seat. Neither man admitted owning the weapon.",
-     "The case is being investigated under the Firearms (Increased Penalties) Act 1971 and the Arms Act 1960."
-    ],
-    "u": "https://www.malaymail.com/news/malaysia/2026/12/24/two-men-held-after-pistol-and-ammunition-found-in-bmw-x5-crossing-into-malaysia-from-thailand/248343",
-    "s": "Malay Mail"
-   },
-   {
-    "k": "pills",
-    "h": "Malaysian among two arrested over cannabis sales at Koh Phangan hostel",
-    "w": "24 Dec, Koh Phangan, Thailand",
-    "b": [
-     "Thai immigration police seized 223 pre-rolled cannabis joints and a 20kg nitrous oxide cylinder at a hostel with about 100 foreign guests.",
-     "A Malaysian man, 37, is accused of working without a permit. The Thai manager is accused of selling cannabis and nitrous oxide without licences.",
-     "The operating company and its two directors face complaints over an unlicensed hotel. Police are also checking for nominee shareholders."
-    ],
-    "u": "https://www.nationthailand.com/news/general/40075031",
-    "s": "The Nation Thailand"
+    "u": "https://www.dhakatribune.com/business/banks/428274/bb-12-banks-1-nbfi-nagad-affected-by",
+    "s": "Dhaka Tribune"
    },
    {
     "k": "badge",
-    "h": "Quezon City police arrest man, 40, over gun threat on Christmas morning",
-    "w": "25 Dec, Quezon City, Philippines",
+    "h": "Israel's Shin Bet probes suspected Iranian role in fake calls inciting protests at MK's home",
+    "w": "24 Dec, Israel",
     "b": [
-     "Officers responded shortly after midnight to a call that someone was pointing a gun at another person in Barangay Greater Fairview.",
-     "The suspect, identified only by the alias 'Ren', came out of his home holding a firearm and could not show a valid licence, police said.",
-     "He faces complaints of grave threats and illegal possession of a firearm."
+     "Israel's Shin Bet security agency said it is investigating suspected Iranian involvement in fabricated phone calls that sought to incite protesters outside a Knesset member's home.",
+     "The agency said Tehran continues covert efforts to stoke unrest and violence amid ongoing domestic protests in Israel.",
+     "No individuals have been named or charged; the matter is being handled as a counter-espionage and foreign-interference investigation rather than a conventional prosecution so far."
     ],
-    "u": "https://newsinfo.inquirer.net/2363413/man-nabbed-in-qc-for-alleged-grave-threats-on-christmas-day",
-    "s": "Inquirer.net"
+    "u": "https://www.jpost.com/israel-news/article-919333",
+    "s": "The Jerusalem Post"
    }
   ],
+  "reg": [],
   "sg": [
    {
-    "k": "badge",
-    "h": "Man, 25, arrested for carrying cleaver in public near Pioneer MRT station",
-    "w": "24 Dec, Jurong West",
+    "k": "tape",
+    "h": "Update: Police detail timeline of expressway bus shooting, say no collisions in first 1.5 hours",
+    "w": "24 Dec, Singapore",
     "b": [
-     "Police were called to Block 651 Jurong West Street 61 at about 5.45pm on Christmas Eve and arrested the man.",
-     "The alleged offence is carrying an offensive weapon in a public place, under the Corrosive and Explosive Substances and Offensive Weapons Act.",
-     "The cleaver was seized as a case exhibit. No injuries were reported and investigations are ongoing."
+     "In an update to the 23 December expressway bus incident, police said they were alerted to a dangerously driven vehicle at 6:52pm and located it by 7:08pm.",
+     "Officers spent about 1.5 hours trying to get the driver to stop and set up a rolling safety buffer; police said no collisions or injuries occurred in this period.",
+     "The driver began colliding with vehicles at 8:46pm; Special Operations Command officers brought the situation under control within 30 minutes and shot the driver, calling it a calibrated and proportionate use of force."
     ],
-    "u": "https://www.asiaone.com/singapore/man-cleaver-police-arrest-pioneer-jurong-west",
-    "s": "AsiaOne"
+    "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261224_police_statement_on_sequence_of_events_related_to_shooting_incident_involving_a_male_bus_driver",
+    "s": "Singapore Police Force"
    },
    {
     "k": "road",
-    "h": "Motorcyclist, 44, dies after accident with tipper truck in Tampines",
-    "w": "23 Dec, Tampines Avenue 10",
+    "h": "LTA and police seize 174 deregistered vehicles in month-long islandwide enforcement push",
+    "w": "23 Dec, Singapore",
     "b": [
-     "The accident happened at about 4pm on Tampines Avenue 10, towards Bartley Road East. The rider was pronounced dead at the scene.",
-     "SCDF put out a fire involving the motorcycle. Police investigations are ongoing.",
-     "Police data show deaths of motorcyclists and pillion riders fell from 43 to 28 in the first half of 2026."
+     "A joint LTA-SPF-ICA operation from 11 November to 11 December 2026 impounded 174 undisposed deregistered vehicles for further investigation.",
+     "Year-to-date to 11 December, LTA separately impounded 6,391 undisposed deregistered vehicles and probed 223 cases of illegal use; first-time offenders face up to $20,000 and/or 2 years' jail, doubled for repeat offenders.",
+     "From 1 December 2026, anyone who knowingly or recklessly sells or supplies a deregistered vehicle for illegal keeping or use faces the same penalties; non-disposal after conviction draws a daily fine of up to $500."
     ],
-    "u": "https://www.asiaone.com/singapore/motorcyclist-44-dies-accident-tipper-truck-tampines",
-    "s": "AsiaOne"
+    "u": "https://www.police.gov.sg/media-hub/news/2026/12/20261223_lta_and_spf_step_up_enforcement_against_the_illegal_keeping_and_use_of_deregistered_vehicles",
+    "s": "Singapore Police Force"
    },
    {
-    "k": "gate",
-    "h": "ICA reports heavy Christmas morning traffic leaving through Woodlands Checkpoint",
-    "w": "25 Dec, Woodlands Checkpoint",
+    "k": "search",
+    "h": "Police appeal for information on missing woman, 24, last seen in Woodlands on 20 December",
+    "w": "25 Dec, Singapore",
     "b": [
-     "ICA issued an advisory at 7.20am on Christmas Day, citing a tailback from Malaysia.",
-     "Heavy traffic is expected at the Woodlands and Tuas checkpoints from 24 December to 4 January.",
-     "More than 3.8 million travellers crossed the land checkpoints from 20 to 26 November, with a one-day peak of over 574,000."
+     "Police are appealing for information on Nur Bahiirah Binte Mohammad Azwan, 24, last seen around 3am on 20 December near Block 185A Woodlands Street 13, close to Marsiling Park and Marsiling MRT station.",
+     "She was reported missing on 20 December; police made the public appeal on 25 December.",
+     "Anyone with information is asked to call the police hotline at 1800-255-0000 or submit it online at police.gov.sg/i-witness; information will be kept confidential."
     ],
-    "u": "https://www.asiaone.com/singapore/woodlands-checkpoint-heavy-departure-traffic-christmas",
+    "u": "https://www.asiaone.com/singapore/police-missing-person-woodlands-nur-bahiirah-mohammad-azwan",
     "s": "AsiaOne"
-   },
-   {
-    "k": "road",
-    "h": "Motorcyclists reportedly filmed fighting in queue to enter Singapore",
-    "w": "Date unclear, Johor Bahru",
-    "b": [
-     "According to a Stomp report, a video shows two motorcyclists fighting while queuing to enter Singapore.",
-     "The date and cause of the reported fight are unclear.",
-     "This is separate from the Johor Bahru checkpoint assault that Malaysian police have confirmed they are investigating."
-    ],
-    "u": "https://www.stomp.sg/trending-now/man-left-bleeding-head-after-confronting-alleged-queue-cutters-jb-checkpoint-2-suspects-sought",
-    "s": "Stomp",
-    "unverified": true
    }
   ]
  },
  "quiet": {
-  "intl": "No fresh international developments since this morning's briefing.",
-  "reg": "No fresh regional developments since this morning's briefing.",
-  "sg": "No fresh Singapore developments since this morning's briefing."
+  "intl": "",
+  "reg": "Quiet day for fresh Regional news — nothing new within the last 3 days beyond stories already covered in recent editions.",
+  "sg": ""
  },
  "focus": {
-  "k": "money",
-  "h": "Alleged scam-compound boss 'OK Brother' extradited from Japan to the US",
-  "u": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-extradition-chinese-scam-boss-who-ran-notorious-scam",
-  "s": "US Department of Justice",
-  "why": "The case reaches an alleged organiser rather than a runner or mule, and it took police in Japan, Thailand and the US to get there.",
+  "k": "lock",
+  "h": "Bangladesh's central bank probes bank-wide cyberattacks; says funds stayed in system",
+  "u": "https://www.dhakatribune.com/business/banks/428274/bb-12-banks-1-nbfi-nagad-affected-by",
+  "s": "Dhaka Tribune",
+  "why": "It is a cross-border cyber-financial-crime story touching correspondent banking, AML screening and remittance corridors that connect directly to Singapore's own banking and payments sector.",
   "parts": [
    [
     "Internationally",
-    "Su was detained in Tokyo in October and flown to the US on 21 December. US prosecutors say his operation moved between three compounds in Myanmar. The case suggests alleged organisers living far from the compounds are now within reach of extradition requests."
+    "Automated, possibly AI-assisted attacks on national banking infrastructure are a growing global pattern, echoing the 2016 Bangladesh Bank SWIFT heist. Central banks worldwide are under pressure to harden cyber-resilience around payment-messaging systems, and this episode will likely feed into FATF and bilateral regulatory discussions on bank cyber-risk."
    ],
    [
     "Regionally",
-    "Shunda Park was seized by an ethnic armed group in November 2025, yet prosecutors say the group tried to return to Myanmar in early 2026 with Su's funding. Thai police stopped two co-defendants on the way from Cambodia. This suggests closing one site moves the business rather than ending it."
+    "Bangladesh's banking sector is tightly linked to Southeast Asian remittance and correspondent-banking corridors that carry large volumes of migrant-worker remittances. A successful or near-miss heist raises contagion and confidence risks for partner banks across the region, and may prompt closer regional information-sharing on cyber-enabled fraud."
    ],
    [
     "In Singapore",
-    "None of the reports names a Singapore victim, company or account. A likely risk is indirect: residents are targeted by the same type of crypto investment scam, and local accounts and payment firms can be used to move the proceeds."
+    "Singapore is a major remittance and correspondent-banking hub for Bangladeshi workers, and several Singapore-licensed payment institutions were fined just this week for AML/CFT screening gaps. No Singapore nexus has been confirmed in this specific incident, but banks here with Bangladesh exposure would be expected to watch for anomalous cross-border fund flows."
    ],
    [
     "The local policing angle",
-    "The Anti-Scam Command, Commercial Affairs Department and Cyber Command are the most relevant units, with the CDSA covering criminal proceeds and the Online Criminal Harms Act covering scam sites and accounts. Frontline officers are most likely to meet the victim, the mule or a returning job-scam worker. Some workers may be trafficking victims, so early questions about recruitment and travel matter. For the public, the advice is to distrust investment platforms introduced by online contacts and overseas jobs with unusually high pay."
+    "If funds were ever routed through a Singapore account, SPF's Commercial Affairs Department and Cyber Command would coordinate with MAS and foreign counterparts; the Corruption, Drug Trafficking and Other Serious Crimes Act (CDSA) covers proceeds of foreign predicate offences such as this. Banks' AML/CFT transaction-screening controls — the same controls MAS fined six payment institutions over on 23 December — are directly relevant to catching any spillover, and the public-advisory angle is for customers to monitor accounts for unauthorised activity."
    ]
   ],
   "think": [
-   "The charges are allegations. Su has not been convicted, and OCCRP could not reach him or his lawyers for comment.",
-   "No loss figure has been published for this case, so its scale compared with other syndicates is unknown.",
-   "Watch for his next US court date and a decision on extraditing the two co-defendants held in Thailand."
+   "The attack vector is still unconfirmed — one outlet describes it as AI-driven, but Bangladesh Bank itself has not published technical attribution.",
+   "Bangladesh Bank's own statement that funds remained inside the banking system suggests this may be a largely contained intrusion rather than a successful heist, unlike 2016.",
+   "Watch for Bangladesh Bank/BFIU's formal findings and whether any affected funds are traced through regional correspondent banks, including any in Singapore."
   ]
  },
  "work": {
   "h": "Nothing qualifying today",
-  "none": "No new article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle since this morning's briefing. This morning's spotlight still stands."
+  "none": "No article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle was found in the last 14 days that has not already been spotlighted without a new material development since."
  },
- "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.",
- "checks": [
-  {
-   "name": "Su Yuanmiao (also Su Yuanfeng, 'OK Brother')",
-   "re": "International — Alleged scam-compound boss extradited to the US",
-   "nexus": "No Singapore nexus found",
-   "sanctions": "OFAC, UN, EU, UK OFSI - no listing surfaced (combined name search); MAS - not applicable; Interpol - not checked",
-   "court": "US District Court, District of Columbia; superseding indictment unsealed 22 Dec 2026 (release reference 26cr291)",
-   "reg": "Not applicable (individual)",
-   "media": "OCCRP (23 Dec): detained in Tokyo on 6 Oct; Japanese police say he holds Turkish and Vanuatu citizenship. The Irrawaddy (23 Dec) also covered the case"
-  },
-  {
-   "name": "Huang Xingshan (also Huang Xing Saan, 'Ah Zhe')",
-   "re": "International — Alleged scam-compound boss extradited to the US",
-   "nexus": "No Singapore nexus found",
-   "sanctions": "OFAC, UN, EU, UK OFSI - no listing surfaced (combined name search); MAS - not applicable; Interpol - not checked",
-   "court": "Charged by US complaint, January 2026; under arrest in Thailand",
-   "reg": "Not applicable (individual)",
-   "media": "The Nation Thailand (25 Dec): held on immigration charges"
-  },
-  {
-   "name": "Jiang Wen Jie (also Jiang Nan)",
-   "re": "International — Alleged scam-compound boss extradited to the US",
-   "nexus": "No Singapore nexus found",
-   "sanctions": "OFAC, UN, EU, UK OFSI - no listing surfaced (combined name search); MAS - not applicable; Interpol - not checked",
-   "court": "Charged by US complaint, January 2026; under arrest in Thailand",
-   "reg": "Not applicable (individual)",
-   "media": "The Nation Thailand (25 Dec): held on immigration charges"
-  }
- ]
+ "checks": []
 }
