@@ -1,268 +1,113 @@
 {
- "date": "2026-12-26",
- "date_label": "Saturday, 26 December 2026",
- "edition": "Evening update",
+ "date": "2026-12-27",
+ "date_label": "Sunday, 27 December 2026",
+ "edition": "Morning briefing",
  "sections": {
   "intl": [
    {
-    "k": "tape",
-    "h": "Bangladesh: Awami League lockdown turns violent in Bhanga, border guard vehicles torched",
-    "w": "26 Dec, Faridpur",
+    "k": "silo",
+    "h": "Sixth bomb-making death in a month among banned Chhatra League activists, Bangladesh",
+    "w": "26 Dec, Madaripur",
     "b": [
-     "Activists of the Awami League, whose activities are banned, blocked the Bhanga intersection on the Dhaka-Bhanga Expressway and clashed with joint forces; three Border Guard Bangladesh (BGB) vehicles were burned.",
-     "BGB said at least four of its members were hurt and that tear gas and rubber bullets were used. Reports differ on gunshot injuries, from one man to two.",
-     "Toll booths, a police box and BNP offices were also attacked. BGB later said the situation had returned to normal. No arrests were given in the reports reviewed."
+     "A member of the banned Chhatra League youth group died in a hand-bomb blast while allegedly making explosives in Kalkini, Madaripur, on 26 Dec; another man was injured.",
+     "It is the sixth death linked to bomb-making or handling among banned Awami League-aligned activists in the past month (25 Nov-26 Dec), spanning four districts, per a review by independent outlet The Dissent.",
+     "Chhatra League and Awami League activity has been outlawed since the 2024 uprising; recurring explosives incidents in the underground movement are a live counter-terrorism concern for Bangladeshi authorities."
     ],
-    "u": "https://www.tbsnews.net/bangladesh/crime/faridpur-violence-4-bgb-members-injured-attack-al-activists-bhanga-1643356",
-    "s": "The Business Standard"
+    "u": "https://dailywaadaa.com/crime/2026/12/26/one-more-chhatra-league-activists-killed-while-making-bomb-in-madaripur",
+    "s": "Daily Waadaa"
    },
    {
-    "k": "lock",
-    "h": "Coinbase confirms theft of corporate funds through deposit-processing bug",
-    "w": "25 Dec, United States",
+    "k": "badge",
+    "h": "Bangladesh to monitor families and mobile-money transfers of jailed Sundarbans forest robbers",
+    "w": "26 Dec, Dhaka / Sundarbans",
     "b": [
-     "Crypto exchange Coinbase said attackers exploited a bug in its deposit processing to take company cash. It called the loss 'a small amount' and gave no figure.",
-     "Blockchain trackers put it far higher: MLM Onchain at about US$80 million, Lookonchain at about US$85.6 million. Coinbase has not confirmed either estimate.",
-     "Chief security officer Jeff Lunglhofer said the bug is patched. Coinbase says customer funds were not affected and it is pursuing those responsible. No suspect has been named."
+     "State Minister Sheikh Faridul Islam said families of convicted Sundarbans forest robbers will be placed under surveillance, with Nagad and bKash mobile-money transactions also monitored.",
+     "Authorities are reviewing bail laws after 110 of 129 arrested robbers were granted bail, according to the report.",
+     "The move follows repeated raids on armed gangs preying on fishermen and honey-collectors in the Sundarbans mangrove forest along the Bangladesh-India border."
     ],
-    "u": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-    "s": "The Hacker News"
-   },
-   {
-    "k": "lock",
-    "h": "Italian payments group Nexi says breach exposed card data from about 42,000 transactions",
-    "w": "25-26 Dec, Italy",
-    "b": [
-     "Nexi said it detected unauthorised access on 10 December 2026. A follow-up on 25 December put the exposed card data at about 42,000 transactions.",
-     "A small number of cases included CVV security codes, and fewer still included contact details.",
-     "The company has notified payment schemes, affected customers and Italy's data protection authority, and says it has stepped up anti-fraud monitoring."
-    ],
-    "u": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-    "s": "The Hacker News"
-   },
-   {
-    "k": "lock",
-    "h": "Researchers tie rewritten BLINDINGCAN backdoor to North Korea-linked Lazarus Group",
-    "w": "25 Dec, Japan and Philippines",
-    "b": [
-     "Gen Digital researcher Alexandru-Cristian Bardaș attributed a rewritten version of the BLINDINGCAN backdoor to the Lazarus Group.",
-     "It was found on one machine in Japan in November and a second in mid-December. The earliest sighting was on a machine in the Philippines on 2 September 2026.",
-     "The toolset can decrypt passwords and cookies saved in the Chrome and Edge browsers. The attribution is the company's; no arrests or charges were reported."
-    ],
-    "u": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-    "s": "The Hacker News"
+    "u": "https://dailywaadaa.com/bangladesh/2026/12/26/families-of-sundarbans-forest-robbers-to-come-under-surveillance-state-minister",
+    "s": "Daily Waadaa"
    }
   ],
   "reg": [
    {
-    "k": "money",
-    "h": "China, Myanmar and Thailand arrest 478 in new crackdown on Myawaddy scam compounds",
-    "w": "Announced 25 Dec, Myawaddy",
+    "k": "badge",
+    "h": "Cambodia reports 1,018 scam sites raided, 32,650 suspects arrested in renewed crackdown",
+    "w": "24 Dec, Phnom Penh",
     "b": [
-     "China's Ministry of Public Security said police from the three countries arrested 478 telecom fraud suspects in Myanmar's Myawaddy region, near the Thai border.",
-     "The ministry said hundreds of buildings have been demolished since early 2025, but that fraud there has shown signs of resurgence in recent months.",
-     "The operation came under the International Alliance Combating Telecom and Cyber Fraud, set up in September with 46 founding members. No breakdown by nationality was given."
+     "Cambodian authorities said raids on 1,018 suspected online scam operations nationwide led to 32,650 arrests, in the latest phase of the country's crackdown on its scam-compound industry.",
+     "The claimed scale follows earlier government statements that scam compounds had been dismantled, which independent researchers have previously met with scepticism as syndicates relocate rather than disband.",
+     "Scam operations run from such compounds have repeatedly targeted Singapore residents; MHA and SPF's Anti-Scam Command continue to track the syndicates' displacement across the region."
     ],
-    "u": "https://www.malaymail.com/news/world/2026/12/26/china-myanmar-and-thailand-arrest-478-suspects-in-fresh-crackdown-on-myawaddy-scam-compounds/248511",
-    "s": "Malay Mail (Xinhua/Bernama)"
-   },
-   {
-    "k": "pills",
-    "h": "Two Malaysian policemen held over 1kg syabu seizure in Petaling Jaya",
-    "w": "24 Dec, Kuala Lumpur",
-    "b": [
-     "Two policemen are under remand after 1kg of syabu (methamphetamine) was found in raids in Petaling Jaya last week.",
-     "The first suspect, 29, told investigators a colleague had paid him to deliver the drugs, according to Bukit Aman narcotics director Datuk Hussein Omar Khan.",
-     "The second suspect is that colleague. Neither has been named, and no charges have been reported."
-    ],
-    "u": "https://www.malaymail.com/news/malaysia/2026/12/24/two-cops-arrested-over-1kg-syabu-seizure-in-pj-one-claims-colleague-paid-him-to-deliver-drugs/248270",
-    "s": "Malay Mail"
-   },
-   {
-    "k": "tape",
-    "h": "Son, 32, remanded in Kelantan murder probe after mother's body found in Tumpat river",
-    "w": "25 Dec, Kelantan",
-    "b": [
-     "A 32-year-old man was remanded for seven days from 25 December to assist a murder investigation under Section 302 of Malaysia's Penal Code.",
-     "His mother, 51, a school canteen cook, was found in Sungai Teluk Renjuna, Tumpat, with a cement-filled bucket tied to her body.",
-     "Three people, including the son, were arrested on 24 December. No one has been charged."
-    ],
-    "u": "https://www.malaymail.com/news/malaysia/2026/12/25/son-remanded-after-mothers-body-found-with-cement-filled-bucket-tied-to-it-in-tumpat/248448",
-    "s": "Malay Mail"
-   },
-   {
-    "k": "money",
-    "h": "Johor retiree, 67, loses RM494,000 to caller posing as police officer",
-    "w": "25 Dec, Batu Pahat",
-    "b": [
-     "A 67-year-old retiree lost RM493,996.24 after a caller posing as a police officer on 9 December said he was tied to a money laundering case.",
-     "He was told to give up an ATM card and move money for a supposed National Audit Department probe. Cash was handed over and deposits made between 14 and 17 December.",
-     "Batu Pahat police are investigating under Section 420 of the Penal Code (cheating). No arrests have been reported."
-    ],
-    "u": "https://www.malaymail.com/news/malaysia/2026/12/25/johor-retiree-loses-rm494000-after-scammer-claims-he-is-under-police-investigation/248419",
-    "s": "Malay Mail"
-   },
-   {
-    "k": "boat",
-    "h": "Malaysian maritime agency seizes 155 smuggled fighting cocks off Sabah",
-    "w": "25 Dec, Lahad Datu",
-    "b": [
-     "The Malaysian Maritime Enforcement Agency seized 155 Philippine-breed fighting cocks, a boat and its engine, together valued at about RM170,000.",
-     "The boat was stopped at 8.25pm off Kampung Sahabat, Tungku. The operator fled towards the shore and no arrest was reported.",
-     "The case is being handled under the Customs Act 1967, the Animals Act 1953 and the Sabah Animal Enactment 2015."
-    ],
-    "u": "https://www.malaymail.com/news/malaysia/2026/12/25/cockfighting-birds-seized-in-rm170000-smuggling-bust-off-sabah-coast/248471",
-    "s": "Malay Mail"
+    "u": "https://freemalaysiatoday.com/category/world/2026/12/24/cambodia-raids-1-018-online-scam-sites-arrests-32-650-suspects",
+    "s": "Free Malaysia Today"
    }
   ],
   "sg": [
    {
-    "k": "lock",
-    "h": "Mount Alvernia Hospital investigating 'IT security incident'",
-    "w": "26 Dec, Singapore",
-    "b": [
-     "Mount Alvernia Hospital said on Facebook on 26 December that it had experienced an IT security incident, was investigating and was taking measures to address it.",
-     "It has not said what systems were involved, whether services were affected or whether patient data was accessed. No agency statement on the case appeared in the reports reviewed.",
-     "It follows the NHG Health breach affecting 1.1 million people. The Cyber Security Agency raised the national cyber threat alert level to heightened on 23 December."
-    ],
-    "u": "https://www.asiaone.com/singapore/mount-alvernia-hospital-investigating-it-security-incident",
-    "s": "AsiaOne"
-   },
-   {
-    "k": "tape",
-    "h": "Update: Family of bus driver shot by police asks for his body to be returned to India",
-    "w": "26 Dec, Singapore",
-    "b": [
-     "In a further update to the 23 December expressway bus incident, the driver's family has petitioned officials in Thanjavur, Tamil Nadu, for help to bring his body home.",
-     "Indian and Tamil-language media named him as Nalangilli Nagarajan, 40. He is survived by a wife and two children.",
-     "A Tamil Nadu government agency said it would coordinate with the Indian High Commission in Singapore. There was no new statement from Singapore police in the reports reviewed."
-    ],
-    "u": "https://mothership.sg/2026/12/bus-driver-shot-repatriation-india/",
-    "s": "Mothership"
-   },
-   {
-    "k": "gavel",
-    "h": "Update: Man, 60, charged and remanded over Upper Boon Keng Road flat break-in",
-    "w": "24-25 Dec, Singapore",
-    "b": [
-     "In an update to the Upper Boon Keng Road housebreaking case, Mohamed Anwar, 60, was charged on 24 December with one count of housebreaking.",
-     "He was on conditional remission, from 7 November 2026 to 7 June 2027, at the time of the alleged offence on 22 December.",
-     "He has been remanded and the case was adjourned to 21 January 2027. The offence carries up to 10 years' jail and a fine."
-    ],
-    "u": "https://www.stomp.sg/trending-now/man-60-accused-housebreaking-while-conditional-remission-nabbed-within-3-hours",
-    "s": "Stomp"
-   },
-   {
-    "k": "gavel",
-    "h": "Tourist, 41, serves five days' jail in default of fine for taking phone at Jewel Changi",
-    "w": "24-25 Dec, Singapore",
-    "b": [
-     "Indonesian tourist Panji Rizki, 41, pleaded guilty on 24 December to one charge of dishonest misappropriation.",
-     "He took an iPhone 15 Pro, valued at about S$709, from a male toilet at Jewel Changi Airport on 7 November. It was recovered intact.",
-     "He was fined S$1,800 and is serving five days' jail because he could not pay."
-    ],
-    "u": "https://mothership.sg/2026/12/man-take-phone-in-jewel-toilet/",
-    "s": "Mothership"
-   },
-   {
-    "k": "silo",
-    "h": "Three taken to hospital and 120 evacuated after Teban Gardens flat fire",
+    "k": "badge",
+    "h": "Zaobao finds 195 AI-generated TikTok videos spreading misinformation about Singapore",
     "w": "25 Dec, Singapore",
     "b": [
-     "A fire broke out at about 12.45am on Christmas Day in a sixth-floor bedroom at Block 44 Teban Gardens Road.",
-     "Two people were taken to hospital for smoke inhalation, one of them also with burns. A third was hurt in a fall.",
-     "About 120 residents were evacuated. The cause is believed to be electrical and investigations are ongoing."
+     "Chinese-language daily Lianhe Zaobao identified at least 195 AI-generated TikTok videos spreading false or misleading claims about Singapore, Mothership reported.",
+     "The find is part of a wider pattern of AI-generated disinformation targeting Singapore's political and social fabric that authorities have flagged in recent years under hostile-information-campaign frameworks.",
+     "No arrests or directions under the Foreign Interference (Countermeasures) Act have been reported in connection with this specific batch of videos as of this briefing."
     ],
-    "u": "https://www.asiaone.com/singapore/teban-gardens-fire-christmas",
+    "u": "https://mothership.sg/2026/12/195-ai-generated-tiktok-videos-misinformation-singapore/",
+    "s": "Mothership"
+   },
+   {
+    "k": "road",
+    "h": "3 injured in motorcycle-pedestrian accident in Sembawang on Christmas night",
+    "w": "25 Dec, Sembawang",
+    "b": [
+     "Three people were injured in a collision between a motorcycle and a pedestrian in Sembawang on the night of 25 Dec, AsiaOne reported.",
+     "Initial reporting did not disclose the extent of injuries or the parties' particulars.",
+     "No charges have been reported as of this briefing; the circumstances of the accident are presumed to be under police investigation."
+    ],
+    "u": "https://www.asiaone.com/singapore/sembawang-motorcycle-pedestrian-accident-christmas-night",
     "s": "AsiaOne"
    }
   ]
  },
  "quiet": {
   "intl": "",
-  "reg": "",
+  "reg": "Quiet day beyond the Cambodia crackdown above — no other fresh Southeast Asia-specific item cleared the 3-day recency and dedup bar; most of 24-26 Dec's regional arrests (Malaysia, Myanmar) were already covered in the previous edition.",
   "sg": ""
  },
  "focus": {
-  "k": "money",
-  "h": "China, Myanmar and Thailand arrest 478 in new crackdown on Myawaddy scam compounds",
-  "u": "https://www.malaymail.com/news/world/2026/12/26/china-myanmar-and-thailand-arrest-478-suspects-in-fresh-crackdown-on-myawaddy-scam-compounds/248511",
-  "s": "Malay Mail (Xinhua/Bernama)",
-  "why": "It is a three-country operation against the kind of scam compound that targets victims worldwide, and officials themselves say the problem is returning.",
+  "k": "badge",
+  "h": "Cambodia's reported 1,018-site, 32,650-arrest scam crackdown tests whether enforcement scale can outpace syndicate displacement",
+  "u": "https://freemalaysiatoday.com/category/world/2026/12/24/cambodia-raids-1-018-online-scam-sites-arrests-32-650-suspects",
+  "s": "Free Malaysia Today",
+  "why": "Scam-compound displacement directly drives fraud losses hitting Singapore residents, and recurring 'crackdown' claims from Phnom Penh have a history of being followed by relocation rather than closure.",
   "parts": [
    [
     "Internationally",
-    "Scam compounds have become a shared enforcement problem, with victims, workers and money spread over many countries. This operation ran under a 46-member alliance formed in September, and follows this week's extradition from Japan to the United States of an alleged Myanmar compound boss. Together they suggest that joint operations are becoming more routine."
+    "Scam-compound operations across Southeast Asia have grown into a transnational criminal industry worth tens of billions of dollars a year, with victims spanning North America, Europe and Asia. International bodies including FATF and the UN Office on Drugs and Crime have repeatedly flagged the compounds as a global money-laundering and human-trafficking risk, prompting measures such as the US Treasury's recent sanctions on compound-linked telecom and security firms."
    ],
    [
     "Regionally",
-    "Myawaddy sits on the Thai border, so Thailand is both a transit route and a front-line partner. The Chinese ministry's remark about a resurgence, after hundreds of buildings were demolished, suggests operators rebuild or move. A likely risk is displacement into other parts of Myanmar or neighbouring countries."
+    "Cambodia's claimed scale — over 32,000 arrests in one sweep — would be its largest reported crackdown to date, but earlier 2026 claims of having 'wiped out' scam compounds were met with scepticism from researchers who documented operations simply relocating to Myanmar's Myawaddy and other border areas, a displacement pattern also reflected in this week's separate China-Myanmar-Thailand action against 478 suspects in Myawaddy."
    ],
    [
     "In Singapore",
-    "The report mentions no Singapore link. Even so, residents here are regular targets of overseas scam calls, fake investments and impersonation schemes. Singaporeans can also be exposed through overseas job offers that turn out to be scam work, and through bank accounts lent or sold to syndicates."
+    "Singapore residents remain frequent targets of scam syndicates linked to this compound ecosystem, particularly for investment and romance scams run through compromised messaging platforms. SPF has repeatedly traced scam proceeds recovered locally — including a recent US$3.84 million cryptocurrency recovery with Tether — back to networks based in or displaced from these compounds."
    ],
    [
     "The local policing angle",
-    "The Anti-Scam Command would lead on victim reports and fund tracing, with the Commercial Affairs Department on laundering. The Corruption, Drug Trafficking and Other Serious Crimes Act covers people who help move criminal proceeds, and the Online Criminal Harms Act allows directions against scam content. Frontline officers are most likely to meet this as a victim report, a money mule or a family worried about a relative working abroad. The public message is to check overseas job offers and never hand over bank or Singpass access."
+    "SPF's Anti-Scam Command and the Commercial Affairs Department remain the lead units for tracing and recovering scam proceeds, working with the Computer Misuse Act and the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act (CDSA) to freeze and seize funds. Frontline officers are likely to keep encountering locally recruited scam \"mules\" and money-services channels used to move proceeds offshore; the public-advisory angle remains independent verification of callers and prompt reporting of suspicious transfers via ScamShield and the anti-scam hotline."
    ]
   ],
   "think": [
-   "The arrest figure comes from China's Ministry of Public Security through state media. No breakdown by nationality, rank or charge was published, so it is unclear how many organisers were caught.",
-   "Large arrest totals do not by themselves show lasting disruption. The ministry's own mention of a resurgence points the other way.",
-   "Watch for repatriation flights, charges against organisers rather than workers, and any new clusters reported outside Myawaddy."
+   "Cambodia's arrest and raid figures are self-reported by the government and have not been independently verified by international wire services in this cycle.",
+   "Large arrest numbers do not necessarily mean dismantled infrastructure — prior 'historic' crackdowns were followed within months by networks re-establishing in neighbouring jurisdictions.",
+   "Watch whether independent trackers (e.g. UNODC, Chainalysis) report a corresponding drop in scam-related fund flows traced to Cambodia in the next quarterly assessment."
   ]
  },
  "work": {
   "h": "Nothing qualifying today",
-  "none": "No new article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle since this morning's briefing, which also had none. The next date to watch is 28 December, when Megaspeed International is due to be charged."
+  "none": "No article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle was found in the last 14 days."
  },
- "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.",
- "checks": [
-  {
-   "name": "Lazarus Group (North Korea-linked hacking group)",
-   "re": "International — rewritten BLINDINGCAN backdoor",
-   "nexus": "No Singapore nexus found",
-   "sanctions": "OFAC — match: designated on 13 September 2019 under Executive Order 13722 as an entity controlled by the North Korean government, through its main intelligence bureau. UN, EU, UK OFSI — not confirmed in this check.",
-   "court": "Not found in public court/regulatory record",
-   "reg": "Not applicable — not registered",
-   "media": "US Treasury release: https://home.treasury.gov/news/press-releases/sm774"
-  },
-  {
-   "name": "Mount Alvernia Hospital (affected party, not accused of wrongdoing)",
-   "re": "Singapore — IT security incident",
-   "nexus": "Singapore Entity",
-   "sanctions": "OFAC, UN, EU, UK OFSI: no listing surfaced. MAS: no listing surfaced.",
-   "court": "Not found in public court/regulatory record",
-   "reg": "UEN not checked against ACRA",
-   "media": "None found"
-  },
-  {
-   "name": "Panji Rizki, 41, Indonesian",
-   "re": "Singapore — phone taken at Jewel Changi",
-   "nexus": "Visited Singapore before",
-   "sanctions": "OFAC, UN, EU, UK OFSI: no listing surfaced. MAS: no listing surfaced.",
-   "court": "Convicted on own plea, 24 December 2026, per Mothership; court record not checked",
-   "reg": "Not applicable — not registered",
-   "media": "None found"
-  },
-  {
-   "name": "Mohamed Anwar, 60",
-   "re": "Singapore — Upper Boon Keng Road break-in",
-   "nexus": "Singapore Individual (nationality not reported)",
-   "sanctions": "Not screened: the name is too common for a reliable web search.",
-   "court": "Charged 24 December 2026; next date 21 January 2027, per Stomp",
-   "reg": "Not applicable — not registered",
-   "media": "None found"
-  },
-  {
-   "name": "Nalangilli Nagarajan, 40, Indian national (deceased)",
-   "re": "Singapore — expressway bus incident",
-   "nexus": "Passed through Singapore (had worked here since 2010)",
-   "sanctions": "OFAC, UN, Interpol: no listing under this full name surfaced. EU, UK OFSI, MAS: not checked. No sanctions or financial allegation in the reports.",
-   "court": "Not found in public court/regulatory record",
-   "reg": "Not applicable — not registered",
-   "media": "None beyond coverage of the same incident"
-  }
- ]
+ "checks": []
 }
