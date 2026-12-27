@@ -1,113 +1,244 @@
 {
  "date": "2026-12-27",
  "date_label": "Sunday, 27 December 2026",
- "edition": "Morning briefing",
+ "edition": "Evening update",
  "sections": {
   "intl": [
    {
-    "k": "silo",
-    "h": "Sixth bomb-making death in a month among banned Chhatra League activists, Bangladesh",
-    "w": "26 Dec, Madaripur",
+    "k": "tape",
+    "h": "100 arrested and 31 officers injured in Tel Aviv protest riots",
+    "w": "26-27 Dec, Tel Aviv",
     "b": [
-     "A member of the banned Chhatra League youth group died in a hand-bomb blast while allegedly making explosives in Kalkini, Madaripur, on 26 Dec; another man was injured.",
-     "It is the sixth death linked to bomb-making or handling among banned Awami League-aligned activists in the past month (25 Nov-26 Dec), spanning four districts, per a review by independent outlet The Dissent.",
-     "Chhatra League and Awami League activity has been outlawed since the 2024 uprising; recurring explosives incidents in the underground movement are a live counter-terrorism concern for Bangladeshi authorities."
+     "Israeli police said on 27 Dec they arrested 100 people after riots that followed Saturday's protest against Prime Minister Gadi Eisenkot's government.",
+     "Police said 31 officers were injured and a police vehicle was set ablaze. Nearly 2,000 officers were deployed, using water cannon and stun grenades.",
+     "The Ayalon highway was blocked for seven hours, and medics took 74 people to hospital, 23 of them police. The report gave no charges against those held."
     ],
-    "u": "https://dailywaadaa.com/crime/2026/12/26/one-more-chhatra-league-activists-killed-while-making-bomb-in-madaripur",
-    "s": "Daily Waadaa"
+    "u": "https://www.freemalaysiatoday.com/category/world/2026/12/27/100-arrested-31-police-injured-in-israeli-anti-govt-protest-riots",
+    "s": "Free Malaysia Today / AFP"
+   },
+   {
+    "k": "gavel",
+    "h": "Bangladesh prosecutor says Sheikh Hasina will be arrested at once if she returns",
+    "w": "27 Dec, Dhaka",
+    "b": [
+     "Chief prosecutor Aminul Islam said anyone involved who is spotted at the border will be arrested under crimes-against-humanity law.",
+     "Her Awami League says the former prime minister will try to enter from India through the Benapole crossing on Monday, 28 Dec.",
+     "Hasina was sentenced to death in absentia in 2025 over the 2024 crackdown on protesters. New Delhi says Dhaka's extradition request is under legal review."
+    ],
+    "u": "https://www.freemalaysiatoday.com/category/world/2026/12/27/ousted-pm-hasina-to-be-arrested-immediately-if-she-returns-says-prosecutor",
+    "s": "Free Malaysia Today / AFP"
+   },
+   {
+    "k": "ship",
+    "h": "Dominican Republic seizes Cuba-bound diesel shipment with US help",
+    "w": "26 Dec, Haina port",
+    "b": [
+     "The Dominican Ministry of Industry and Commerce said it confiscated 10 containers holding 265,740 litres (70,200 gallons) of diesel from the Comoros-flagged MV Grace.",
+     "US Homeland Security Investigations and Customs and Border Protection assisted. The vessel had listed Cuba as its destination.",
+     "Five more containers were stopped earlier at Las Calderas, with no permits and tampered seals. The Al Jazeera report did not state a legal basis for the MV Grace seizure."
+    ],
+    "u": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment",
+    "s": "Al Jazeera"
    },
    {
     "k": "badge",
-    "h": "Bangladesh to monitor families and mobile-money transfers of jailed Sundarbans forest robbers",
-    "w": "26 Dec, Dhaka / Sundarbans",
+    "h": "Rawalpindi police kill one wanted suspect and arrest five in separate encounters",
+    "w": "26 Dec, Rawalpindi",
     "b": [
-     "State Minister Sheikh Faridul Islam said families of convicted Sundarbans forest robbers will be placed under surveillance, with Nagad and bKash mobile-money transactions also monitored.",
-     "Authorities are reviewing bail laws after 110 of 129 arrested robbers were granted bail, according to the report.",
-     "The move follows repeated raids on armed gangs preying on fishermen and honey-collectors in the Sundarbans mangrove forest along the Bangladesh-India border."
+     "Police said Muhammad Asad, alias Haji, was killed in the Waris Khan area. He was wanted over drug trafficking, vehicle theft and illegal arms.",
+     "Five other suspects were injured and arrested in separate encounters, and are linked by police to robbery, attempted murder and narcotics cases.",
+     "Police reported recovering more than 5.5kg of narcotics, weapons and a stolen motorcycle. The account rests on police statements."
     ],
-    "u": "https://dailywaadaa.com/bangladesh/2026/12/26/families-of-sundarbans-forest-robbers-to-come-under-surveillance-state-minister",
-    "s": "Daily Waadaa"
+    "u": "https://www.nation.com.pk/27-Dec-2026/wanted-suspect-killed-five-injured-rawalpindi-police-encounters",
+    "s": "The Nation (Pakistan)"
    }
   ],
   "reg": [
    {
-    "k": "badge",
-    "h": "Cambodia reports 1,018 scam sites raided, 32,650 suspects arrested in renewed crackdown",
-    "w": "24 Dec, Phnom Penh",
+    "k": "pills",
+    "h": "Four Malaysians held in China after 230kg of suspected cocaine found on yacht",
+    "w": "24-25 Dec, off Hong Kong",
     "b": [
-     "Cambodian authorities said raids on 1,018 suspected online scam operations nationwide led to 32,650 arrests, in the latest phase of the country's crackdown on its scam-compound industry.",
-     "The claimed scale follows earlier government statements that scam compounds had been dismantled, which independent researchers have previously met with scepticism as syndicates relocate rather than disband.",
-     "Scam operations run from such compounds have repeatedly targeted Singapore residents; MHA and SPF's Anti-Scam Command continue to track the syndicates' displacement across the region."
+     "Malaysia's maritime agency MMEA said four Malaysian men aged 20 to 28, a skipper and three crew, were detained with their Langkawi-registered private yacht.",
+     "The yacht lost engine power on 24 Dec in Hong Kong's search-and-rescue region, and the China Coast Guard reached it at 5.17pm to give technical help.",
+     "A further inspection found seven packages of suspected cocaine, estimated at 230kg. No charges are reported, and MMEA has asked China for details on the men's status."
     ],
-    "u": "https://freemalaysiatoday.com/category/world/2026/12/24/cambodia-raids-1-018-online-scam-sites-arrests-32-650-suspects",
-    "s": "Free Malaysia Today"
+    "u": "https://www.malaymail.com/news/malaysia/2026/12/27/remember-the-four-malaysians-rescued-by-china-coast-guard-their-yacht-allegedly-carried-230kg-of-cocaine/248679",
+    "s": "Malay Mail"
+   },
+   {
+    "k": "money",
+    "h": "Jakarta police probe BTS ticket scams with 118 alleged victims",
+    "w": "27 Dec, Jakarta",
+    "b": [
+     "Greater Jakarta Police are examining three reports of fraud and embezzlement over BTS concert tickets, with losses of about Rp1.53 billion (about US$83,000).",
+     "Those reported, identified only as MFDP, EPA and VN, allegedly sold tickets through WhatsApp groups and social media.",
+     "The largest group is about 70 victims who lost about Rp500 million; another 38 lost about Rp782 million. No arrests are reported."
+    ],
+    "u": "https://www.freemalaysiatoday.com/category/world/2026/12/27/indonesian-police-probe-bts-ticket-scams-involving-118-victims",
+    "s": "Free Malaysia Today / Bernama"
+   },
+   {
+    "k": "tape",
+    "h": "Quezon City police free boy, six, held at scissor-point on Christmas Eve",
+    "w": "24 Dec, Quezon City",
+    "b": [
+     "Police said a man grabbed the boy by the neck at about 7pm in Barangay Project 6 as he waited for a jeepney with his mother.",
+     "The man threatened him with scissors and demanded a tricycle. Officers moved in after negotiations when the child had trouble breathing.",
+     "The boy had no visible injuries and was taken to hospital for evaluation. The suspect is in custody and is expected to face kidnapping and serious illegal detention charges."
+    ],
+    "u": "https://newsinfo.inquirer.net/2364107/police-save-6-year-old-boy-from-christmas-eve-hostage-taker-in-qc",
+    "s": "Philippine Daily Inquirer"
+   },
+   {
+    "k": "silo",
+    "h": "Philippine police step up illegal firecracker crackdown as injuries rise 65%",
+    "w": "27 Dec, Philippines",
+    "b": [
+     "The health department recorded 94 fireworks injuries over Christmas week, up from 57 in the same period last year.",
+     "Entrapment operations against online sellers since 21 Dec have confiscated 14,638 prohibited items, police chief Gen. Jose Melencio Nartatez Jr. said.",
+     "A trader was arrested in Cadiz City with goods worth P200,000, and P2 million of hazardous pyrotechnics was seized in Tondo, Manila, on 22 Dec."
+    ],
+    "u": "https://newsinfo.inquirer.net/2364156/pnp-steps-up-crackdown-on-illegal-firecrackers-as-injuries-rise-65",
+    "s": "Philippine Daily Inquirer"
+   },
+   {
+    "k": "badge",
+    "h": "Four former communist rebels surrender in the Philippines' Bicol region",
+    "w": "25-26 Dec, Masbate and Camarines Norte",
+    "b": [
+     "Two former New People's Army members surrendered in Masbate City on Christmas Day, and two more in Labo, Camarines Norte, on 26 Dec.",
+     "The pair in Labo handed over an M16 rifle, an M14 rifle and documents, the military's Southern Luzon Command said.",
+     "On 22 Dec, 293 residents of Bula and 28 in Masbate formally withdrew support for the insurgents. The four will enter a reintegration programme."
+    ],
+    "u": "https://newsinfo.inquirer.net/2364278/4-ex-npa-rebels-surrender-321-withdraw-support-for-insurgents-in-bicol",
+    "s": "Philippine Daily Inquirer"
    }
   ],
   "sg": [
    {
     "k": "badge",
-    "h": "Zaobao finds 195 AI-generated TikTok videos spreading misinformation about Singapore",
-    "w": "25 Dec, Singapore",
+    "h": "Update: Next of kin claim body of bus driver shot by police on expressway",
+    "w": "27 Dec, Singapore",
     "b": [
-     "Chinese-language daily Lianhe Zaobao identified at least 195 AI-generated TikTok videos spreading false or misleading claims about Singapore, Mothership reported.",
-     "The find is part of a wider pattern of AI-generated disinformation targeting Singapore's political and social fabric that authorities have flagged in recent years under hostile-information-campaign frameworks.",
-     "No arrests or directions under the Foreign Interference (Countermeasures) Act have been reported in connection with this specific batch of videos as of this briefing."
+     "Police said on 27 Dec that the body of Nalangkilli Nagarajan, 40, an Indian national, has been claimed with help from the Indian High Commission.",
+     "His family wants more clarity on what happened and on his mental condition, and is seeking to have his body brought home to Tamil Nadu.",
+     "He was shot on 23 Dec after driving a private bus into vehicles on the CTE and BKE. At least 45 vehicles were damaged and 21 people injured."
     ],
-    "u": "https://mothership.sg/2026/12/195-ai-generated-tiktok-videos-misinformation-singapore/",
-    "s": "Mothership"
+    "u": "https://www.stomp.sg/trending-now/bus-rampage-spore-body-driver-claimed-next-kin-police-say",
+    "s": "Stomp / The Straits Times"
    },
    {
     "k": "road",
-    "h": "3 injured in motorcycle-pedestrian accident in Sembawang on Christmas night",
-    "w": "25 Dec, Sembawang",
+    "h": "Two taken to hospital after taxi overturns near Marina Bay",
+    "w": "26 Dec, Marina Coastal Drive",
     "b": [
-     "Three people were injured in a collision between a motorcycle and a pedestrian in Sembawang on the night of 25 Dec, AsiaOne reported.",
-     "Initial reporting did not disclose the extent of injuries or the parties' particulars.",
-     "No charges have been reported as of this briefing; the circumstances of the accident are presumed to be under police investigation."
+     "A minibus, a taxi and a car were involved in the accident at about 12.30pm on Marina Coastal Drive towards Central Boulevard.",
+     "The taxi driver, 61, and the car driver, 33, were taken conscious to Raffles Hospital.",
+     "The minibus driver, a man aged 45, is assisting with police investigations, which are ongoing."
     ],
-    "u": "https://www.asiaone.com/singapore/sembawang-motorcycle-pedestrian-accident-christmas-night",
-    "s": "AsiaOne"
+    "u": "https://mothership.sg/2026/12/taxi-turn-turtle-accident-marina-boulevard/",
+    "s": "Mothership"
+   },
+   {
+    "k": "gavel",
+    "h": "Vogue Singapore publisher faces enforcement action over CPF arrears for 27 staff",
+    "w": "26 Dec, Singapore",
+    "b": [
+     "Media Publishares missed November CPF contributions for 27 employees, which were due in December, according to MOM, the CPF Board and TADM.",
+     "MOM has set a settlement deadline and is checking whether any retrenchment took place. No retrenchment notification has been filed.",
+     "The company said it takes full responsibility for the delays and will meet the deadline. The amount owed was not published."
+    ],
+    "u": "https://www.asiaone.com/singapore/vogue-singapore-cpf-arrears",
+    "s": "AsiaOne / The Straits Times"
    }
   ]
  },
  "quiet": {
   "intl": "",
-  "reg": "Quiet day beyond the Cambodia crackdown above — no other fresh Southeast Asia-specific item cleared the 3-day recency and dedup bar; most of 24-26 Dec's regional arrests (Malaysia, Myanmar) were already covered in the previous edition.",
+  "reg": "",
   "sg": ""
  },
  "focus": {
-  "k": "badge",
-  "h": "Cambodia's reported 1,018-site, 32,650-arrest scam crackdown tests whether enforcement scale can outpace syndicate displacement",
-  "u": "https://freemalaysiatoday.com/category/world/2026/12/24/cambodia-raids-1-018-online-scam-sites-arrests-32-650-suspects",
-  "s": "Free Malaysia Today",
-  "why": "Scam-compound displacement directly drives fraud losses hitting Singapore residents, and recurring 'crackdown' claims from Phnom Penh have a history of being followed by relocation rather than closure.",
+  "k": "pills",
+  "h": "Yacht breakdown exposes 230kg of suspected cocaine and a gap in small-craft oversight",
+  "u": "https://www.malaymail.com/news/malaysia/2026/12/27/remember-the-four-malaysians-rescued-by-china-coast-guard-their-yacht-allegedly-carried-230kg-of-cocaine/248679",
+  "s": "Malay Mail",
+  "why": "It crosses three maritime jurisdictions, involves a privately registered Malaysian vessel, and came to light through an engine failure rather than, as far as reported, an intelligence-led interception.",
   "parts": [
    [
     "Internationally",
-    "Scam-compound operations across Southeast Asia have grown into a transnational criminal industry worth tens of billions of dollars a year, with victims spanning North America, Europe and Asia. International bodies including FATF and the UN Office on Drugs and Crime have repeatedly flagged the compounds as a global money-laundering and human-trafficking risk, prompting measures such as the US Treasury's recent sanctions on compound-linked telecom and security firms."
+    "If tests confirm the cargo, 230kg is a large consignment for a crew of four on a private yacht. Private craft are an established risk in cocaine trafficking because they attract less routine documentation than commercial cargo. The case also shows search-and-rescue channels feeding directly into law enforcement: Putrajaya passed the distress report to Hong Kong and the China Coast Guard, whose inspection found the packages."
    ],
    [
     "Regionally",
-    "Cambodia's claimed scale — over 32,000 arrests in one sweep — would be its largest reported crackdown to date, but earlier 2026 claims of having 'wiped out' scam compounds were met with scepticism from researchers who documented operations simply relocating to Myanmar's Myawaddy and other border areas, a displacement pattern also reflected in this week's separate China-Myanmar-Thailand action against 478 suspects in Myawaddy."
+    "The yacht is registered in Langkawi, and MMEA says it will not compromise on misuse of Malaysian vessel registration for crime. The departure port and destination have not been published, so any trafficking route is still unknown. The likely regional questions are who owns the yacht, who hired the crew and where the packages were loaded."
    ],
    [
     "In Singapore",
-    "Singapore residents remain frequent targets of scam syndicates linked to this compound ecosystem, particularly for investment and romance scams run through compromised messaging platforms. SPF has repeatedly traced scam proceeds recovered locally — including a recent US$3.84 million cryptocurrency recovery with Tether — back to networks based in or displaced from these compounds."
+    "No Singapore link has been reported. The relevance is by inference: Singapore sits on busy regional sea lanes and has marinas that receive foreign pleasure craft. Recruitment is a second concern. CNB said this month that 16 Singaporeans were arrested in Malaysia and Cambodia between February and November as suspected drug couriers, a reminder that crews and couriers can be drawn from this region."
    ],
    [
     "The local policing angle",
-    "SPF's Anti-Scam Command and the Commercial Affairs Department remain the lead units for tracing and recovering scam proceeds, working with the Computer Misuse Act and the Corruption, Drug Trafficking and Other Serious Crimes (Confiscation of Benefits) Act (CDSA) to freeze and seize funds. Frontline officers are likely to keep encountering locally recruited scam \"mules\" and money-services channels used to move proceeds offshore; the public-advisory angle remains independent verification of callers and prompt reporting of suspicious transfers via ScamShield and the anti-scam hotline."
+    "The Central Narcotics Bureau, the Police Coast Guard and ICA would be the most relevant agencies for a similar vessel in Singapore waters. The main laws are the Misuse of Drugs Act and, for proceeds, the CDSA. Signs worth an officer's attention include a crew unable to explain a voyage, unclear ownership, or a last-minute paid delivery job. For the public, the advice is to be wary of well-paid crewing or delivery offers with few details."
    ]
   ],
   "think": [
-   "Cambodia's arrest and raid figures are self-reported by the government and have not been independently verified by international wire services in this cycle.",
-   "Large arrest numbers do not necessarily mean dismantled infrastructure — prior 'historic' crackdowns were followed within months by networks re-establishing in neighbouring jurisdictions.",
-   "Watch whether independent trackers (e.g. UNODC, Chainalysis) report a corresponding drop in scam-related fund flows traced to Cambodia in the next quarterly assessment."
+   "The substance is still described as suspected cocaine and the weight is an estimate. No charges are reported, and the four men may dispute any knowledge of the cargo.",
+   "One seizure does not establish a trend. The discovery followed a breakdown, so it says little about how often such voyages go undetected.",
+   "Watch for China's reply to MMEA's 26 December request for details, and for disclosure of the yacht's owner, departure port and destination."
   ]
  },
  "work": {
   "h": "Nothing qualifying today",
-  "none": "No article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle was found in the last 14 days."
+  "none": "No new article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle since this morning's briefing, which also found none."
  },
- "checks": []
+ "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.",
+ "checks": [
+  {
+   "name": "Sheikh Hasina, former Prime Minister of Bangladesh",
+   "re": "International — Prosecutor says she will be arrested on return",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "OFAC, UN, EU, UK OFSI — no listing surfaced in web search. Interpol — Bangladesh's Anti-Corruption Commission has sought red notices; no published notice surfaced.",
+   "court": "Sentenced to death in absentia in Bangladesh in 2025, as reported by AFP; court record not checked directly",
+   "reg": "Not applicable — not registered",
+   "media": "The Daily Star: ACC seeks Interpol red notices against Hasina and family — https://www.thedailystar.net/news/bangladesh/news/acc-seeks-interpol-red-notices-against-hasina-family-4326611"
+  },
+  {
+   "name": "MV Grace, Comoros-flagged vessel",
+   "re": "International — Cuba-bound diesel seized",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "OFAC — no listing surfaced in web search; UN, EU, UK OFSI — not confirmed. No IMO number was published in the report used, so a reliable vessel match is not possible.",
+   "court": "Not found in public court/regulatory record",
+   "reg": "Owner not published; registry not checked",
+   "media": "The Defense Post: Dominican Republic seizes Cuba-bound diesel shipment with US help — https://thedefensepost.com/2026/12/27/dominican-republic-seizes-cuba-bound-diesel-shipment-with-us-help/"
+  },
+  {
+   "name": "Media Publishares Pte Ltd, publisher of Vogue Singapore",
+   "re": "Singapore — CPF arrears for 27 staff",
+   "nexus": "Singapore Entity",
+   "sanctions": "Not screened; the matter is an employment one with no sanctions or financial-crime allegation",
+   "court": "MOM, CPF Board and TADM joint statement; no court record found",
+   "reg": "UEN 202016673N per a business directory; ACRA not checked directly",
+   "media": "None found beyond coverage of the same matter"
+  },
+  {
+   "name": "Nalangkilli Nagarajan (also reported as Nalangilli), 40, deceased",
+   "re": "Singapore — Body of bus driver claimed",
+   "nexus": "Singapore Individual (Indian national who worked in Singapore for 16 years)",
+   "sanctions": "Last checked 26 December across OFAC, UN and Interpol — no listing surfaced; no new allegation since",
+   "court": "Not found in public court/regulatory record",
+   "reg": "Not applicable — not registered",
+   "media": "None found beyond coverage of the same incident"
+  },
+  {
+   "name": "Muhammad Asad, alias Haji, deceased",
+   "re": "International — Rawalpindi police encounters",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "Not screened; the name is too common for a reliable web search",
+   "court": "Described by police as a proclaimed offender; court record not checked",
+   "reg": "Not applicable — not registered",
+   "media": "None searched"
+  }
+ ]
 }
