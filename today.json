@@ -1,119 +1,278 @@
 {
  "date": "2027-01-02",
  "date_label": "Saturday, 2 January 2027",
- "edition": "Morning briefing",
+ "edition": "Evening update",
  "sections": {
   "intl": [
    {
-    "k": "money",
-    "h": "Israeli police arrest Netanya man for posing as bereaved Gaza father to con elderly",
-    "w": "1 Jan, Netanya, Israel",
+    "k": "tape",
+    "h": "Update: Nine killed in clash with joint forces in Gopalganj, Bangladesh police chief says",
+    "w": "1-2 Jan, Gopalganj, Bangladesh",
     "b": [
-     "Police arrested a Netanya man in his 60s after a roughly six-week undercover investigation into a scheme in which he posed as a father whose son had been killed fighting in Gaza to win elderly victims' trust.",
-     "He is suspected of accompanying victims -- including people in their 80s and 90s, among them a Holocaust survivor -- to ATMs to withdraw cash, then disappearing with the money.",
-     "A court extended his detention until Monday; police have not disclosed his name, the number of victims, or the total sum taken."
+     "Inspector General of Police Ali Hossain Fakir said on Saturday that nine people were killed and at least 25 injured in Tungipara on Friday night, up from an earlier toll of six.",
+     "He said assailants surrounded army, BGB, police and Ansar personnel, opened fire and threw crude bombs. Who fired the fatal shots is not established; he said autopsies are needed.",
+     "Section 144 restrictions were imposed on Friday night. The Awami League, whose supporters first clashed with forces there in December, called a 48-hour nationwide strike for 2 and 3 January."
     ],
-    "u": "https://www.jpost.com/israel-news/crime-in-israel/article-920004",
-    "s": "The Jerusalem Post"
-   }
-  ],
-  "reg": [],
-  "sg": [
-   {
-    "k": "gavel",
-    "h": "19 of 52 Singaporeans detained in Guangxi pyramid-scheme probe released",
-    "w": "1 Jan, Guangxi, China",
-    "b": [
-     "MFA says Chinese authorities have released 19 of the 52 Singaporeans detained in Guangxi since July 2026 over suspected pyramid-selling and related offences, after investigations into their alleged offences concluded under Chinese legal process.",
-     "The 19 will be allowed to leave China once they complete remaining legal and regulatory requirements; MFA gave no individual names or a departure timeline.",
-     "MFA says it will continue providing consular assistance to the roughly 33 Singaporeans still detained in Guangxi and to their families."
-    ],
-    "u": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/mfa-spokesperson-s-comments-in-response-to-media-queries-on-singapore-citizens-detained-in-guangxi--china--1-january-2027/",
-    "s": "MFA Singapore"
+    "u": "https://www.thedailystar.net/news/news/9-killed-25-injured-yesterdays-clash-gopalganj-igp-4375801",
+    "s": "The Daily Star"
    },
    {
-    "k": "lock",
-    "h": "Update: Minister says healthcare systems hit by hackers, ransom demands unpaid",
-    "w": "31 Dec, Singapore",
+    "k": "search",
+    "h": "Chinese lawyer who worked in Singapore denies spying on US diplomats",
+    "w": "2 Jan, Singapore and Washington",
     "b": [
-     "Health Minister Ong Ye Kung said Singapore's healthcare sector has come \"under attack by hackers\" who issued ransom demands, in comments following a wave of breaches at NHG Health and other firms first disclosed in December.",
-     "He said the affected organisations did not engage with the attackers or pay any ransom.",
-     "Police and the Cyber Security Agency (CSA) had earlier attributed the wider breach wave -- which also hit Wego, Koufu, Aspial and MoneyMax -- to AI-driven \"agentic\" hacking tools such as Artex."
+     "Tingting Liu, a Chinese national and former WilmerHale counsel in Beijing, wrote online that she is not a spy. No charges have been reported.",
+     "The New York Times reported that the US Justice Department is investigating whether she tried to compromise American diplomats for Chinese intelligence. Reuters said it could not verify the probe.",
+     "She later joined Stephenson Harwood in Singapore; the firm says she no longer works there. Mothership says her Singapore work visa was reportedly revoked in late December."
     ],
-    "u": "https://mothership.sg/2026/12/healthcare-system-attack-ransom/",
+    "u": "https://mothership.sg/2027/01/chinese-lawyer-denies-spy-china-us-investigations/",
     "s": "Mothership"
    },
    {
+    "k": "badge",
+    "h": "US declassifies assessment saying Iran widened plots against US, Israeli and Jewish targets",
+    "w": "31 Dec release, reported 2 Jan, Washington",
+    "b": [
+     "The National Counterterrorism Center assessment was cleared for release on 31 December and published as the US renewed military operations against Iran.",
+     "It says Iranian services continue to plot against Jewish and Israeli targets, dissidents and US officials, and cites disrupted plots in Britain, including one against a Manchester synagogue.",
+     "The assessment relies mainly on open-source reporting, and the report says it does not independently support every claim made by the US administration."
+    ],
+    "u": "https://jpost.com/middle-east/iran-news/article-920088",
+    "s": "The Jerusalem Post"
+   },
+   {
+    "k": "gavel",
+    "h": "Four men expected to enter pleas in alleged 200m-pound laundering case in Northern Ireland",
+    "w": "2 Jan, Newry, Northern Ireland",
+    "b": [
+     "Newry Crown Court heard that four men are likely to be arraigned early this year. The case is listed for mention on 22 February. The report does not name them.",
+     "One defendant faces 17 Proceeds of Crime Act charges covering 2011 to 2019; the other three face one charge each.",
+     "The alleged sum rose from 85.5m to 215m pounds. The probe, Operation Shambala, examined 55 companies and more than 100 UK accounts, with cash reportedly sent largely to the UAE and China."
+    ],
+    "u": "https://www.irishnews.com/news/northern-ireland/suspects-in-alleged-200m-global-money-laundering-conspiracy-to-finally-enter-pleas-early-in-new-year-XYQCX5R63NG4LBELRDFYSY76UA/",
+    "s": "The Irish News"
+   }
+  ],
+  "reg": [
+   {
+    "k": "pills",
+    "h": "Update: Malaysian police examine possible political funding by air force-linked drug syndicate",
+    "w": "2 Jan, Kuala Lumpur and Tawau",
+    "b": [
+     "Federal narcotics chief Hussein Omar Khan said police are checking whether the syndicate linked to businessman Devid Udin helped finance political activities. No recipients were named and the link is unconfirmed.",
+     "Nine men aged 34 to 51 were arrested in Sabah and remanded for six days. A businessman, 46, was arrested in Tawau on Friday night and remanded until 8 January.",
+     "Police will seek Interpol Red Notices for five suspects, including Ang Yue Suien, 47. The case began with 96.64kg of methamphetamine, worth RM4.83m, found at Subang Air Base."
+    ],
+    "u": "https://www.thestar.com.my/news/nation/2027/01/02/tudm-drugs-case-bukit-aman-probes-possible-political-funding-links-to-devid-udin039s-syndicate",
+    "s": "The Star"
+   },
+   {
     "k": "money",
-    "h": "S'porean, 25, jailed 33 months for recruiting uncle as money mule",
+    "h": "Philippine scam-hub raids led to at least 853 arrests in 2026, citizen group says",
+    "w": "1 Jan, Philippines",
+    "b": [
+     "Scam Watch Pilipinas counted 31 operations nationwide. Its tally comes from media reports, and the group says no single agency publishes a consolidated figure.",
+     "The largest was a simultaneous raid on two sites in Siay and Alicia, Zamboanga Sibugay, where 244 people were apprehended.",
+     "Other raids included more than 120 arrests in Makati, 76 in Quezon City, 63 in Pasig and 52 in Silang, Cavite."
+    ],
+    "u": "https://balita.com/scam-watch-ph-31-scam-hub-ops-yield-853-arrests-in-2026/",
+    "s": "PNA via Balita"
+   },
+   {
+    "k": "boat",
+    "h": "Brunei joint operation at Muara fish landing complex finds 27 suspected offenders",
+    "w": "2 Jan, Muara, Brunei",
+    "b": [
+     "Ninety-one officers from nine agencies took part, including the police, armed forces, Gurkha Reserve Unit, immigration, narcotics and customs.",
+     "The suspected offences fall under the Misuse of Drugs Act, the Employment Order, the Customs Order 2006 and rules on undersized fishing nets.",
+     "The report does not give the date of the operation or the names and nationalities of those involved."
+    ],
+    "u": "https://www.thestar.com.my/aseanplus/aseanplus-news/2027/01/02/joint-operation-in-brunei-nets-27-for-suspected-offences",
+    "s": "Borneo Bulletin via The Star"
+   },
+   {
+    "k": "road",
+    "h": "Thailand reports 165 road deaths in first four days of New Year safety campaign",
+    "w": "2 Jan, Bangkok",
+    "b": [
+     "Officials recorded 762 accidents, 710 injuries and 165 deaths from 29 December to 1 January. Speeding was the leading cause.",
+     "Police inspected 300,179 vehicles and found 87,067 in violation. They ran 9,258 checkpoints, of which 3,286 were for alcohol testing.",
+     "Bangkok had the most deaths, with eight. Chiang Rai had the most accidents, with 37."
+    ],
+    "u": "https://www.khaosodenglish.com/news/2027/01/02/thailands-new-year-road-death-toll-rises-to-165-in-four-days/",
+    "s": "Khaosod English"
+   }
+  ],
+  "sg": [
+   {
+    "k": "money",
+    "h": "Little Professors director, 42, faces fraud charge over unauthorised GIRO deductions",
+    "w": "2 Jan, Singapore",
+    "b": [
+     "Police said the sole director and shareholder of Little Professors Learning Centre was to be charged on 2 January with fraud by false representation. The outcome of the hearing was not available at the time of writing.",
+     "He is accused of falsely telling United Overseas Bank on 12 February 2026 that customers had authorised GIRO deductions to the student care operator.",
+     "He had left Singapore before the first report was lodged and was arrested on 31 December on his return. The offence carries up to 20 years in jail, a fine, or both."
+    ],
+    "u": "https://mothership.sg/2027/01/little-professors-director-42-to-be-charged-after-allegedly-making-unauthorised-giro-deductions-from-customers-bank-accounts/",
+    "s": "Mothership"
+   },
+   {
+    "k": "tape",
+    "h": "Two men arrested after penknife slashing at Toa Payoh coffeeshop",
+    "w": "1-2 Jan, Toa Payoh Central",
+    "b": [
+     "Police were alerted to a fight between two men at Block 177 Toa Payoh Central at about 2pm on 1 January. The men are believed to know each other.",
+     "A man, 59, was taken to hospital conscious and arrested for affray. A penknife was seized.",
+     "A man, 65, was arrested on 2 January for voluntarily causing hurt by dangerous means. Investigations are ongoing."
+    ],
+    "u": "https://mothership.sg/2027/01/2-men-aged-65-59-arrested-after-1-slashes-the-other-with-penknife-at-toa-payoh-coffeeshop/",
+    "s": "Mothership"
+   },
+   {
+    "k": "gate",
+    "h": "MFA advises Singaporeans to defer all travel to the Middle East",
+    "w": "2 Jan, Singapore",
+    "b": [
+     "The Foreign Ministry said Singapore is deeply concerned about the resumption of hostilities and urged all parties to show restraint and return to negotiations.",
+     "Singaporeans already in the region should consider leaving while commercial options remain. Travellers should avoid transiting through the region.",
+     "Those in the region should eRegister with MFA. Its 24-hour line is +65 6379 8800 or 8855."
+    ],
+    "u": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/mfa-spokesperson-s-comments-on-the-resumption-of-hostilities-in-the-middle-east--2-january-2027/",
+    "s": "MFA Singapore"
+   },
+   {
+    "k": "gavel",
+    "h": "Domestic helper, 36, jailed six weeks for stealing from employer, 88, using his ATM cards",
     "w": "1 Jan, Singapore",
     "b": [
-     "Liu Yongjun, 25, a Singaporean, was sentenced to 33 months' jail and fined $6,000 after pleading guilty to two charges -- including criminal breach of trust and obstruction of justice under the CDSA -- for recruiting his Malaysian uncle as a money mule.",
-     "The uncle entered Singapore 27 times between August and December 2025 to collect cash and valuables, including a 100-gram gold bar, from scam victims for a Telegram-based syndicate; he earned $30,000-$40,000 in commission and was sentenced separately in August.",
-     "Police say the pair's network affected roughly 40 to 50 victims over about five months; Liu has reportedly appealed his sentence."
+     "Alti Baiquniati, an Indonesian, pleaded guilty to two of four theft counts after taking three ATM cards from her employer.",
+     "She withdrew S$1,750 in total: S$200 from POSB, S$800 from UOB and S$750 from OCBC. She knew the PINs because she had helped him withdraw cash before.",
+     "She claimed to have found the cards on the kitchen table, but family CCTV showed she had put them there. The money was not recovered."
     ],
-    "u": "https://www.asiaone.com/singapore/man-recruited-uncle-money-mule-jail",
-    "s": "AsiaOne"
+    "u": "https://www.stomp.sg/trending-now/helper-steals-elderly-employers-atm-cards-withdraws-1750-then-pretends-help-look-them",
+    "s": "Stomp"
+   },
+   {
+    "k": "gavel",
+    "h": "Myanmar national, 29, jailed five months for biting auxiliary officer",
+    "w": "1 Jan, Singapore",
+    "b": [
+     "Sandar Yi pleaded guilty to using criminal force on a public servant. She arrived in Singapore on 23 November and was arrested two days later as a prohibited immigrant.",
+     "On 27 November she refused to enter a lock-up and bit the right wrist of an auxiliary officer, 60, who was wearing gloves. The officer was given three days of medical leave.",
+     "In mitigation, she said she had feared she was being trafficked, according to Stomp."
+    ],
+    "u": "https://mothership.sg/2027/01/burmese-woman-bites-auxiliary-police-officer-wrist/",
+    "s": "Mothership"
+   },
+   {
+    "k": "tape",
+    "h": "Man, 24, reportedly assaulted by group at Sentosa New Year beach party",
+    "w": "1 Jan, Sentosa",
+    "b": [
+     "According to a relative, cited by Mothership, the Singaporean was punched at about 1.05am and later attacked by more than six people.",
+     "SCDF said it was called to Tanjong Beach Walk at about 1.35am. One person was assessed for minor injuries and declined to go to hospital.",
+     "Police and the organisers had not responded when the report was published, and no arrests were reported."
+    ],
+    "u": "https://mothership.sg/2027/01/man-punched-sentosa-party-jan-1/",
+    "s": "Mothership",
+    "unverified": true
    }
   ]
  },
  "quiet": {
   "intl": "",
-  "reg": "Quiet day for fresh Southeast Asia news -- nothing new within the last 3 days met our recency and source-verification bar. Yesterday's Johor, Kuala Lumpur and Manila New Year enforcement operations were covered in the previous briefing.",
+  "reg": "",
   "sg": ""
  },
  "focus": {
-  "k": "gavel",
-  "h": "19 of 52 Singaporeans detained in Guangxi pyramid-scheme probe released",
-  "u": "https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/mfa-spokesperson-s-comments-in-response-to-media-queries-on-singapore-citizens-detained-in-guangxi--china--1-january-2027/",
-  "s": "MFA Singapore",
-  "why": "A transnational pyramid-selling case that has run since July 2026, drawn in dozens of Singaporeans, and now turns on China's legal process and Singapore's consular response -- a clean window into how MLM-style fraud crosses borders.",
+  "k": "pills",
+  "h": "Malaysia follows the money in air force-linked drug case",
+  "u": "https://www.thestar.com.my/news/nation/2027/01/02/tudm-drugs-case-bukit-aman-probes-possible-political-funding-links-to-devid-udin039s-syndicate",
+  "s": "The Star",
+  "why": "The case has moved from corrupt insiders to the syndicate's finances, regional network and possible political links.",
   "parts": [
    [
     "Internationally",
-    "Pyramid and multi-level-marketing schemes that recruit overseas nationals into China-based or China-linked operations are a recurring transnational fraud pattern. China's approach here -- investigate, then release those cleared, while continuing process against the rest -- is broadly consistent with how other jurisdictions have handled foreign nationals caught up in offshore MLM and scam-adjacent operations."
+    "Drug groups seek trusted carriers because military and official transport can attract less scrutiny. Malaysia's plan to seek Interpol Red Notices for five suspects shows how quickly such a case leaves one country's reach. Following the money may reveal more than the seizure did, since financial records can connect organisers who never touch the drugs."
    ],
    [
     "Regionally",
-    "Southeast Asian nationals, including Malaysians, Filipinos and Singaporeans, are frequently drawn into scam and pyramid operations based in China and along the Mekong. Neighbouring governments have stepped up consular warnings and anti-scam cooperation with Beijing; this case may sharpen outbound-travel advisories across the region."
+    "Police believe the five may be in Kalimantan, Laos or the Philippines. Devid Udin was himself arrested in Tarakan, Indonesia, on 9 December and returned to Malaysia eight days later. The fresh arrests in Tawau, Semporna and Sandakan put the focus on Sabah's east coast, which lies close to both Indonesia and the Philippines."
    ],
    [
     "In Singapore",
-    "MFA's continuing consular engagement for the remaining 33 detainees underscores how exposed Singaporean recruits and small investors are to overseas MLM-fraud networks advertised through social media and messaging apps. The episode also raises questions for enforcement agencies about how such schemes intersect with cross-border remittance and money-laundering channels."
+    "No Singapore link has been reported. The general exposure is familiar: drugs moving through Malaysia can reach the land checkpoints, and proceeds can be moved through regional banks, companies or property. That is an inference from geography and financial links, not a finding in this case."
    ],
    [
     "The local policing angle",
-    "Singapore's Commercial Affairs Department (CAD) and the Multi-Level Marketing and Pyramid Selling Act give CAD a domestic lever if any recruitment or promotion happened on Singapore soil, even though the underlying scheme operated in China. Frontline officers are more likely to encounter this as a victim report -- someone recruited via Telegram or social media -- than as a crime scene. The clearest prevention angle is public advisories on MLM red flags (guaranteed returns, recruitment-based commissions, pressure to recruit family) before citizens invest in or travel for such schemes."
+    "The Central Narcotics Bureau and ICA are the most relevant agencies for supply and checkpoints. The Commercial Affairs Department would lead on money laundering under the CDSA, and CPIB on bribery. Officers could meet this method as an insider who waives a check, or as goods carried under official or trusted cover. The prevention lesson is to apply checks consistently to trusted staff, vehicles and cargo, and to report unexplained favours early."
    ]
   ],
   "think": [
-   "Assumption: MFA's \"investigations concluded\" line for the 19 released suggests no charges were pursued against them specifically, but this is inferred, not stated.",
-   "Limitation: the statement gives no detail on what distinguishes the 19 released from the 33 still detained, or what those 33 are now alleged to have done.",
-   "Watch: any further MFA/SPF joint statement on the remaining detainees, and whether Singapore opens a parallel domestic inquiry into the scheme's local recruiters or promoters."
+   "Uncertainty: the political funding angle is a line of inquiry. Police have named no recipients and given no evidence publicly.",
+   "Limitation: police say the roles of the nine men arrested in Sabah are not yet established, and reports differ on whether they were held on 31 December or 1 January.",
+   "Watch: the end of the Tawau businessman's remand on 8 January, any Red Notices issued, and the first charges over the money trail."
   ]
  },
  "work": {
   "h": "Nothing qualifying today",
-  "none": "No article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle was found in the last 14 days. The Megaspeed/Nvidia-chip diversion case and the Central Bank of Iran crypto-seizure story remain the most recent qualifying items, both already spotlighted and analysed in prior editions with no material new development since."
+  "none": "No new article with a Singapore nexus and a sanctions, terrorism-financing, proliferation or crypto-laundering angle has appeared since this morning's briefing, which also had no qualifying item."
  },
+ "checks_note": "Screened by public web search; direct list downloads are not accessible from this environment.",
  "checks": [
   {
-   "name": "Liu Yongjun, 25 (Singapore); uncle, Malaysian (unnamed)",
-   "re": "Singapore #3 -- money mule jail sentence",
-   "nexus": "Singapore Individual (Liu); uncle is a Malaysian national who repeatedly entered Singapore",
-   "sanctions": "OFAC -- no match; UN -- no match; EU -- no match; UK OFSI -- no match; MAS -- no match; Interpol -- no Red Notice found (screened by public web search; common name, lower confidence)",
-   "court": "Singapore Judiciary portal not independently checked; per AsiaOne (citing Shin Min Daily News), sentenced to 33 months' jail + $6,000 fine on 2 of 4 charges, remainder taken into consideration; reportedly appealed",
-   "reg": "Not applicable -- private individuals, no registered entity involved",
-   "media": "None found beyond the AsiaOne/Shin Min Daily News report cited in the story"
+   "name": "Little Professors Learning Centre Pte Ltd (Singapore); director, 42, not named in reports",
+   "re": "Singapore - GIRO fraud charge",
+   "nexus": "Singapore Entity",
+   "sanctions": "Not screened by name against each list this run; the reports show no sanctions link",
+   "court": "Charge announced for 2 January 2027; case number not found",
+   "reg": "UEN 201323745G per a third-party directory; current ACRA status not verified",
+   "media": "Malay Mail (AFP), 2 January 2027, carries the same police account. Mothership also reports salary claims by at least 54 employees in February 2026"
   },
   {
-   "name": "NHG Health, Synapxe, Wego, Koufu Group, Aspial Lifestyle, MoneyMax Financial Services (Singapore entities named in the healthcare/breach-wave update)",
-   "re": "Singapore #2 -- healthcare ransomware update",
-   "nexus": "Singapore Entity (all six)",
-   "sanctions": "Last verified 19-31 Dec 2026 across OFAC/UN/EU/UK-OFSI/MAS for each entity -- no match for any; unchanged since prior check, cited again per the 30-day rule",
-   "court": "Not found in public court/regulatory record",
-   "reg": "SGX-listed or government-linked per public record (from prior checks); UEN not independently re-verified this run",
-   "media": "None beyond the prior coverage already logged for this breach wave"
+   "name": "Tingting Liu (China)",
+   "re": "International - denies spying allegation",
+   "nexus": "Singapore Individual by past employment: worked at a law firm's Singapore office",
+   "sanctions": "No listing surfaced in a public web search for OFAC, UN, EU or UK OFSI; no Interpol notice surfaced. Common name, so lower confidence. MAS list not checked directly",
+   "court": "No charge or docket found",
+   "reg": "Not applicable - private individual",
+   "media": "Reuters, 1 January 2027, carries her denial and says it could not verify the reported probe"
+  },
+  {
+   "name": "Devid Udin (Malaysia)",
+   "re": "Regional - air force-linked drug case",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "No listing surfaced in a public web search for OFAC, UN, EU or UK OFSI; previous check on 31 December 2026 also found none",
+   "court": "Held under SOSMA 2012 since 28 December 2026; no charge found",
+   "reg": "Not applicable - private individual",
+   "media": "Malay Mail, 2 January 2027, on the possible political funding line"
+  },
+  {
+   "name": "Ang Yue Suien, 47; Thomas Then Soon Chuan, 34; Hari Irawan, 38",
+   "re": "Regional - suspects sought in the same case",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "Last full check on 17 December 2026 across OFAC, UN, EU, UK OFSI and Interpol: no match. Police still plan to seek Red Notices",
+   "court": "Not found in public court record",
+   "reg": "Not applicable - private individuals",
+   "media": "Free Malaysia Today, 18 December 2026, on the Red Notice request"
+  },
+  {
+   "name": "Nurulaida and Nadzrib Faisal (married couple)",
+   "re": "Regional - suspects sought in the same case",
+   "nexus": "No Singapore nexus found",
+   "sanctions": "No listing surfaced in a general web search; lists not searched directly",
+   "court": "Not found in public court record",
+   "reg": "Not applicable - private individuals",
+   "media": "None found beyond coverage of the same case"
+  },
+  {
+   "name": "Alti Baiquniati, 36 (Indonesia); Sandar Yi, 29 (Myanmar)",
+   "re": "Singapore - two court sentences",
+   "nexus": "Visited Singapore before: one worked here, the other arrived on 23 November 2026 and was arrested two days later",
+   "sanctions": "No listing surfaced in a general web search; lists not searched directly",
+   "court": "Both sentenced in Singapore; case numbers not found",
+   "reg": "Not applicable - private individuals",
+   "media": "Mothership and Stomp each carried both cases"
   }
  ]
 }
